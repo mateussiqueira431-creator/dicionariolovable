@@ -10,7 +10,8 @@ export type WordCategory =
   | "Amor"
   | "Fé"
   | "Santidade"
-  | "Oração";
+  | "Oração"
+  | "Diversos";
 
 export interface HebrewWord {
   id: string;

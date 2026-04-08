@@ -14,3 +14,7 @@
 - [x] Adicionar componente WordCard reutilizável
 - [x] Adicionar funcionalidade de compartilhar palavra
 - [x] Atualizar app.config.ts com nome e branding
+
+- [x] Expandir banco de dados para 100 palavras hebraicas
+- [x] Testar a aplicação com 100 palavras
+- [x] Salvar checkpoint final com expansão
