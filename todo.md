@@ -33,3 +33,8 @@
 - [x] Adicionar lote 8 (palavras 1501-1700) com conteúdo moderado
 - [x] Adicionar lote 9 (palavras 1701-1900) com conteúdo moderado
 - [x] Testar e salvar checkpoint final com 2000 palavras
+
+- [x] Enriquecer fullContent com conteúdo aprofundado para as 2000 palavras
+- [x] Adicionar referências bíblicas reais e específicas para cada palavra
+- [x] Validar e testar o banco de dados enriquecido
+- [x] Salvar checkpoint final com conteúdo completo
