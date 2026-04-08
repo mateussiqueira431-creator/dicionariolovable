@@ -38,3 +38,8 @@
 - [x] Adicionar referências bíblicas reais e específicas para cada palavra
 - [x] Validar e testar o banco de dados enriquecido
 - [x] Salvar checkpoint final com conteúdo completo
+
+- [x] Corrigir palavras placeholder (word_X) por palavras hebraicas reais
+- [x] Gerar conteúdo aprofundado para as 1990 palavras restantes
+- [x] Testar e validar o banco de dados corrigido
+- [x] Salvar checkpoint final sem bugs
