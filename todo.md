@@ -22,3 +22,14 @@
 - [x] Substituir 90 palavras (11-100) com palavras hebraicas reais e conteúdo aprofundado
 - [x] Testar todas as 100 palavras com conteúdo completo
 - [x] Salvar checkpoint final com todas as palavras enriquecidas
+
+- [x] Adicionar lote 1 (palavras 101-300) com conteúdo moderado
+- [x] Adicionar lote 2 (palavras 301-500) com conteúdo moderado
+- [x] Adicionar lote 3 (palavras 501-700) com conteúdo moderado
+- [x] Adicionar lote 4 (palavras 701-900) com conteúdo moderado
+- [x] Adicionar lote 5 (palavras 901-1100) com conteúdo moderado
+- [x] Adicionar lote 6 (palavras 1101-1300) com conteúdo moderado
+- [x] Adicionar lote 7 (palavras 1301-1500) com conteúdo moderado
+- [x] Adicionar lote 8 (palavras 1501-1700) com conteúdo moderado
+- [x] Adicionar lote 9 (palavras 1701-1900) com conteúdo moderado
+- [x] Testar e salvar checkpoint final com 2000 palavras

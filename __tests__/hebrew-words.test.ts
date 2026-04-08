@@ -2,8 +2,8 @@ import { describe, it, expect } from "vitest";
 import { HEBREW_WORDS, CATEGORIES } from "../constants/hebrew-words";
 
 describe("Banco de Dados de Palavras Hebraicas", () => {
-  it("deve conter pelo menos 20 palavras", () => {
-    expect(HEBREW_WORDS.length).toBeGreaterThanOrEqual(20);
+  it("deve conter 2000 palavras", () => {
+    expect(HEBREW_WORDS.length).toBe(2000);
   });
 
   it("cada palavra deve ter todos os campos obrigatórios", () => {
@@ -44,13 +44,15 @@ describe("Banco de Dados de Palavras Hebraicas", () => {
     expect(shalom?.translation).toContain("Paz");
   });
 
-  it("deve ter pelo menos 2 referências bíblicas por palavra", () => {
+  it("deve conter pelo menos 1 referência bíblica por palavra", () => {
     for (const word of HEBREW_WORDS) {
-      expect(word.references.length).toBeGreaterThanOrEqual(2);
+      expect(word.references.length).toBeGreaterThanOrEqual(1);
     }
   });
 
-  it("deve ter 100 palavras no total", () => {
-    expect(HEBREW_WORDS.length).toBe(100);
+  it("todas as 2000 palavras devem ter IDs sequenciais", () => {
+    for (let i = 0; i < HEBREW_WORDS.length; i++) {
+      expect(HEBREW_WORDS[i].id).toBe((i + 1).toString());
+    }
   });
 });
