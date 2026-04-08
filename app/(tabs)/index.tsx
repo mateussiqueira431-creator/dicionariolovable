@@ -1,48 +1,155 @@
-import { ScrollView, Text, View, TouchableOpacity } from "react-native";
-
+import React, { useState, useMemo } from "react";
+import {
+  View,
+  Text,
+  TextInput,
+  FlatList,
+  StyleSheet,
+  Image,
+} from "react-native";
 import { ScreenContainer } from "@/components/screen-container";
+import { WordCard } from "@/components/WordCard";
+import { HEBREW_WORDS } from "@/constants/hebrew-words";
+import { useColors } from "@/hooks/use-colors";
 
-/**
- * Home Screen - NativeWind Example
- *
- * This template uses NativeWind (Tailwind CSS for React Native).
- * You can use familiar Tailwind classes directly in className props.
- *
- * Key patterns:
- * - Use `className` instead of `style` for most styling
- * - Theme colors: use tokens directly (bg-background, text-foreground, bg-primary, etc.); no dark: prefix needed
- * - Responsive: standard Tailwind breakpoints work on web
- * - Custom colors defined in tailwind.config.js
- */
 export default function HomeScreen() {
+  const [query, setQuery] = useState("");
+  const colors = useColors();
+
+  const filtered = useMemo(() => {
+    if (!query.trim()) return HEBREW_WORDS;
+    const q = query.toLowerCase().trim();
+    return HEBREW_WORDS.filter(
+      (w) =>
+        w.hebrew.includes(query) ||
+        w.transliteration.toLowerCase().includes(q) ||
+        w.translation.toLowerCase().includes(q) ||
+        w.category.toLowerCase().includes(q)
+    );
+  }, [query]);
+
   return (
-    <ScreenContainer className="p-6">
-      <ScrollView contentContainerStyle={{ flexGrow: 1 }}>
-        <View className="flex-1 gap-8">
-          {/* Hero Section */}
-          <View className="items-center gap-2">
-            <Text className="text-4xl font-bold text-foreground">Welcome</Text>
-            <Text className="text-base text-muted text-center">
-              Edit app/(tabs)/index.tsx to get started
+    <ScreenContainer containerClassName="bg-background">
+      {/* Header */}
+      <View style={[styles.header, { backgroundColor: colors.surface, borderBottomColor: colors.border }]}>
+        <View style={styles.headerTop}>
+          <View>
+            <Text style={[styles.appTitle, { color: colors.primary }]}>
+              אֱלֹהִים · Hebraico Bíblico
             </Text>
-          </View>
-
-          {/* Example Card */}
-          <View className="w-full max-w-sm self-center bg-surface rounded-2xl p-6 shadow-sm border border-border">
-            <Text className="text-lg font-semibold text-foreground mb-2">NativeWind Ready</Text>
-            <Text className="text-sm text-muted leading-relaxed">
-              Use Tailwind CSS classes directly in your React Native components.
+            <Text style={[styles.appSubtitle, { color: colors.muted }]}>
+              {HEBREW_WORDS.length} palavras do Antigo Testamento
             </Text>
-          </View>
-
-          {/* Example Button */}
-          <View className="items-center">
-            <TouchableOpacity className="bg-primary px-6 py-3 rounded-full active:opacity-80">
-              <Text className="text-background font-semibold">Get Started</Text>
-            </TouchableOpacity>
           </View>
         </View>
-      </ScrollView>
+        {/* Search Bar */}
+        <View style={[styles.searchContainer, { backgroundColor: colors.background, borderColor: colors.border }]}>
+          <Text style={[styles.searchIcon, { color: colors.muted }]}>🔍</Text>
+          <TextInput
+            style={[styles.searchInput, { color: colors.foreground }]}
+            placeholder="Buscar por palavra, transliteração..."
+            placeholderTextColor={colors.muted}
+            value={query}
+            onChangeText={setQuery}
+            returnKeyType="search"
+            clearButtonMode="while-editing"
+          />
+        </View>
+      </View>
+
+      {/* Lista */}
+      <FlatList
+        data={filtered}
+        keyExtractor={(item) => item.id}
+        renderItem={({ item }) => <WordCard word={item} />}
+        contentContainerStyle={styles.listContent}
+        showsVerticalScrollIndicator={false}
+        ListEmptyComponent={
+          <View style={styles.emptyContainer}>
+            <Text style={styles.emptyEmoji}>📜</Text>
+            <Text style={[styles.emptyTitle, { color: colors.foreground }]}>
+              Nenhuma palavra encontrada
+            </Text>
+            <Text style={[styles.emptySubtitle, { color: colors.muted }]}>
+              Tente buscar por outro termo
+            </Text>
+          </View>
+        }
+        ListHeaderComponent={
+          query.trim() && filtered.length > 0 ? (
+            <Text style={[styles.resultsCount, { color: colors.muted }]}>
+              {filtered.length} resultado{filtered.length !== 1 ? "s" : ""} encontrado{filtered.length !== 1 ? "s" : ""}
+            </Text>
+          ) : null
+        }
+      />
     </ScreenContainer>
   );
 }
+
+const styles = StyleSheet.create({
+  header: {
+    paddingHorizontal: 16,
+    paddingTop: 16,
+    paddingBottom: 12,
+    borderBottomWidth: 0.5,
+    gap: 12,
+  },
+  headerTop: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+  },
+  appTitle: {
+    fontSize: 20,
+    fontWeight: "800",
+    letterSpacing: 0.5,
+  },
+  appSubtitle: {
+    fontSize: 12,
+    marginTop: 2,
+  },
+  searchContainer: {
+    flexDirection: "row",
+    alignItems: "center",
+    borderRadius: 12,
+    borderWidth: 1,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    gap: 8,
+  },
+  searchIcon: {
+    fontSize: 15,
+  },
+  searchInput: {
+    flex: 1,
+    fontSize: 15,
+    padding: 0,
+  },
+  listContent: {
+    paddingTop: 10,
+    paddingBottom: 30,
+  },
+  resultsCount: {
+    fontSize: 12,
+    textAlign: "center",
+    marginBottom: 8,
+    marginTop: 4,
+  },
+  emptyContainer: {
+    alignItems: "center",
+    justifyContent: "center",
+    paddingTop: 80,
+    gap: 8,
+  },
+  emptyEmoji: {
+    fontSize: 48,
+  },
+  emptyTitle: {
+    fontSize: 18,
+    fontWeight: "700",
+  },
+  emptySubtitle: {
+    fontSize: 14,
+  },
+});
