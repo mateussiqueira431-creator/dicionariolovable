@@ -25,4 +25,4 @@
 
 - [x] Gerar palavras 101-200 com qualidade Champlin/Strong
 - [x] Testar e validar as 200 palavras
-- [x] Salvar checkpoint com 200 palavras
+- [ ] Salvar checkpoint com 200 palavras
