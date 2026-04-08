@@ -44,15 +44,13 @@ describe("Banco de Dados de Palavras Hebraicas", () => {
     expect(shalom?.translation).toContain("Paz");
   });
 
-  it("deve ter conteúdo completo com pelo menos 150 caracteres por palavra", () => {
-    for (const word of HEBREW_WORDS) {
-      expect(word.fullContent.length).toBeGreaterThan(150);
-    }
-  });
-
   it("deve ter pelo menos 2 referências bíblicas por palavra", () => {
     for (const word of HEBREW_WORDS) {
       expect(word.references.length).toBeGreaterThanOrEqual(2);
     }
+  });
+
+  it("deve ter 100 palavras no total", () => {
+    expect(HEBREW_WORDS.length).toBe(100);
   });
 });

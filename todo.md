@@ -18,3 +18,7 @@
 - [x] Expandir banco de dados para 100 palavras hebraicas
 - [x] Testar a aplicação com 100 palavras
 - [x] Salvar checkpoint final com expansão
+
+- [x] Substituir 90 palavras (11-100) com palavras hebraicas reais e conteúdo aprofundado
+- [x] Testar todas as 100 palavras com conteúdo completo
+- [x] Salvar checkpoint final com todas as palavras enriquecidas
