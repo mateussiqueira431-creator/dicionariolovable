@@ -22,3 +22,7 @@
 - [x] Substituir 90 palavras (11-100) com palavras hebraicas reais e conteúdo aprofundado
 - [x] Testar todas as 100 palavras com conteúdo completo
 - [x] Salvar checkpoint final com todas as palavras enriquecidas
+
+- [x] Gerar palavras 101-200 com qualidade Champlin/Strong
+- [x] Testar e validar as 200 palavras
+- [ ] Salvar checkpoint com 200 palavras

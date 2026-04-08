@@ -50,7 +50,7 @@ describe("Banco de Dados de Palavras Hebraicas", () => {
     }
   });
 
-  it("deve ter 100 palavras no total", () => {
-    expect(HEBREW_WORDS.length).toBe(100);
+  it("deve ter pelo menos 100 palavras no total", () => {
+    expect(HEBREW_WORDS.length).toBeGreaterThanOrEqual(100);
   });
 });
