@@ -9,7 +9,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H430",
     category: "Nomes de Deus",
     shortDescription: "O nome plural de Deus, indicando plenitude e majestade divina.",
-    fullContent: "Elohim é o primeiro nome de Deus mencionado na Bíblia. A forma plural não indica politeísmo, mas sim o plural de majestade. Este nome enfatiza o poder criador e soberano de Deus sobre toda a criação. Elohim aparece mais de 2.500 vezes no Antigo Testamento.",
+    fullContent: "Deus ou deuses. Representa o poder divino e autoridade suprema. Embora plural em forma, frequentemente refere-se ao Deus único de Israel. Denota majestade e poder cósmico.",
     references: ["Gênesis 1:1", "Salmos 19:1", "Deuteronômio 6:4"],
   },
   {
@@ -1285,7 +1285,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H4026",
     category: "Criação",
     shortDescription: "Torre, fortaleza, estrutura alta",
-    fullContent: "Uma torre ou fortaleza. Simboliza proteção, força e vigilância. Muitas torres bíblicas serviam como pontos de defesa e observação.",
+    fullContent: "Torre ou fortaleza. Representa proteção e vigilância. Frequentemente descreve estruturas defensivas. Denota segurança e observação.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1417,7 +1417,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H4731",
     category: "Criação",
     shortDescription: "Vara, bastão, bengala",
-    fullContent: "Um cajado ou bordão. Usado por pastores e viajantes. Simboliza apoio, orientação e proteção.",
+    fullContent: "Vara ou bastão. Representa autoridade e poder. A vara de Moisés realizou milagres. Denota liderança e capacidade divina.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1472,7 +1472,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H7979",
     category: "Adoração",
     shortDescription: "Mesa, móvel para refeições",
-    fullContent: "Uma mesa. Representa comunhão, refeição e provisão. A mesa do Senhor na Última Ceia é central para a fé cristã.",
+    fullContent: "Mesa ou mesa de refeição. Representa provisão e comunhão. A mesa de pão da proposição no tabernáculo. Denota sustento e comunidade.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1505,7 +1505,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H5216",
     category: "Adoração",
     shortDescription: "Lâmpada, vela, luz",
-    fullContent: "Uma lâmpada ou vela. Simboliza luz, verdade e orientação. Jesus é descrito como a Luz do Mundo.",
+    fullContent: "Lâmpada ou luz. Representa iluminação espiritual. Frequentemente simboliza a presença de Deus. Denota esperança e orientação.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1593,7 +1593,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H5275",
     category: "Criação",
     shortDescription: "Sandália, sapato, calçado",
-    fullContent: "Uma sandália ou sapato. Representa humildade e serviço. Tirar os sapatos indica reverência diante de Deus.",
+    fullContent: "Sapato ou sandália. Representa caminhada e viagem. Remover sapatos denota reverência. Denota movimento e preparação.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1648,7 +1648,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H5621",
     category: "Criação",
     shortDescription: "Banco, assento, cadeira",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Cesto ou vaso. Representa contenção e armazenamento. Frequentemente usado em contextos de provisão. Denota proteção e preservação.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1659,7 +1659,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H4904",
     category: "Criação",
     shortDescription: "Leito, cama, repouso",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Leito ou cama. Representa repouso e intimidade. Frequentemente usado em contextos de doença ou morte. Denota vulnerabilidade e descanso.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1703,7 +1703,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H6532",
     category: "Adoração",
     shortDescription: "Véu, cortina do santuário",
-    fullContent: "Uma cortina ou véu. Especificamente a cortina que separava o Santo do Santo dos Santos no templo.",
+    fullContent: "Véu ou cortina. Representa separação entre o sagrado e o profano. Separava o Santo dos Santos no tabernáculo. Denota mistério e acesso restrito.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1725,7 +1725,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H4289",
     category: "Adoração",
     shortDescription: "Pá, pá de fogo, instrumento",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Pá ou instrumento para cinzas. Representa limpeza e purificação. Usada no tabernáculo para remover cinzas do altar. Denota serviço e dedicação.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1736,7 +1736,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H4264",
     category: "Criação",
     shortDescription: "Acampamento, campo, exército",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Acampamento ou exército. Representa organização e estrutura militar. Frequentemente descreve o acampamento de Israel no deserto. Denota ordem e comunidade.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1747,7 +1747,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H6869",
     category: "Criação",
     shortDescription: "Angústia, tribulação, aflição",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Angústia ou tribulação. Representa sofrimento e dificuldade. Frequentemente descreve períodos de crise. Denota adversidade e pressão.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1758,7 +1758,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H7458",
     category: "Criação",
     shortDescription: "Fome, escassez, carência",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Faminto ou fome. Representa escassez de alimento. Frequentemente usado figuradamente para descrever desejo espiritual. Denota necessidade urgente.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1769,7 +1769,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H7646",
     category: "Criação",
     shortDescription: "Saciado, satisfeito, farto",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Farto ou satisfeito. Representa saciedade e plenitude. Frequentemente usado em contextos de refeição. Denota satisfação completa.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1780,7 +1780,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H6771",
     category: "Criação",
     shortDescription: "Sede, desejo ardente",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Sede ou desejo intenso. Representa necessidade de água ou desejo espiritual. Frequentemente usado figuradamente para anseio por Deus. Denota longing profundo.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1791,7 +1791,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H8056",
     category: "Adoração",
     shortDescription: "Alegre, feliz, contente",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Alegre ou feliz. Representa alegria e júbilo. Frequentemente usado em contextos de celebração. Denota satisfação e contentamento.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1802,7 +1802,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H6087",
     category: "Criação",
     shortDescription: "Triste, melancólico, angustiado",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Tristeza ou dor. Representa sofrimento emocional e angústia. Frequentemente usado para descrever o luto e a aflição. Reflete a realidade do sofrimento humano em resposta ao pecado e perda.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1813,7 +1813,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H954",
     category: "Criação",
     shortDescription: "Envergonhado, confundido, humilhado",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Envergonhar ou confundir. Representa humilhação e desonra. Aquele que confia em Deus não será envergonhado. Denota a experiência de ser exposto ou desacreditado publicamente.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1824,7 +1824,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H2388",
     category: "Adoração",
     shortDescription: "Forte, poderoso, vigoroso",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Forte ou fortalecer. Representa força física e espiritual. Deus fortalece o fraco e cansado. Denota coragem, poder e capacidade para resistir.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1835,7 +1835,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H2470",
     category: "Criação",
     shortDescription: "Fraco, enfermo, debilitado",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Enfraquecer ou desfalecer. Representa fraqueza física ou espiritual. Frequentemente descreve o estado de alguém que perde força ou coragem. Reflete a fragilidade humana diante de adversidades.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1846,7 +1846,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H3303",
     category: "Criação",
     shortDescription: "Belo, formoso, agradável",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Belo ou formoso. Representa beleza estética e atratividade. Frequentemente usado para descrever pessoas e coisas. Denota harmonia e graça.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1857,7 +1857,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H3637",
     category: "Criação",
     shortDescription: "Feio, deformado, desagradável",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Turvo ou escuro. Representa falta de clareza ou obscuridade. Frequentemente descreve confusão espiritual ou ignorância. Denota incerteza e falta de direção.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1868,7 +1868,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H7138",
     category: "Criação",
     shortDescription: "Próximo, perto, vizinho",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Perto ou próximo. Representa proximidade espacial ou relacional. Deus está perto daqueles que o invocam. Denota intimidade e acessibilidade.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1879,7 +1879,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H7350",
     category: "Criação",
     shortDescription: "Distante, longe, afastado",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Distante ou longe. Representa distância espacial ou relacional. Frequentemente descreve separação de Deus. Denota isolamento e alienação.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1890,7 +1890,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H4120",
     category: "Criação",
     shortDescription: "Rapidamente, depressa, celeridade",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Rapidamente ou depressa. Representa velocidade e urgência. Frequentemente usado em contextos de fuga ou salvação rápida. Denota ação imediata.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1901,7 +1901,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H3814",
     category: "Criação",
     shortDescription: "Lentamente, devagar, com calma",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Pequeno ou pouco. Representa quantidade reduzida. Frequentemente usado em contextos de escassez. Denota limitação ou insuficiência.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1912,7 +1912,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H7227",
     category: "Criação",
     shortDescription: "Muito, abundante, numeroso",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Muitos ou abundância. Representa quantidade grande. Frequentemente usado para descrever a multidão de Israel. Denota plenitude e riqueza.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1923,7 +1923,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H4592",
     category: "Criação",
     shortDescription: "Pouco, pequeno, escasso",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Pouco ou escasso. Representa quantidade mínima. Frequentemente usado em contextos de necessidade ou fome. Denota limitação e dependência.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1934,7 +1934,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H3515",
     category: "Criação",
     shortDescription: "Pesado, grave, importante",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Pesado ou honra. Representa peso literal ou importância. Frequentemente descreve a glória de Deus. Denota seriedade, importância e dignidade.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1945,7 +1945,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H7031",
     category: "Criação",
     shortDescription: "Leve, ligeiro, fácil",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Leve ou insignificante. Representa leveza em peso ou importância. Contrasta com 'kaved' (pesado). Denota facilidade ou falta de peso.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1956,7 +1956,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H2525",
     category: "Criação",
     shortDescription: "Quente, ardente, abrasador",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Quente ou calor. Representa ardor ou intensidade. Usado tanto literal quanto figuradamente para descrever paixão ou ira. Denota energia dinâmica e movimento.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1967,7 +1967,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H3001",
     category: "Criação",
     shortDescription: "Seco, árido, ressecado",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Seco ou árido. Representa falta de umidade ou vitalidade. Frequentemente usado para descrever morte espiritual. Denota esterilidade e morte.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1978,7 +1978,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H3892",
     category: "Criação",
     shortDescription: "Úmido, molhado, fresco",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Úmido ou molhado. Representa umidade ou frescor. Frequentemente usado para descrever fertilidade ou vida. Denota vitalidade e crescimento.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1989,7 +1989,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H3559",
     category: "Justiça",
     shortDescription: "Correto, reto, apropriado",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Correto ou direito. Representa conformidade com a verdade. Frequentemente usado para descrever ações justas. Denota integridade e honestidade.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -2000,7 +2000,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H8267",
     category: "Criação",
     shortDescription: "Mentira, falsidade, engano",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Mentira ou falsidade. Representa engano e desonestidade. Frequentemente condenado na Bíblia. Denota falta de verdade e integridade.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -2011,7 +2011,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H6664",
     category: "Justiça",
     shortDescription: "Justiça, retidão, integridade",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Justiça ou retidão. Representa conformidade com a lei divina. Frequentemente usado para descrever o caráter de Deus. Denota integridade moral.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -2022,7 +2022,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H8537",
     category: "Justiça",
     shortDescription: "Integridade, perfeição, inocência",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Integridade ou perfeição. Representa completude e honestidade. Frequentemente usado para descrever caráter justo. Denota autenticidade e retidão.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -2033,7 +2033,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H6121",
     category: "Criação",
     shortDescription: "Torto, enganador, fraudulento",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Enganar ou fraudar. Representa desonestidade e traição. Na Bíblia, Jacó foi chamado de 'enganador' por sua astúcia. Este termo reflete a natureza pecaminosa da enganação e suas consequências espirituais.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -2044,7 +2044,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H3477",
     category: "Justiça",
     shortDescription: "Reto, direto, correto",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Direito ou reto. Representa conformidade com a verdade. Frequentemente usado para descrever caminhos justos. Denota integridade e honestidade.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -2055,7 +2055,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H6588",
     category: "Criação",
     shortDescription: "Transgressão, rebelião, pecado",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Transgressão ou rebelião. Representa violação deliberada da lei de Deus. Mais grave que 'chata'at' (pecado). Denota desobediência consciente.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -2066,7 +2066,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H816",
     category: "Criação",
     shortDescription: "Culpado, transgressor, ofensor",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Culpa ou ofensa. Representa responsabilidade por transgressão. O sacrifício de asham era oferecido para fazer reparação por pecados específicos. Denota tanto a culpa quanto a necessidade de expiação.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -2077,7 +2077,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H2764",
     category: "Criação",
     shortDescription: "Interdição, proscrição, maldição",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Consagrado ou dedicado. Representa algo separado para Deus. Pode significar tanto bênção quanto maldição dependendo do contexto. Denota separação sagrada.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -2088,7 +2088,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H5088",
     category: "Adoração",
     shortDescription: "Voto, promessa solene",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Voto ou promessa. Representa compromisso solene com Deus. Votos eram considerados vinculantes e sagrados. Denota seriedade e devoção.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -2099,7 +2099,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H8641",
     category: "Adoração",
     shortDescription: "Oferta, contribuição, dádiva",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Oferta ou contribuição. Representa doação voluntária para o tabernáculo. Frequentemente usada para materiais de construção. Denota generosidade e dedicação.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -2110,7 +2110,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H4643",
     category: "Adoração",
     shortDescription: "Dízimo, décima parte",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Dízimo ou décima parte. Representa a contribuição religiosa de dez por cento. Sistema de sustento dos levitas e sacerdotes. Denota obrigação e generosidade.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -2121,7 +2121,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H5930",
     category: "Adoração",
     shortDescription: "Holocausto, oferta queimada",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Holocausto ou oferta queimada. Representa dedicação total a Deus. A oferta era completamente consumida pelo fogo. Denota consagração e sacrifício.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -2132,7 +2132,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H8002",
     category: "Adoração",
     shortDescription: "Oferta de paz, sacrifício de comunhão",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Oferta de paz ou comunhão. Representa reconciliação com Deus. A oferta era compartilhada entre sacerdote, ofertante e Deus. Denota comunhão e paz.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
