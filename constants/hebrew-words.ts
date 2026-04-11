@@ -163,7 +163,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H6666",
     category: "Justiça",
     shortDescription: "Justiça como retidão ativa — inclui tanto o caráter moral quanto a ação caridosa.",
-    fullContent: "Tzedakah é uma palavra de extraordinária riqueza semântica. Derivada da raiz 'tzadak' (ser justo, reto), ela abrange tanto a ideia de retidão moral quanto a prática concreta de ajudar os necessitados. A justiça é ativa, não passiva.",
+    fullContent: "Justiça ou caridade. Representa a obrigação moral de fazer o bem. Na tradição hebraica, tzedakah não é apenas caridade, mas uma obrigação de justiça social.",
     references: ["Amós 5:24", "Provérbios 21:3", "Isaías 1:27"],
   },
   {
@@ -361,7 +361,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H4941",
     category: "Justiça",
     shortDescription: "O julgamento justo de Deus — Sua sentença que estabelece ordem e retidão.",
-    fullContent: "Mishpat é a palavra hebraica para julgamento e justiça. Ela descreve tanto o processo de julgamento quanto o resultado — uma decisão justa. O julgamento de Deus é sempre justo, baseado em Sua perfeita sabedoria e retidão.",
+    fullContent: "Julgamento ou justiça. Refere-se à aplicação correta da lei e da equidade. Deus é descrito como justo em Seus julgamentos.",
     references: ["Salmos 89:14", "Isaías 30:18", "Amós 5:24"],
   },
   {
