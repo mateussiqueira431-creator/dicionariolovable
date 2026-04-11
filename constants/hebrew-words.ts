@@ -152,7 +152,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H8605",
     category: "Oração",
     shortDescription: "A oração como autoexame e conexão com Deus — muito mais que pedidos.",
-    fullContent: "Tefillah é a palavra hebraica mais comum para oração. Ela deriva do verbo 'palal', que tem o sentido de julgar, interceder, ou reflexivamente, julgar a si mesmo. A oração é um diálogo íntimo com Deus que envolve confissão, petição e adoração.",
+    fullContent: "Oração ou súplica. Representa a comunicação direta com Deus. A oração é o meio pelo qual os crentes expressam suas necessidades e adoração.",
     references: ["Salmos 55:17", "1 Reis 8:28-30", "Daniel 6:10"],
   },
   {
@@ -724,7 +724,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H7676",
     category: "Adoração",
     shortDescription: "O sábado — dia de repouso sagrado e comunhão com Deus.",
-    fullContent: "Shabbat é a palavra hebraica para sábado. O sábado é o sétimo dia da semana, dedicado ao repouso e à adoração de Deus. O sábado é um sinal da aliança entre Deus e Seu povo.",
+    fullContent: "Sábado ou dia de repouso. Dia dedicado ao descanso e adoração a Deus. Representa a santidade e a aliança entre Deus e Israel.",
     references: ["Êxodo 20:8-11", "Marcos 2:27-28", "Hebreus 4:4-10"],
   },
   {
@@ -801,7 +801,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H8610",
     category: "Adoração",
     shortDescription: "O tefilin — lembrança física da palavra de Deus.",
-    fullContent: "Tefilin é a palavra hebraica para filactério. Era uma cápsula de couro contendo textos bíblicos, usada como lembrança da palavra de Deus. Representa o compromisso de guardar a Lei de Deus.",
+    fullContent: "Filactérios ou cápsulas de oração. Objetos usados durante a oração para lembrar dos mandamentos divinos.",
     references: ["Deuteronômio 6:8", "Mateus 23:5", "Êxodo 13:9"],
   },
   {
@@ -812,7 +812,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H4598",
     category: "Adoração",
     shortDescription: "O talit — manto de oração que envolve aquele que adora.",
-    fullContent: "Talit é a palavra hebraica para manto ou xale de oração. Era usado durante a oração para criar um espaço separado para comunhão com Deus. Representa estar envolvido na presença de Deus.",
+    fullContent: "Xale de oração. Vestimenta usada durante a oração para simbolizar estar envolvido na presença de Deus.",
     references: ["Números 15:38-39", "Mateus 9:20", "Mateus 14:36"],
   },
   {
@@ -823,7 +823,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H3680",
     category: "Adoração",
     shortDescription: "A cobertura da cabeça — respeito e submissão a Deus.",
-    fullContent: "Kippah é a palavra hebraica para cobertura da cabeça. Cobrir a cabeça era sinal de respeito e submissão. Representa reconhecimento da autoridade de Deus.",
+    fullContent: "Solidéu ou cobertura da cabeça. Símbolo de respeito e reverência diante de Deus.",
     references: ["1 Coríntios 11:4-7", "Levítico 10:6", "Números 5:18"],
   },
   {
@@ -889,7 +889,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H6963",
     category: "Criação",
     shortDescription: "A voz — expressão do ser interior, comunicação.",
-    fullContent: "Kol é a palavra hebraica para voz ou som. A voz comunica pensamentos e emoções. A voz de Deus é poderosa e criadora.",
+    fullContent: "Voz ou som. Representa a expressão audível da adoração. A voz humana é um instrumento de louvor a Deus.",
     references: ["Gênesis 3:8", "Salmos 29:3-9", "João 10:3-4"],
   },
   {
@@ -2143,7 +2143,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H8426",
     category: "Adoração",
     shortDescription: "Ação de graças, louvor",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Ação de graças ou louvor. Expressa gratidão a Deus pelas Suas bênçãos. A ação de graças é uma forma essencial de adoração.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   }
 ];
