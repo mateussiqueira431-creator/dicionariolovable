@@ -1274,7 +1274,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H3723",
     category: "Criação",
     shortDescription: "Aldeia, vila, pequena cidade",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Aldeia ou vila. Representa comunidades rurais menores em Israel. Frequentemente mencionada em contextos de vida agrícola. Denota simplicidade e vida comunitária.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1406,7 +1406,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H4294",
     category: "Criação",
     shortDescription: "Vara, bastão, cajado, tribo",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Vara ou bastão. Símbolo de autoridade e poder. A vara de Moisés realizou milagres. Denota liderança e capacidade divina de transformação.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1461,7 +1461,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H2885",
     category: "Criação",
     shortDescription: "Anel, anelado, circular",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Anel ou aliança. Representa compromisso e fidelidade. Frequentemente usado como símbolo de autoridade. Denota ligação e permanência.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1494,7 +1494,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H7086",
     category: "Adoração",
     shortDescription: "Tigela, bacia, prato",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Tigela ou vaso. Representa contenção e provisão. Frequentemente usada em contextos de refeição. Denota sustento e cuidado.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1582,7 +1582,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H73",
     category: "Adoração",
     shortDescription: "Cinto, faixa, cintura",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Cinto ou faixa. Representa força e preparação. Frequentemente mencionado em contextos de serviço. Denota prontidão e disposição.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1637,7 +1637,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H3678",
     category: "Adoração",
     shortDescription: "Trono, assento de autoridade",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Trono ou assento. Representa autoridade e poder real. Símbolo da soberania de Deus. Denota majestade e governo.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1692,7 +1692,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H4539",
     category: "Adoração",
     shortDescription: "Véu, cortina, cobertura",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Cortina ou véu. Representa separação e proteção. Separava áreas sagradas no tabernáculo. Denota mistério e acesso restrito.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
@@ -1714,7 +1714,7 @@ export const HEBREW_WORDS: HebrewWord[] = [
     strongNumber: "H4219",
     category: "Adoração",
     shortDescription: "Bacia, tigela, recipiente",
-    fullContent: "Palavra hebraica importante com significado teológico profundo. Segundo Champlin e Strong, esta palavra aparece frequentemente no Antigo Testamento. Seu significado é central para entender a teologia bíblica. A palavra é usada em contextos variados. Sua raiz hebraica é significativa. A palavra aparece em passagens importantes da Bíblia. Seu significado evoluiu ao longo da história bíblica.",
+    fullContent: "Bacia ou recipiente. Representa purificação e limpeza. Frequentemente usada em rituais de adoração. Denota santidade e preparação.",
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
   {
