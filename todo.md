@@ -76,3 +76,11 @@
 - [x] Adicionar palavras ao banco de dados (IDs 286-303, total agora 279 palavras)
 - [x] Testar integridade dos dados (TypeScript OK, testes passando)
 - [ ] Salvar checkpoint e reportar ao usuário
+
+### Lote 6 (17 palavras)
+- [x] Aguardar novas palavras do usuário em formato JSON (20 palavras recebidas)
+- [x] Validar e processar palavras recebidas (3 duplicadas removidas, 17 válidas)
+- [x] Corrigir 19 categorias inválidas para categorias válidas
+- [x] Adicionar palavras ao banco de dados (IDs 304-320, total agora 296 palavras)
+- [x] Testar integridade dos dados (TypeScript OK, testes passando)
+- [ ] Salvar checkpoint e reportar ao usuário
