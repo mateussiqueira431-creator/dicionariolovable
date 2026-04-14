@@ -38,8 +38,17 @@
 
 ## Novo Workflow: Adicionar Palavras via JSON
 
+### Lote 1 (9 palavras)
 - [x] Aguardar novas palavras do usuário em formato JSON (10 palavras recebidas)
 - [x] Validar e processar palavras recebidas (2 duplicadas removidas, 8 restantes + 2 novas = 9 adicionadas)
 - [x] Adicionar palavras ao banco de dados (IDs 220-228, total agora 204 palavras)
+- [x] Testar integridade dos dados (TypeScript OK, testes passando)
+- [x] Salvar checkpoint e reportar ao usuário
+
+### Lote 2 (18 palavras)
+- [x] Aguardar novas palavras do usuário em formato JSON (20 palavras recebidas)
+- [x] Validar e processar palavras recebidas (2 duplicadas removidas, 18 válidas)
+- [x] Corrigir 19 categorias inválidas para categorias válidas
+- [x] Adicionar palavras ao banco de dados (IDs 229-246, total agora 222 palavras)
 - [x] Testar integridade dos dados (TypeScript OK, testes passando)
 - [ ] Salvar checkpoint e reportar ao usuário
