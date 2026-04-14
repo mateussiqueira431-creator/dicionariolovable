@@ -31,3 +31,15 @@
 - [x] Integrar as 100 palavras no arquivo TypeScript
 - [x] Testar e validar as 220 palavras
 - [ ] Salvar checkpoint final com 220 palavras
+
+- [x] Corrigir todas as 8 palavras com conteúdo genérico
+- [x] Validar que todas as 195 palavras têm conteúdo único
+- [x] Salvar checkpoint final com 195 palavras 100% completas
+
+## Novo Workflow: Adicionar Palavras via JSON
+
+- [x] Aguardar novas palavras do usuário em formato JSON (10 palavras recebidas)
+- [x] Validar e processar palavras recebidas (2 duplicadas removidas, 8 restantes + 2 novas = 9 adicionadas)
+- [x] Adicionar palavras ao banco de dados (IDs 220-228, total agora 204 palavras)
+- [x] Testar integridade dos dados (TypeScript OK, testes passando)
+- [ ] Salvar checkpoint e reportar ao usuário
