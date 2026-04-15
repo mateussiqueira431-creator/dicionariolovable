@@ -133,3 +133,12 @@
 - [x] Adicionar palavras ao banco de dados (IDs 359-380, total agora 356 palavras)
 - [x] Testar integridade dos dados (TypeScript OK, testes passando)
 - [ ] Salvar checkpoint e reportar ao usuário
+
+
+## Nova Feature: Busca por Strong Number
+- [x] Analisar estrutura atual e planejar implementação
+- [x] Criar hook customizado para busca por Strong Number
+- [x] Atualizar componente de busca para incluir filtro
+- [x] Implementar lógica de filtro e exibição de resultados
+- [x] Testar funcionalidade e validar
+- [ ] Salvar checkpoint
