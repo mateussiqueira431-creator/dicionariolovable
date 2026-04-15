@@ -141,4 +141,5 @@
 - [x] Atualizar componente de busca para incluir filtro
 - [x] Implementar lógica de filtro e exibição de resultados
 - [x] Testar funcionalidade e validar
-- [ ] Salvar checkpoint
+- [x] Refatorar para busca integrada (sem filtros por abas)
+- [x] Salvar checkpoint

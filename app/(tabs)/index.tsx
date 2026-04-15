@@ -11,15 +11,13 @@ import { ScreenContainer } from "@/components/screen-container";
 import { WordCard } from "@/components/WordCard";
 import { HEBREW_WORDS } from "@/constants/hebrew-words";
 import { useColors } from "@/hooks/use-colors";
-import { SearchTabs, type SearchType } from "@/components/SearchTabs";
 import { useSearchWords } from "@/hooks/use-search-words";
 
 export default function HomeScreen() {
   const [query, setQuery] = useState("");
-  const [searchType, setSearchType] = useState<SearchType>("all");
   const colors = useColors();
 
-  const filtered = useSearchWords({ query, searchType });
+  const filtered = useSearchWords(query);
 
   return (
     <ScreenContainer containerClassName="bg-background">
@@ -40,7 +38,7 @@ export default function HomeScreen() {
           <Text style={[styles.searchIcon, { color: colors.muted }]}>🔍</Text>
           <TextInput
             style={[styles.searchInput, { color: colors.foreground }]}
-            placeholder={getPlaceholder(searchType)}
+            placeholder="Buscar por palavra, transliteração, Strong Number..."
             placeholderTextColor={colors.muted}
             value={query}
             onChangeText={setQuery}
@@ -48,8 +46,6 @@ export default function HomeScreen() {
             clearButtonMode="while-editing"
           />
         </View>
-        {/* Search Type Tabs */}
-        <SearchTabs activeTab={searchType} onTabChange={setSearchType} />
       </View>
 
       {/* Lista */}
@@ -73,47 +69,13 @@ export default function HomeScreen() {
         ListHeaderComponent={
           query.trim() && filtered.length > 0 ? (
             <Text style={[styles.resultsCount, { color: colors.muted }]}>
-              {filtered.length} resultado{filtered.length !== 1 ? "s" : ""} encontrado{filtered.length !== 1 ? "s" : ""} ({getSearchTypeLabel(searchType)})
+              {filtered.length} resultado{filtered.length !== 1 ? "s" : ""} encontrado{filtered.length !== 1 ? "s" : ""}
             </Text>
           ) : null
         }
       />
     </ScreenContainer>
   );
-}
-
-function getPlaceholder(searchType: SearchType): string {
-  switch (searchType) {
-    case "strong":
-      return "Ex: H157, 157...";
-    case "translation":
-      return "Buscar por tradução...";
-    case "transliteration":
-      return "Buscar por transliteração...";
-    case "hebrew":
-      return "Buscar por hebraico...";
-    case "category":
-      return "Buscar por categoria...";
-    default:
-      return "Buscar por palavra, transliteração...";
-  }
-}
-
-function getSearchTypeLabel(searchType: SearchType): string {
-  switch (searchType) {
-    case "strong":
-      return "Strong Number";
-    case "translation":
-      return "Tradução";
-    case "transliteration":
-      return "Transliteração";
-    case "hebrew":
-      return "Hebraico";
-    case "category":
-      return "Categoria";
-    default:
-      return "Todos os campos";
-  }
 }
 
 const styles = StyleSheet.create({
