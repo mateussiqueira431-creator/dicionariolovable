@@ -36,13 +36,25 @@ export default function WordDetailScreen() {
   const { isFavorite, toggleFavorite } = useFavorites();
   const colors = useColors();
 
-  const word = HEBREW_WORDS.find((w) => w.id === id);
-
-  if (!word) {
+  // Validar ID antes de procurar
+  if (!id || typeof id !== "string" || id.trim() === "") {
     return (
       <ScreenContainer className="items-center justify-center">
         <Text style={{ color: colors.foreground, fontSize: 16 }}>
-          Palavra não encontrada.
+          ID da palavra inválido.
+        </Text>
+      </ScreenContainer>
+    );
+  }
+
+  // Procurar palavra com ID validado
+  const word = HEBREW_WORDS.find((w) => w && w.id === id.trim());
+
+  if (!word || !word.id) {
+    return (
+      <ScreenContainer className="items-center justify-center">
+        <Text style={{ color: colors.foreground, fontSize: 16 }}>
+          Palavra não encontrada (ID: {id}).
         </Text>
       </ScreenContainer>
     );
