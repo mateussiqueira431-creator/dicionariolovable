@@ -11,7 +11,8 @@ export type WordCategory =
   | "Fé"
   | "Santidade"
   | "Oração"
-  | "Diversos";
+  | "Diversos"
+  | "Personagens Bíblicos";
 
 export interface HebrewWord {
   id: string;

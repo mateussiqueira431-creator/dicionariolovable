@@ -27,6 +27,7 @@ const CATEGORY_COLORS: Record<string, string> = {
   "Fé": "#3A5C1A",
   "Santidade": "#6B3A1A",
   "Oração": "#1A5C6B",
+  "Personagens Bíblicos": "#5C3A1A",
 };
 
 export default function ExploreScreen() {
