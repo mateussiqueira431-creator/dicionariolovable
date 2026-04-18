@@ -2332,17 +2332,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "ʿĀzar descreve ajuda eficaz, muitas vezes atribuída a Deus como socorro em tempos de necessidade.",
     references: ["Salmos 121:2", "Isa\u00edas 41:13", "2 Cr\u00f4nicas 14:11"],
   },
-{
-    id: "237",
-    hebrew: "כָּפַר",
-    transliteration: "Kāfar",
-    translation: "Expiar, cobrir",
-    strongNumber: "H3722",
-    category: "Sabedoria",
-    shortDescription: "Cobrir o pecado por meio de expiação.",
-    fullContent: "Kāfar está na base do conceito de expiação, indicando cobertura do pecado por sacrifício.",
-    references: ["Lev\u00edtico 16:30", "\u00caxodo 30:10", "N\u00fameros 15:25"],
-  },
+
 {
     id: "238",
     hebrew: "גָּבַר",
