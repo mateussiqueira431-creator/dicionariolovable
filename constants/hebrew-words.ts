@@ -5580,3 +5580,20 @@ export const HEBREW_WORDS: HebrewWord[] = [{
   },
 
 ];
+
+export const CATEGORIES = [
+  "Adoração",
+  "Aliança",
+  "Amor",
+  "Criação",
+  "Diversos",
+  "Fé",
+  "Justiça",
+  "Nomes de Deus",
+  "Oração",
+  "Personagens Bíblicos",
+  "Profecia",
+  "Sabedoria",
+  "Salvação",
+  "Santidade",
+];
