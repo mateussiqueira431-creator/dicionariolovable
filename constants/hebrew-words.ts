@@ -4775,6 +4775,17 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Shaag descreve o rugido de leões ou voz poderosa. Também pode representar a voz de Deus em juízo. Indica autoridade e força. O som transmite temor e domínio.",
     references: ["Amós 3:8", "Joel 3:16", "Jeremias 25:30"],
   },
+{
+    id: "108",
+    hebrew: "כָּפַר",
+    transliteration: "kafar",
+    translation: "Cobrir, expiar",
+    strongNumber: "H3722",
+    category: "Salvação",
+    shortDescription: "Ato de expiação. Relacionado ao perdão e reconciliação.",
+    fullContent: "Kafar é um termo central na teologia bíblica, significando expiação ou cobertura do pecado. Está ligado aos sacrifícios que restauram a relação com Deus. Também pode significar purificação. Fundamenta o conceito de redenção no Antigo Testamento.",
+    references: ["Levítico 16:30", "Êxodo 30:10", "Números 15:25"],
+  },
 ];
 export const CATEGORIES = [
   "Adoração",  "Aliança",  "Amor",  "Criação",  "Diversos",  "Fé",  "Justiça",  "Nomes de Deus",  "Oração",  "Profecia",  "Sabedoria",  "Salvação",  "Santidade"
