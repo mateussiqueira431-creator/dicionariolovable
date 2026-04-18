@@ -135,6 +135,27 @@
 - [ ] Salvar checkpoint e reportar ao usuário
 
 
+### Lote 12 (20 palavras)
+- [ ] Aguardar novas palavras do usuário em formato JSON
+- [ ] Validar e processar palavras recebidas
+- [ ] Corrigir categorias inválidas para categorias válidas
+- [ ] Adicionar palavras ao banco de dados (IDs 381-400, total 376 palavras)
+- [ ] Testar integridade dos dados (TypeScript OK, testes passando)
+- [ ] Salvar checkpoint e reportar ao usuário
+
+### Lote 13 (20 palavras)
+- [ ] Aguardar novas palavras do usuário em formato JSON
+- [ ] Validar e processar palavras recebidas
+- [ ] Corrigir categorias inválidas para categorias válidas
+- [ ] Adicionar palavras ao banco de dados (IDs 401-420, total 396 palavras)
+- [ ] Testar integridade dos dados
+- [ ] Salvar checkpoint e reportar ao usuário
+
+### Lote 14+ (Continuação até 500+ palavras)
+- [ ] Continuar recebendo lotes de palavras
+- [ ] Manter padrão de validação e processamento
+- [ ] Expandir até atingir meta de 500+ palavras
+
 ## Nova Feature: Busca por Strong Number
 - [x] Analisar estrutura atual e planejar implementação
 - [x] Criar hook customizado para busca por Strong Number
@@ -143,3 +164,36 @@
 - [x] Testar funcionalidade e validar
 - [x] Refatorar para busca integrada (sem filtros por abas)
 - [x] Salvar checkpoint
+
+## Melhorias de Interface (Fase 2)
+- [ ] Adicionar animações suaves nas transições
+- [ ] Melhorar design da tela de detalhes
+- [ ] Adicionar ícones para categorias
+- [ ] Implementar modo noturno otimizado
+- [ ] Adicionar pull-to-refresh na lista
+
+## Funcionalidades Adicionais (Fase 3)
+- [ ] Sistema de favoritos com sincronização
+- [ ] Histórico de buscas recentes
+- [ ] Compartilhamento de palavras via WhatsApp/Email
+- [ ] Exportar lista de palavras em PDF
+- [ ] Modo estudo com flashcards
+
+## Sistema de Proteção (Fase 4)
+- [ ] Implementar código de ativação local
+- [ ] Adicionar Hardware ID do dispositivo
+- [ ] Criar gerador de códigos de ativação
+- [ ] Tela de ativação na primeira abertura
+- [ ] Validação local sem depender de servidor
+
+## Publicação e Deploy (Fase 5)
+- [ ] Preparar app para publicação
+- [ ] Criar documentação para usuários
+- [ ] Submeter ao App Store (iOS)
+- [ ] Submeter ao Google Play (Android)
+- [ ] Criar landing page de vendas
+
+## Status Atual
+- Total de palavras: 399 (Lotes 1-16 processados)
+- Fase atual: 1 - Expansão do Dicionário
+- Próxima ação: Aguardando novo lote do usuário
