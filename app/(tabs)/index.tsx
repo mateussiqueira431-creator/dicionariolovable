@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import {
   View,
   Text,
@@ -6,6 +6,7 @@ import {
   FlatList,
   StyleSheet,
   Image,
+  BackHandler,
 } from "react-native";
 import { ScreenContainer } from "@/components/screen-container";
 import { WordCard } from "@/components/WordCard";
@@ -16,6 +17,24 @@ import { useSearchWords } from "@/hooks/use-search-words";
 export default function HomeScreen() {
   const [query, setQuery] = useState("");
   const colors = useColors();
+
+  // Handle back button to clear search and return to home
+  useEffect(() => {
+    const backHandler = BackHandler.addEventListener(
+      "hardwareBackPress",
+      () => {
+        // Always clear search when back is pressed, preventing app exit
+        if (query.trim()) {
+          setQuery("");
+          return true; // Prevent default back behavior
+        }
+        // If search is already empty, allow normal back behavior
+        return false;
+      }
+    );
+
+    return () => backHandler.remove();
+  }, [query]);
 
   const filtered = useSearchWords(query);
 
@@ -37,6 +56,12 @@ export default function HomeScreen() {
         <View style={[styles.searchContainer, { backgroundColor: colors.background, borderColor: colors.border }]}>
           <Text style={[styles.searchIcon, { color: colors.muted }]}>🔍</Text>
           <TextInput
+            ref={(input) => {
+              if (input && query === "") {
+                // Auto-focus when search is cleared
+                input.blur();
+              }
+            }}
             style={[styles.searchInput, { color: colors.foreground }]}
             placeholder="Buscar por palavra, transliteração, Strong Number..."
             placeholderTextColor={colors.muted}
