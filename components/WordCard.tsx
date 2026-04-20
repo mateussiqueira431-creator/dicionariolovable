@@ -25,6 +25,7 @@ const CATEGORY_COLORS: Record<string, string> = {
   "Santidade": "#6B3A1A",
   "Oração": "#1A5C6B",
   "Personagens Bíblicos": "#5C3A1A",
+  "Lugares": "#2A5C6B",
 };
 
 export function WordCard({ word }: WordCardProps) {
