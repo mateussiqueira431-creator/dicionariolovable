@@ -848,7 +848,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Levítico 15", "Números 19:19", "João 3:23"],
   },
 {
-    id: "80",
+    id: "78",
     hebrew: "זָכַר",
     transliteration: "Zachar",
     translation: "Lembrar, rememorar",
@@ -859,7 +859,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Deuteronômio 8:2", "Salmos 77:11", "Lucas 22:19"],
   },
 {
-    id: "81",
+    id: "79",
     hebrew: "שָׁכַח",
     transliteration: "Shachach",
     translation: "Esquecer",
@@ -870,7 +870,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Deuteronômio 8:11", "Salmos 42:9", "Hebreus 13:2"],
   },
 {
-    id: "82",
+    id: "80",
     hebrew: "שׁוּעַ",
     transliteration: "Shua",
     translation: "Clamar, gritar",
@@ -881,7 +881,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 27:7", "Isaías 58:1", "Romanos 8:15"],
   },
 {
-    id: "83",
+    id: "81",
     hebrew: "קוֹל",
     transliteration: "Kol",
     translation: "Voz, som",
@@ -892,7 +892,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 3:8", "Salmos 29:3-9", "João 10:3-4"],
   },
 {
-    id: "84",
+    id: "82",
     hebrew: "שִׁמְעַ",
     transliteration: "Shema",
     translation: "Ouvir, escutar",
@@ -903,7 +903,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Deuteronômio 6:4-5", "Salmos 81:8", "Hebreus 3:7-8"],
   },
 {
-    id: "85",
+    id: "83",
     hebrew: "עָנָה",
     transliteration: "Anah",
     translation: "Responder, ouvir",
@@ -914,7 +914,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 27:7", "Salmos 91:15", "Provérbios 27:11"],
   },
 {
-    id: "86",
+    id: "84",
     hebrew: "דִּבֵּר",
     transliteration: "Dibber",
     translation: "Falar, dizer",
@@ -925,7 +925,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 33:6", "Provérbios 18:21", "Mateus 12:34"],
   },
 {
-    id: "87",
+    id: "85",
     hebrew: "נָשָׂא",
     transliteration: "Nasa",
     translation: "Levantar, elevar, carregar",
@@ -936,7 +936,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 24:7-10", "João 1:29", "Isaías 53:11"],
   },
 {
-    id: "88",
+    id: "86",
     hebrew: "בּוֹא",
     transliteration: "Boh",
     translation: "Entrar, vir, chegar",
@@ -947,7 +947,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Hebreus 4:3-11", "Salmos 100:4", "Apocalipse 3:20"],
   },
 {
-    id: "89",
+    id: "87",
     hebrew: "יָצָא",
     transliteration: "Yatzah",
     translation: "Sair, partir, emergir",
@@ -958,7 +958,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 12:37", "Jeremias 1:17", "Apocalipse 3:12"],
   },
 {
-    id: "90",
+    id: "88",
     hebrew: "הָלַךְ",
     transliteration: "Halach",
     translation: "Andar, caminhar, ir",
@@ -969,7 +969,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 5:24", "Miquéias 6:8", "1 João 1:7"],
   },
 {
-    id: "91",
+    id: "89",
     hebrew: "דָּרַךְ",
     transliteration: "Darach",
     translation: "Pisar, caminhar, caminho",
@@ -980,7 +980,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 23:3", "Provérbios 3:6", "Mateus 7:13-14"],
   },
 {
-    id: "92",
+    id: "90",
     hebrew: "עָלָה",
     transliteration: "Alah",
     translation: "Subir, ascender, oferecer",
@@ -991,7 +991,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 24:3-4", "Isaías 2:3", "Atos 1:9-11"],
   },
 {
-    id: "93",
+    id: "91",
     hebrew: "יָרַד",
     transliteration: "Yarad",
     translation: "Descer, baixar",
@@ -1002,7 +1002,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 3:8", "João 3:13", "Efésios 4:8-10"],
   },
 {
-    id: "94",
+    id: "92",
     hebrew: "נָפַל",
     transliteration: "Napal",
     translation: "Cair, derrotar",
@@ -1013,7 +1013,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 3:6", "Salmos 95:6", "Romanos 3:23"],
   },
 {
-    id: "95",
+    id: "93",
     hebrew: "עָמַד",
     transliteration: "Amad",
     translation: "Estar de pé, permanecer",
@@ -1024,7 +1024,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 14:13", "Efésios 6:14", "2 Timóteo 2:19"],
   },
 {
-    id: "96",
+    id: "94",
     hebrew: "שׁוּקַם",
     transliteration: "Shukam",
     translation: "Levantar-se, ressuscitar",
@@ -1035,7 +1035,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Coríntios 15:4", "Romanos 6:9", "João 11:25-26"],
   },
 {
-    id: "97",
+    id: "95",
     hebrew: "מוּת",
     transliteration: "Mut",
     translation: "Morrer, morte",
@@ -1046,7 +1046,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Romanos 6:23", "1 Coríntios 15:55-57", "Hebreus 2:14-15"],
   },
 {
-    id: "98",
+    id: "96",
     hebrew: "חַיָּה",
     transliteration: "Chayah",
     translation: "Viver, vida",
@@ -1057,7 +1057,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["João 10:10", "João 14:6", "Romanos 6:23"],
   },
 {
-    id: "99",
+    id: "97",
     hebrew: "נֶפֶשׁ",
     transliteration: "Nefesh",
     translation: "Alma, vida, ser",
@@ -1068,7 +1068,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Mateus 16:26", "Salmos 23:3", "1 Pedro 2:25"],
   },
 {
-    id: "112",
+    id: "98",
     hebrew: "אַבְרָהָם",
     transliteration: "Avraham",
     translation: "Abraão, pai de muitos",
@@ -1079,7 +1079,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 12:1", "Gênesis 17:5", "Romanos 4:16", "Hebreus 11:8", "Tiago 2:23"],
   },
 {
-    id: "113",
+    id: "99",
     hebrew: "יִצְחָק",
     transliteration: "Yitzchak",
     translation: "Isaque, riso",
@@ -1090,7 +1090,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 21:3", "Gênesis 22:2", "Hebreus 11:17", "Gênesis 26:1", "Gênesis 27:1"],
   },
 {
-    id: "114",
+    id: "100",
     hebrew: "יַעֲקֹב",
     transliteration: "Yaakov",
     translation: "Jacó, suplantador",
@@ -1101,7 +1101,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 25:26", "Gênesis 32:28", "Romanos 9:13", "Gênesis 28:12", "Gênesis 49:1"],
   },
 {
-    id: "115",
+    id: "101",
     hebrew: "יוֹסֵף",
     transliteration: "Yosef",
     translation: "José, acréscimo",
@@ -1112,7 +1112,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 37:2", "Gênesis 39:1", "Gênesis 50:20", "Gênesis 41:39", "Hebreus 11:22"],
   },
 {
-    id: "116",
+    id: "102",
     hebrew: "מוֹשֶׁה",
     transliteration: "Moshe",
     translation: "Moisés, tirado da água",
@@ -1123,7 +1123,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 2:10", "Êxodo 3:4", "Deuteronômio 34:10", "Êxodo 12:37", "Êxodo 19:1"],
   },
 {
-    id: "117",
+    id: "103",
     hebrew: "אַהְרֹן",
     transliteration: "Aharon",
     translation: "Arão, montanha luminosa",
@@ -1134,7 +1134,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 4:14", "Êxodo 28:1", "Hebreus 5:4", "Êxodo 32:1", "Levítico 10:1"],
   },
 {
-    id: "118",
+    id: "104",
     hebrew: "דָּוִד",
     transliteration: "David",
     translation: "Davi, amado",
@@ -1145,7 +1145,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Samuel 16:13", "1 Samuel 17:37", "Salmos 23:1", "2 Samuel 5:1", "1 Reis 2:10"],
   },
 {
-    id: "119",
+    id: "105",
     hebrew: "שְׁלֹמֹה",
     transliteration: "Shlomo",
     translation: "Salomão, paz",
@@ -1156,7 +1156,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Reis 3:12", "1 Reis 4:29", "2 Crônicas 1:11", "1 Reis 6:1", "1 Reis 10:1"],
   },
 {
-    id: "120",
+    id: "106",
     hebrew: "אֵלִיָּה",
     transliteration: "Eliyahu",
     translation: "Elias, meu Deus é Javé",
@@ -1167,7 +1167,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Reis 17:1", "1 Reis 18:36", "2 Reis 2:11", "Mateus 17:3", "Malaquias 4:5"],
   },
 {
-    id: "123",
+    id: "107",
     hebrew: "נַעַר",
     transliteration: "Naar",
     translation: "Jovem, rapaz, menino, servo",
@@ -1178,7 +1178,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "124",
+    id: "108",
     hebrew: "יַלְדָּה",
     transliteration: "Yaldah",
     translation: "Menina, rapariga, criança",
@@ -1189,7 +1189,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "125",
+    id: "109",
     hebrew: "אֹיֵב",
     transliteration: "Oyev",
     translation: "Inimigo, adversário, hostil",
@@ -1200,7 +1200,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "126",
+    id: "110",
     hebrew: "אוֹהֵב",
     transliteration: "Ohev",
     translation: "Amante, aquele que ama",
@@ -1211,7 +1211,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "127",
+    id: "111",
     hebrew: "גּוֹאֵל",
     transliteration: "Goel",
     translation: "Resgatador, redentor, vingador",
@@ -1222,7 +1222,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "128",
+    id: "112",
     hebrew: "שֹׁפֵט",
     transliteration: "Shofet",
     translation: "Juiz, magistrado, árbitro",
@@ -1233,7 +1233,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "129",
+    id: "113",
     hebrew: "שֹׁטֵר",
     transliteration: "Shoter",
     translation: "Oficial, escrivão, funcionário",
@@ -1244,7 +1244,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "130",
+    id: "114",
     hebrew: "נָשִׂיא",
     transliteration: "Nasi",
     translation: "Príncipe, chefe, presidente",
@@ -1255,7 +1255,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "131",
+    id: "115",
     hebrew: "עִיר",
     transliteration: "Ir",
     translation: "Cidade, metrópole, assentamento",
@@ -1266,7 +1266,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "132",
+    id: "116",
     hebrew: "כְּפָר",
     transliteration: "Kefar",
     translation: "Aldeia, vila, pequena cidade",
@@ -1277,7 +1277,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "133",
+    id: "117",
     hebrew: "מִגְדָּל",
     transliteration: "Migdal",
     translation: "Torre, fortaleza, estrutura alta",
@@ -1288,7 +1288,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "134",
+    id: "118",
     hebrew: "שַׁעַר",
     transliteration: "Shaar",
     translation: "Portão, entrada, abertura",
@@ -1299,7 +1299,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "135",
+    id: "119",
     hebrew: "חוֹמָה",
     transliteration: "Choma",
     translation: "Muro, parede, fortificação",
@@ -1310,7 +1310,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "136",
+    id: "120",
     hebrew: "שָׂדֶה",
     transliteration: "Sadeh",
     translation: "Campo, terra cultivada, prado",
@@ -1321,7 +1321,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "137",
+    id: "121",
     hebrew: "כֶּרֶם",
     transliteration: "Kerem",
     translation: "Vinha, plantação de uva",
@@ -1332,7 +1332,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "138",
+    id: "122",
     hebrew: "רֹעֶה",
     transliteration: "Roeh",
     translation: "Pastor, aquele que apascenta",
@@ -1343,7 +1343,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "139",
+    id: "123",
     hebrew: "צֹאן",
     transliteration: "Tzon",
     translation: "Ovelha, rebanho pequeno",
@@ -1354,7 +1354,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "140",
+    id: "124",
     hebrew: "בָּקָר",
     transliteration: "Baqar",
     translation: "Gado, rebanho de bois",
@@ -1365,7 +1365,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "141",
+    id: "125",
     hebrew: "חֲמוֹר",
     transliteration: "Chamor",
     translation: "Asno, jumento, animal de carga",
@@ -1376,7 +1376,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "142",
+    id: "126",
     hebrew: "סוּס",
     transliteration: "Sus",
     translation: "Cavalo, animal de guerra",
@@ -1387,7 +1387,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "145",
+    id: "127",
     hebrew: "רֶשֶׁת",
     transliteration: "Reshet",
     translation: "Rede, armadilha, trama",
@@ -1398,7 +1398,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "146",
+    id: "128",
     hebrew: "מַטֶּה",
     transliteration: "Mateh",
     translation: "Vara, bastão, cajado, tribo",
@@ -1409,7 +1409,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "147",
+    id: "129",
     hebrew: "מַקֵּל",
     transliteration: "Makkel",
     translation: "Vara, bastão, bengala",
@@ -1420,7 +1420,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "148",
+    id: "130",
     hebrew: "חֶבֶל",
     transliteration: "Chevel",
     translation: "Corda, fio, linha, região",
@@ -1431,7 +1431,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "149",
+    id: "131",
     hebrew: "כֶּתֶר",
     transliteration: "Keter",
     translation: "Coroa, diadema, ornamento",
@@ -1442,7 +1442,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "150",
+    id: "132",
     hebrew: "נֵזֶר",
     transliteration: "Nezer",
     translation: "Coroa, diadema, consagração",
@@ -1453,7 +1453,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "151",
+    id: "133",
     hebrew: "טַבַּעַת",
     transliteration: "Tabaat",
     translation: "Anel, anelado, circular",
@@ -1464,7 +1464,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "152",
+    id: "134",
     hebrew: "שׁוּלְחָן",
     transliteration: "Shulchan",
     translation: "Mesa, móvel para refeições",
@@ -1475,7 +1475,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "153",
+    id: "135",
     hebrew: "כּוֹס",
     transliteration: "Kos",
     translation: "Cálice, taça, xícara",
@@ -1486,7 +1486,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "154",
+    id: "136",
     hebrew: "קְעָרָה",
     transliteration: "Kearah",
     translation: "Tigela, bacia, prato",
@@ -1497,7 +1497,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "155",
+    id: "137",
     hebrew: "נֵר",
     transliteration: "Ner",
     translation: "Lâmpada, vela, luz",
@@ -1508,7 +1508,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "156",
+    id: "138",
     hebrew: "לַפִּיד",
     transliteration: "Lapid",
     translation: "Tocha, facho, chama",
@@ -1519,7 +1519,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "157",
+    id: "139",
     hebrew: "בֶּגֶד",
     transliteration: "Beged",
     translation: "Roupa, vestiário, traje",
@@ -1530,7 +1530,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "158",
+    id: "140",
     hebrew: "כֻּתֹּנֶת",
     transliteration: "Kuttonet",
     translation: "Túnica, veste interior",
@@ -1541,7 +1541,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "160",
+    id: "141",
     hebrew: "אֵפוֹד",
     transliteration: "Efod",
     translation: "Éfode, veste sacerdotal",
@@ -1552,7 +1552,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "161",
+    id: "142",
     hebrew: "חֹשֶׁן",
     transliteration: "Choshen",
     translation: "Peitoral, peça do éfode",
@@ -1563,7 +1563,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "162",
+    id: "143",
     hebrew: "מִצְנֶפֶת",
     transliteration: "Mitznefet",
     translation: "Turbante, tiara, cobertura",
@@ -1574,7 +1574,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "163",
+    id: "144",
     hebrew: "אַבְנֵט",
     transliteration: "Avnet",
     translation: "Cinto, faixa, cintura",
@@ -1585,7 +1585,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "164",
+    id: "145",
     hebrew: "נַעַל",
     transliteration: "Naal",
     translation: "Sandália, sapato, calçado",
@@ -1596,7 +1596,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "165",
+    id: "146",
     hebrew: "סַנְדָּל",
     transliteration: "Sandal",
     translation: "Sandália, calçado aberto",
@@ -1607,7 +1607,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "166",
+    id: "147",
     hebrew: "דֶּלֶת",
     transliteration: "Delet",
     translation: "Porta, batente, entrada",
@@ -1618,7 +1618,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "167",
+    id: "148",
     hebrew: "מַפְתֵּחַ",
     transliteration: "Maftach",
     translation: "Chave, abertura, acesso",
@@ -1629,7 +1629,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "168",
+    id: "149",
     hebrew: "כִּסֵּא",
     transliteration: "Kisse",
     translation: "Trono, assento de autoridade",
@@ -1640,7 +1640,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "169",
+    id: "150",
     hebrew: "סַפְסָל",
     transliteration: "Safssal",
     translation: "Banco, assento, cadeira",
@@ -1651,7 +1651,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "170",
+    id: "151",
     hebrew: "מִשְׁכָּב",
     transliteration: "Mishkab",
     translation: "Leito, cama, repouso",
@@ -1662,7 +1662,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "171",
+    id: "152",
     hebrew: "כָּר",
     transliteration: "Kar",
     translation: "Almofada, travesseiro",
@@ -1673,7 +1673,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "172",
+    id: "153",
     hebrew: "שַׂק",
     transliteration: "Sak",
     translation: "Saco, bolsa, cilício",
@@ -1684,7 +1684,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "174",
+    id: "154",
     hebrew: "מַסָּךְ",
     transliteration: "Masak",
     translation: "Véu, cortina, cobertura",
@@ -1695,7 +1695,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "175",
+    id: "155",
     hebrew: "פָּרֹכֶת",
     transliteration: "Parochet",
     translation: "Véu, cortina do santuário",
@@ -1706,7 +1706,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "176",
+    id: "156",
     hebrew: "מִזְרָק",
     transliteration: "Mizrak",
     translation: "Bacia, tigela, recipiente",
@@ -1717,7 +1717,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "177",
+    id: "157",
     hebrew: "מַחְתָּה",
     transliteration: "Machtah",
     translation: "Pá, pá de fogo, instrumento",
@@ -1728,7 +1728,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "178",
+    id: "158",
     hebrew: "מַחֲנֶה",
     transliteration: "Machaneh",
     translation: "Acampamento, campo, exército",
@@ -1739,7 +1739,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "179",
+    id: "159",
     hebrew: "צָרָה",
     transliteration: "Tzarah",
     translation: "Angústia, tribulação, aflição",
@@ -1750,7 +1750,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "180",
+    id: "160",
     hebrew: "רָעָב",
     transliteration: "Raav",
     translation: "Fome, escassez, carência",
@@ -1761,7 +1761,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "181",
+    id: "161",
     hebrew: "שָׂבָע",
     transliteration: "Savah",
     translation: "Saciado, satisfeito, farto",
@@ -1772,7 +1772,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "182",
+    id: "162",
     hebrew: "צָמָא",
     transliteration: "Tzamah",
     translation: "Sede, desejo ardente",
@@ -1783,7 +1783,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "183",
+    id: "163",
     hebrew: "שָׂמֵחַ",
     transliteration: "Sameach",
     translation: "Alegre, feliz, contente",
@@ -1794,7 +1794,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "184",
+    id: "164",
     hebrew: "עָצֵב",
     transliteration: "Atzev",
     translation: "Triste, melancólico, angustiado",
@@ -1805,7 +1805,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "185",
+    id: "165",
     hebrew: "בּוֹשׁ",
     transliteration: "Bosh",
     translation: "Envergonhado, confundido, humilhado",
@@ -1816,7 +1816,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "186",
+    id: "166",
     hebrew: "חָזָק",
     transliteration: "Chazak",
     translation: "Forte, poderoso, vigoroso",
@@ -1827,7 +1827,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "187",
+    id: "167",
     hebrew: "חָלָשׁ",
     transliteration: "Chalash",
     translation: "Fraco, enfermo, debilitado",
@@ -1838,7 +1838,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "188",
+    id: "168",
     hebrew: "יָפֶה",
     transliteration: "Yafeh",
     translation: "Belo, formoso, agradável",
@@ -1849,7 +1849,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "189",
+    id: "169",
     hebrew: "כָּעוּר",
     transliteration: "Kaur",
     translation: "Feio, deformado, desagradável",
@@ -1860,7 +1860,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "190",
+    id: "170",
     hebrew: "קָרוֹב",
     transliteration: "Karov",
     translation: "Próximo, perto, vizinho",
@@ -1871,7 +1871,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "191",
+    id: "171",
     hebrew: "רָחוֹק",
     transliteration: "Rachok",
     translation: "Distante, longe, afastado",
@@ -1882,7 +1882,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "192",
+    id: "172",
     hebrew: "מְהֵרָה",
     transliteration: "Meherah",
     translation: "Rapidamente, depressa, celeridade",
@@ -1893,7 +1893,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "193",
+    id: "173",
     hebrew: "לְאַט",
     transliteration: "Leat",
     translation: "Lentamente, devagar, com calma",
@@ -1904,7 +1904,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "194",
+    id: "174",
     hebrew: "רַב",
     transliteration: "Rav",
     translation: "Muito, abundante, numeroso",
@@ -1915,7 +1915,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "195",
+    id: "175",
     hebrew: "מְעַט",
     transliteration: "Meat",
     translation: "Pouco, pequeno, escasso",
@@ -1926,7 +1926,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "196",
+    id: "176",
     hebrew: "כָּבֵד",
     transliteration: "Kaved",
     translation: "Pesado, grave, importante",
@@ -1937,7 +1937,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "197",
+    id: "177",
     hebrew: "קַל",
     transliteration: "Kal",
     translation: "Leve, ligeiro, fácil",
@@ -1948,7 +1948,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "198",
+    id: "178",
     hebrew: "חָם",
     transliteration: "Cham",
     translation: "Quente, ardente, abrasador",
@@ -1959,7 +1959,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "200",
+    id: "179",
     hebrew: "יָבֵשׁ",
     transliteration: "Yavesh",
     translation: "Seco, árido, ressecado",
@@ -1970,7 +1970,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "201",
+    id: "180",
     hebrew: "לַח",
     transliteration: "Lach",
     translation: "Úmido, molhado, fresco",
@@ -1981,7 +1981,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "202",
+    id: "181",
     hebrew: "נָכוֹן",
     transliteration: "Nachon",
     translation: "Correto, reto, apropriado",
@@ -1992,7 +1992,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "203",
+    id: "182",
     hebrew: "שֶׁקֶר",
     transliteration: "Sheker",
     translation: "Mentira, falsidade, engano",
@@ -2003,7 +2003,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "204",
+    id: "183",
     hebrew: "צֶדֶק",
     transliteration: "Tzedek",
     translation: "Justiça, retidão, integridade",
@@ -2014,7 +2014,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "205",
+    id: "184",
     hebrew: "תֹּם",
     transliteration: "Tom",
     translation: "Integridade, perfeição, inocência",
@@ -2025,7 +2025,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "206",
+    id: "185",
     hebrew: "עָקֹב",
     transliteration: "Akov",
     translation: "Torto, enganador, fraudulento",
@@ -2036,7 +2036,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "207",
+    id: "186",
     hebrew: "יָשָׁר",
     transliteration: "Yashar",
     translation: "Reto, direto, correto",
@@ -2047,7 +2047,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "208",
+    id: "187",
     hebrew: "פֶּשַׁע",
     transliteration: "Pesha",
     translation: "Transgressão, rebelião, pecado",
@@ -2058,7 +2058,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "209",
+    id: "188",
     hebrew: "אָשָׁם",
     transliteration: "Asham",
     translation: "Culpado, transgressor, ofensor",
@@ -2069,7 +2069,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "210",
+    id: "189",
     hebrew: "חֵרֶם",
     transliteration: "Cherem",
     translation: "Interdição, proscrição, maldição",
@@ -2080,7 +2080,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "211",
+    id: "190",
     hebrew: "נֶדֶר",
     transliteration: "Neder",
     translation: "Voto, promessa solene",
@@ -2091,7 +2091,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "212",
+    id: "191",
     hebrew: "תְּרוּמָה",
     transliteration: "Terumah",
     translation: "Oferta, contribuição, dádiva",
@@ -2102,7 +2102,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "213",
+    id: "192",
     hebrew: "מַעֲשֵׂר",
     transliteration: "Maaser",
     translation: "Dízimo, décima parte",
@@ -2113,7 +2113,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "215",
+    id: "193",
     hebrew: "עוֹלָה",
     transliteration: "Olah",
     translation: "Holocausto, oferta queimada",
@@ -2124,7 +2124,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "218",
+    id: "194",
     hebrew: "שְׁלָמִים",
     transliteration: "Shelamim",
     translation: "Oferta de paz, sacrifício de comunhão",
@@ -2135,7 +2135,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "219",
+    id: "195",
     hebrew: "תּוֹדָה",
     transliteration: "Todah",
     translation: "Ação de graças, louvor",
@@ -2146,7 +2146,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:1", "Êxodo 3:14", "Deuteronômio 6:4", "Salmos 23:1", "Isaías 40:28"],
   },
 {
-    id: "220",
+    id: "196",
     hebrew: "בָּחַר",
     transliteration: "Bāḥar",
     translation: "Escolher, eleger",
@@ -2157,7 +2157,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Deuteronômio 7:6", "1 Samuel 16:8", "Isaías 41:8"],
   },
 {
-    id: "221",
+    id: "197",
     hebrew: "כָּתַב",
     transliteration: "Kāṯaḇ",
     translation: "Escrever, registrar",
@@ -2168,7 +2168,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 31:18", "Deuteronômio 6:9", "Jeremias 30:2"],
   },
 {
-    id: "222",
+    id: "198",
     hebrew: "תּוֹעֵבָה",
     transliteration: "Toʿevah",
     translation: "Abominação, coisa detestável",
@@ -2179,7 +2179,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Deuteronômio 7:25", "Provérbios 6:16", "Ezequiel 8:6"],
   },
 {
-    id: "223",
+    id: "199",
     hebrew: "שָׁחָה",
     transliteration: "Shāḥāh",
     translation: "Prostrar-se, adorar",
@@ -2190,7 +2190,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 22:5", "Êxodo 34:8", "Salmos 95:6"],
   },
 {
-    id: "224",
+    id: "200",
     hebrew: "מַשָּׂא",
     transliteration: "Massāʾ",
     translation: "Carga, oráculo, peso",
@@ -2201,7 +2201,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 13:1", "Naum 1:1", "Habacuque 1:1"],
   },
 {
-    id: "225",
+    id: "201",
     hebrew: "סֶלָה",
     transliteration: "Selāh",
     translation: "Pausa, reflexão",
@@ -2212,7 +2212,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 3:2", "Salmos 24:6", "Habacuque 3:3"],
   },
 {
-    id: "226",
+    id: "202",
     hebrew: "חָרַשׁ",
     transliteration: "Ḥāraš",
     translation: "Silenciar, ficar quieto",
@@ -2223,7 +2223,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 83:1", "Isaías 42:14", "Juízes 18:9"],
   },
 {
-    id: "227",
+    id: "203",
     hebrew: "פֶּלֶא",
     transliteration: "Peleʾ",
     translation: "Maravilha, milagre",
@@ -2234,7 +2234,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 15:11", "Salmos 77:14", "Isaías 9:6"],
   },
 {
-    id: "228",
+    id: "204",
     hebrew: "רָדַף",
     transliteration: "Rāḏaph",
     translation: "Perseguir, correr atrás",
@@ -2245,7 +2245,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 23:6", "Gênesis 14:14", "Provérbios 21:21"],
   },
 {
-    id: "229",
+    id: "205",
     hebrew: "כָּנַף",
     transliteration: "Kānaf",
     translation: "Asa, borda, extremidade",
@@ -2256,7 +2256,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 91:4", "Rute 2:12", "Malaquias 4:2"],
   },
 {
-    id: "230",
+    id: "206",
     hebrew: "חָפֵץ",
     transliteration: "Ḥāfēṣ",
     translation: "Desejar, ter prazer",
@@ -2267,7 +2267,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 1:2", "Isa\u00edas 53:10", "Prov\u00e9rbios 3:12"],
   },
 {
-    id: "231",
+    id: "207",
     hebrew: "נָגַד",
     transliteration: "Nāgaḏ",
     translation: "Declarar, anunciar",
@@ -2278,7 +2278,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 19:1", "Isa\u00edas 48:3", "1 Samuel 3:18"],
   },
 {
-    id: "232",
+    id: "208",
     hebrew: "שָׁלַח",
     transliteration: "Shālaḥ",
     translation: "Enviar, estender",
@@ -2289,7 +2289,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 3:10", "Isa\u00edas 6:8", "Jeremias 1:7"],
   },
 {
-    id: "233",
+    id: "209",
     hebrew: "קָדַשׁ",
     transliteration: "Qādaš",
     translation: "Santificar, separar",
@@ -2300,7 +2300,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 19:10", "Lev\u00edtico 20:7", "Josu\u00e9 3:5"],
   },
 {
-    id: "234",
+    id: "210",
     hebrew: "בָּנָה",
     transliteration: "Bānāh",
     translation: "Construir, edificar",
@@ -2311,7 +2311,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 11:4", "Salmos 127:1", "Neemias 2:17"],
   },
 {
-    id: "235",
+    id: "211",
     hebrew: "שָׁבַר",
     transliteration: "Shāḇar",
     translation: "Quebrar, destruir",
@@ -2322,7 +2322,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 51:17", "Jeremias 19:11", "Isa\u00edas 14:5"],
   },
 {
-    id: "236",
+    id: "212",
     hebrew: "עָזַר",
     transliteration: "ʿĀzar",
     translation: "Ajudar, socorrer",
@@ -2333,7 +2333,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 121:2", "Isa\u00edas 41:13", "2 Cr\u00f4nicas 14:11"],
   },
 {
-    id: "238",
+    id: "213",
     hebrew: "גָּבַר",
     transliteration: "Gāḇar",
     translation: "Prevalecer, ser forte",
@@ -2344,7 +2344,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 103:11", "G\u00eanesis 7:18", "2 Samuel 11:23"],
   },
 {
-    id: "239",
+    id: "214",
     hebrew: "חָנַן",
     transliteration: "Ḥānan",
     translation: "Ser gracioso, mostrar favor",
@@ -2355,7 +2355,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 33:19", "Salmos 67:1", "Isa\u00edas 30:18"],
   },
 {
-    id: "240",
+    id: "215",
     hebrew: "יָסַף",
     transliteration: "Yāsaph",
     translation: "Acrescentar, aumentar",
@@ -2366,7 +2366,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 4:2", "Isa\u00edas 29:14", "Eclesiastes 1:18"],
   },
 {
-    id: "241",
+    id: "216",
     hebrew: "לָקַח",
     transliteration: "Lāqaḥ",
     translation: "Tomar, receber",
@@ -2377,7 +2377,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 2:15", "\u00caxodo 12:21", "Prov\u00e9rbios 4:2"],
   },
 {
-    id: "242",
+    id: "217",
     hebrew: "מָצָא",
     transliteration: "Māṣāʾ",
     translation: "Encontrar, descobrir",
@@ -2388,7 +2388,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 6:8", "Prov\u00e9rbios 8:35", "Jeremias 29:13"],
   },
 {
-    id: "243",
+    id: "218",
     hebrew: "נָתַן",
     transliteration: "Nāṯan",
     translation: "Dar, conceder",
@@ -2399,7 +2399,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 1:29", "Salmos 84:11", "Prov\u00e9rbios 3:27"],
   },
 {
-    id: "244",
+    id: "219",
     hebrew: "עָשָׂה",
     transliteration: "ʿĀśāh",
     translation: "Fazer, realizar",
@@ -2410,7 +2410,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 1:7", "\u00caxodo 20:9", "Eclesiastes 3:1"],
   },
 {
-    id: "245",
+    id: "220",
     hebrew: "פָּקַד",
     transliteration: "Pāqaḏ",
     translation: "Visitar, designar",
@@ -2421,7 +2421,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 21:1", "\u00caxodo 32:34", "Jeremias 23:2"],
   },
 {
-    id: "246",
+    id: "221",
     hebrew: "צָמַח",
     transliteration: "Ṣāmaḥ",
     translation: "Crescer, brotar",
@@ -2432,7 +2432,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 61:11", "Zacarias 6:12", "Gênesis 2:9"],
   },
 {
-    id: "247",
+    id: "222",
     hebrew: "זָמַר",
     transliteration: "Zāmar",
     translation: "Cantar louvores, fazer música",
@@ -2443,7 +2443,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 47:6", "Salmos 98:5", "Ju\u00edzes 5:3"],
   },
 {
-    id: "248",
+    id: "223",
     hebrew: "טָמֵא",
     transliteration: "Ṭāmēʾ",
     translation: "Impuro, contaminado",
@@ -2454,7 +2454,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Lev\u00edtico 11:4", "Lev\u00edtico 15:2", "Isa\u00edas 6:5"],
   },
 {
-    id: "249",
+    id: "224",
     hebrew: "יָדַע",
     transliteration: "Yādaʿ",
     translation: "Conhecer, experimentar",
@@ -2465,7 +2465,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 4:1", "Jeremias 1:5", "Salmos 46:10"],
   },
 {
-    id: "250",
+    id: "225",
     hebrew: "כָּרַת",
     transliteration: "Kāraṯ",
     translation: "Cortar, estabelecer aliança",
@@ -2476,7 +2476,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 15:18", "\u00caxodo 24:8", "Jeremias 34:18"],
   },
 {
-    id: "251",
+    id: "226",
     hebrew: "לָמַד",
     transliteration: "Lāmaḏ",
     translation: "Aprender, ensinar",
@@ -2487,7 +2487,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Deuteron\u00f4mio 5:1", "Salmos 119:12", "Isa\u00edas 2:3"],
   },
 {
-    id: "252",
+    id: "227",
     hebrew: "מָשַׁח",
     transliteration: "Māšaḥ",
     translation: "Ungir",
@@ -2498,7 +2498,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Samuel 16:13", "\u00caxodo 30:30", "Salmos 89:20"],
   },
 {
-    id: "253",
+    id: "228",
     hebrew: "נָחַם",
     transliteration: "Nāḥam",
     translation: "Consolar, arrepender-se",
@@ -2509,7 +2509,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 6:6", "Isa\u00edas 40:1", "J\u00f3 42:6"],
   },
 {
-    id: "254",
+    id: "229",
     hebrew: "סָבַב",
     transliteration: "Sāḇaḇ",
     translation: "Cercar, rodear",
@@ -2520,7 +2520,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 34:7", "Josu\u00e9 6:3", "Salmos 125:2"],
   },
 {
-    id: "255",
+    id: "230",
     hebrew: "עָטַף",
     transliteration: "ʿĀṭaph",
     translation: "Desfalecer, envolver",
@@ -2531,7 +2531,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 61:2", "Jonas 2:7", "Lamenta\u00e7\u00f5es 2:12"],
   },
 {
-    id: "256",
+    id: "231",
     hebrew: "פָּחַד",
     transliteration: "Pāḥaḏ",
     translation: "Temer, ter medo",
@@ -2542,7 +2542,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 2:10", "J\u00f3 4:14", "Prov\u00e9rbios 1:26"],
   },
 {
-    id: "257",
+    id: "232",
     hebrew: "צָרַר",
     transliteration: "Ṣārar",
     translation: "Oprimir, apertar",
@@ -2553,7 +2553,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 118:5", "Ju\u00edzes 10:9", "1 Samuel 30:6"],
   },
 {
-    id: "258",
+    id: "233",
     hebrew: "קָנָא",
     transliteration: "Qānāʾ",
     translation: "Ter zelo, ser ciumento",
@@ -2564,7 +2564,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 20:5", "Zacarias 1:14", "Naum 1:2"],
   },
 {
-    id: "259",
+    id: "234",
     hebrew: "רָחַף",
     transliteration: "Rāḥaph",
     translation: "Pairar, mover-se suavemente",
@@ -2575,7 +2575,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 1:2", "Deuteron\u00f4mio 32:11", "Jeremias 23:9"],
   },
 {
-    id: "260",
+    id: "235",
     hebrew: "תָּמַם",
     transliteration: "Tāmam",
     translation: "Completar, terminar",
@@ -2586,7 +2586,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 47:18", "Salmos 102:27", "Ezequiel 15:5"],
   },
 {
-    id: "261",
+    id: "236",
     hebrew: "חָלַץ",
     transliteration: "Ḥālaṣ",
     translation: "Libertar, resgatar",
@@ -2597,7 +2597,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 34:7", "2 Samuel 22:20", "Salmos 18:19"],
   },
 {
-    id: "262",
+    id: "237",
     hebrew: "גָּזַר",
     transliteration: "Gāzar",
     translation: "Decretar, cortar",
@@ -2608,7 +2608,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["J\u00f3 22:28", "Daniel 4:17", "Salmos 2:7"],
   },
 {
-    id: "263",
+    id: "238",
     hebrew: "דָּמָה",
     transliteration: "Dāmāh",
     translation: "Ser semelhante, comparar",
@@ -2619,7 +2619,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 40:18", "Salmos 49:12", "Os\u00e9ias 12:10"],
   },
 {
-    id: "264",
+    id: "239",
     hebrew: "הָרַס",
     transliteration: "Hāras",
     translation: "Destruir, demolir",
@@ -2630,7 +2630,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 19:24", "2 Reis 10:27", "Jeremias 1:10"],
   },
 {
-    id: "265",
+    id: "240",
     hebrew: "זָרַע",
     transliteration: "Zāraʿ",
     translation: "Semear",
@@ -2641,7 +2641,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 26:12", "Oséias 10:12", "Eclesiastes 11:6"],
   },
 {
-    id: "266",
+    id: "241",
     hebrew: "אָשַׁר",
     transliteration: "ʾĀšar",
     translation: "Declarar feliz, considerar bem-aventurado",
@@ -2652,7 +2652,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 1:1", "Prov\u00e9rbios 3:13", "Salmos 32:1"],
   },
 {
-    id: "267",
+    id: "242",
     hebrew: "בָּעַת",
     transliteration: "Bāʿaṯ",
     translation: "Aterrorizar, assustar",
@@ -2663,7 +2663,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Samuel 16:14", "J\u00f3 7:14", "Salmos 18:4"],
   },
 {
-    id: "268",
+    id: "243",
     hebrew: "גָּלַל",
     transliteration: "Gālal",
     translation: "Rolar, remover",
@@ -2674,7 +2674,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 29:3", "Josu\u00e9 5:9", "Salmos 37:5"],
   },
 {
-    id: "269",
+    id: "244",
     hebrew: "דָּחָה",
     transliteration: "Dāḥāh",
     translation: "Rejeitar, afastar",
@@ -2685,7 +2685,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 36:12", "2 Samuel 14:14", "Salmos 118:13"],
   },
 {
-    id: "270",
+    id: "245",
     hebrew: "הָפַךְ",
     transliteration: "Hāphaḵ",
     translation: "Transformar, virar",
@@ -2696,7 +2696,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 19:25", "Salmos 30:11", "1 Samuel 10:6"],
   },
 {
-    id: "271",
+    id: "246",
     hebrew: "זָנַח",
     transliteration: "Zānaḥ",
     translation: "Rejeitar, abandonar",
@@ -2707,7 +2707,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 44:9", "Lamenta\u00e7\u00f5es 5:22", "1 Samuel 15:23"],
   },
 {
-    id: "272",
+    id: "247",
     hebrew: "חָרַד",
     transliteration: "Ḥārad",
     translation: "Tremer, estremecer",
@@ -2718,7 +2718,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 66:2", "Esdras 9:4", "1 Samuel 16:4"],
   },
 {
-    id: "273",
+    id: "248",
     hebrew: "טָרַף",
     transliteration: "Ṭāraph",
     translation: "Despedaçar, dilacerar",
@@ -2729,7 +2729,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 37:33", "Salmos 7:2", "Os\u00e9ias 5:14"],
   },
 {
-    id: "274",
+    id: "249",
     hebrew: "יָצַק",
     transliteration: "Yāṣaq",
     translation: "Derramar, fundir",
@@ -2740,7 +2740,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 32:4", "Isa\u00edas 44:10", "J\u00f3 28:2"],
   },
 {
-    id: "275",
+    id: "250",
     hebrew: "כָּעַס",
     transliteration: "Kāʿas",
     translation: "Irritar-se, provocar ira",
@@ -2751,7 +2751,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Reis 16:2", "Deuteron\u00f4mio 9:7", "Salmos 106:29"],
   },
 {
-    id: "276",
+    id: "251",
     hebrew: "לָעַג",
     transliteration: "Lāʿag",
     translation: "Zombar, escarnecer",
@@ -2762,7 +2762,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 2:4", "Prov\u00e9rbios 1:26", "2 Reis 19:21"],
   },
 {
-    id: "277",
+    id: "252",
     hebrew: "מָעַל",
     transliteration: "Māʿal",
     translation: "Agir infielmente",
@@ -2773,7 +2773,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Lev\u00edtico 5:15", "Josu\u00e9 7:1", "2 Cr\u00f4nicas 28:22"],
   },
 {
-    id: "278",
+    id: "253",
     hebrew: "נָזַל",
     transliteration: "Nāzal",
     translation: "Fluir, escorrer",
@@ -2784,7 +2784,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Deuteron\u00f4mio 32:2", "Salmos 119:136", "C\u00e2nticos 4:15"],
   },
 {
-    id: "279",
+    id: "254",
     hebrew: "סָלַל",
     transliteration: "Sālal",
     translation: "Exaltar, levantar",
@@ -2795,7 +2795,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 57:14", "Isa\u00edas 62:10", "Prov\u00e9rbios 4:8"],
   },
 {
-    id: "280",
+    id: "255",
     hebrew: "עָוָה",
     transliteration: "ʿĀwāh",
     translation: "Tornar torto, perverter",
@@ -2806,7 +2806,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Eclesiastes 7:13", "Isa\u00edas 24:1", "Salmos 119:78"],
   },
 {
-    id: "281",
+    id: "256",
     hebrew: "פָּצַר",
     transliteration: "Pāṣar",
     translation: "Insistir, pressionar",
@@ -2817,7 +2817,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 19:3", "Ju\u00edzes 19:7", "2 Reis 2:17"],
   },
 {
-    id: "282",
+    id: "257",
     hebrew: "צָלַח",
     transliteration: "Ṣālaḥ",
     translation: "Prosperar, ter sucesso",
@@ -2828,7 +2828,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Josu\u00e9 1:8", "1 Samuel 18:14", "G\u00eanesis 39:3"],
   },
 {
-    id: "283",
+    id: "258",
     hebrew: "קָצַף",
     transliteration: "Qāṣaph",
     translation: "Irar-se intensamente",
@@ -2839,7 +2839,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["2 Reis 13:3", "Isa\u00edas 12:1", "Salmos 106:40"],
   },
 {
-    id: "284",
+    id: "259",
     hebrew: "רָפָא",
     transliteration: "Rāfāʾ",
     translation: "Curar, restaurar",
@@ -2850,7 +2850,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 15:26", "Jeremias 30:17", "Salmos 147:3"],
   },
 {
-    id: "285",
+    id: "260",
     hebrew: "שָׁטַף",
     transliteration: "Šāṭaph",
     translation: "Inundar, transbordar",
@@ -2861,7 +2861,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 28:2", "Daniel 9:26", "Naum 1:8"],
   },
 {
-    id: "286",
+    id: "261",
     hebrew: "אָבַל",
     transliteration: "ʾĀḇal",
     translation: "Lamentar, prantear",
@@ -2872,7 +2872,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 24:4", "Joel 1:9", "Am\u00f3s 8:8"],
   },
 {
-    id: "287",
+    id: "262",
     hebrew: "בָּזָה",
     transliteration: "Bāzāh",
     translation: "Desprezar, rejeitar",
@@ -2883,7 +2883,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Samuel 2:30", "Prov\u00e9rbios 1:7", "Isa\u00edas 53:3"],
   },
 {
-    id: "288",
+    id: "263",
     hebrew: "גָּדַל",
     transliteration: "Gāḏal",
     translation: "Crescer, tornar grande",
@@ -2894,7 +2894,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 12:2", "2 Samuel 7:22", "Salmos 35:27"],
   },
 {
-    id: "289",
+    id: "264",
     hebrew: "דָּרַשׁ",
     transliteration: "Dāraš",
     translation: "Buscar, investigar",
@@ -2905,7 +2905,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["2 Cr\u00f4nicas 7:14", "Salmos 9:10", "Isa\u00edas 55:6"],
   },
 {
-    id: "290",
+    id: "265",
     hebrew: "וָדָה",
     transliteration: "Wādāh",
     translation: "Confessar, dar graças",
@@ -2916,7 +2916,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Lev\u00edtico 5:5", "Salmos 32:5", "Salmos 107:1"],
   },
 {
-    id: "291",
+    id: "266",
     hebrew: "זָכָה",
     transliteration: "Zāḵāh",
     translation: "Ser puro, inocente",
@@ -2927,7 +2927,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["J\u00f3 15:14", "Salmos 51:4", "Prov\u00e9rbios 20:9"],
   },
 {
-    id: "292",
+    id: "267",
     hebrew: "חָבַשׁ",
     transliteration: "Ḥāḇaš",
     translation: "Atar, curar feridas",
@@ -2938,7 +2938,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 61:1", "Ezequiel 34:4", "Os\u00e9ias 6:1"],
   },
 {
-    id: "293",
+    id: "268",
     hebrew: "טָהֵר",
     transliteration: "Ṭāhēr",
     translation: "Purificar, tornar limpo",
@@ -2949,7 +2949,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Lev\u00edtico 14:7", "Salmos 51:2", "Ezequiel 36:25"],
   },
 {
-    id: "294",
+    id: "269",
     hebrew: "יָשַׁב",
     transliteration: "Yāšaḇ",
     translation: "Habitar, permanecer",
@@ -2960,7 +2960,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 23:6", "G\u00eanesis 13:12", "Salmos 91:1"],
   },
 {
-    id: "295",
+    id: "270",
     hebrew: "כָּנַע",
     transliteration: "Kānaʿ",
     translation: "Humilhar-se, submeter-se",
@@ -2971,7 +2971,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["2 Cr\u00f4nicas 7:14", "1 Reis 21:29", "Salmos 35:13"],
   },
 {
-    id: "296",
+    id: "271",
     hebrew: "לָבַשׁ",
     transliteration: "Lāḇaš",
     translation: "Vestir-se",
@@ -2982,7 +2982,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 61:10", "J\u00f3 29:14", "Salmos 132:9"],
   },
 {
-    id: "297",
+    id: "272",
     hebrew: "מָאַס",
     transliteration: "Māʾas",
     translation: "Rejeitar, desprezar",
@@ -2993,7 +2993,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Samuel 15:23", "Prov\u00e9rbios 15:32", "Isa\u00edas 5:24"],
   },
 {
-    id: "298",
+    id: "273",
     hebrew: "נָגַשׁ",
     transliteration: "Nāgaš",
     translation: "Aproximar-se",
@@ -3004,7 +3004,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 19:22", "Isa\u00edas 29:13", "Lev\u00edtico 10:3"],
   },
 {
-    id: "299",
+    id: "274",
     hebrew: "סָתַר",
     transliteration: "Sāṯar",
     translation: "Esconder, ocultar",
@@ -3015,7 +3015,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 27:5", "Isa\u00edas 45:15", "Deuteron\u00f4mio 31:18"],
   },
 {
-    id: "300",
+    id: "275",
     hebrew: "פָּרַר",
     transliteration: "Pārar",
     translation: "Quebrar, anular",
@@ -3026,7 +3026,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 8:10", "Salmos 33:10", "Lev\u00edtico 26:15"],
   },
 {
-    id: "301",
+    id: "276",
     hebrew: "צָפָה",
     transliteration: "Ṣāphāh",
     translation: "Observar, vigiar",
@@ -3037,7 +3037,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Habacuque 2:1", "Salmos 5:3", "Miqu\u00e9ias 7:7"],
   },
 {
-    id: "302",
+    id: "277",
     hebrew: "קָרַב",
     transliteration: "Qārab",
     translation: "Aproximar-se",
@@ -3048,7 +3048,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Lev\u00edtico 1:2", "Isa\u00edas 29:13", "Salmos 65:4"],
   },
 {
-    id: "303",
+    id: "278",
     hebrew: "רָנַן",
     transliteration: "Rānan",
     translation: "Cantar de alegria",
@@ -3059,7 +3059,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 32:11", "Salmos 67:4", "Isaías 12:6"],
   },
 {
-    id: "304",
+    id: "279",
     hebrew: "אָחַז",
     transliteration: "ʾĀḥaz",
     translation: "Segurar, agarrar",
@@ -3070,7 +3070,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 22:13", "Ju\u00edzes 16:21", "Salmos 48:6"],
   },
 {
-    id: "305",
+    id: "280",
     hebrew: "בָּלַל",
     transliteration: "Bālal",
     translation: "Misturar, confundir",
@@ -3081,7 +3081,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 11:7", "\u00caxodo 29:2", "Salmos 92:10"],
   },
 {
-    id: "306",
+    id: "281",
     hebrew: "גָּלָה",
     transliteration: "Gālāh",
     translation: "Revelar, descobrir",
@@ -3092,7 +3092,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Samuel 3:21", "Isa\u00edas 47:3", "Am\u00f3s 3:7"],
   },
 {
-    id: "307",
+    id: "282",
     hebrew: "זָהַר",
     transliteration: "Zāhar",
     translation: "Brilhar, advertir",
@@ -3103,7 +3103,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Daniel 12:3", "Ezequiel 3:17", "Ezequiel 33:7"],
   },
 {
-    id: "308",
+    id: "283",
     hebrew: "חָשַׁב",
     transliteration: "Ḥāšaḇ",
     translation: "Pensar, considerar",
@@ -3114,7 +3114,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 50:20", "Salmos 40:5", "Isa\u00edas 55:8"],
   },
 {
-    id: "309",
+    id: "284",
     hebrew: "טָעָה",
     transliteration: "Ṭāʿāh",
     translation: "Errar, desviar-se",
@@ -3125,7 +3125,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 53:6", "Salmos 119:176", "Ezequiel 34:6"],
   },
 {
-    id: "310",
+    id: "285",
     hebrew: "כָּבַד",
     transliteration: "Kāḇaḏ",
     translation: "Ser pesado, honrar",
@@ -3136,7 +3136,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 20:12", "1 Samuel 2:30", "Isa\u00edas 24:15"],
   },
 {
-    id: "311",
+    id: "286",
     hebrew: "לָכַד",
     transliteration: "Lāḵaḏ",
     translation: "Capturar, prender",
@@ -3147,7 +3147,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Josu\u00e9 8:8", "Ju\u00edzes 1:8", "1 Samuel 14:47"],
   },
 {
-    id: "312",
+    id: "287",
     hebrew: "מָדַד",
     transliteration: "Māḏaḏ",
     translation: "Medir",
@@ -3158,7 +3158,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Ezequiel 40:3", "2 Samuel 8:2", "Isa\u00edas 40:12"],
   },
 {
-    id: "313",
+    id: "288",
     hebrew: "נָטָה",
     transliteration: "Nāṭāh",
     translation: "Estender, inclinar",
@@ -3169,7 +3169,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 7:19", "Isa\u00edas 40:22", "Salmos 136:12"],
   },
 {
-    id: "314",
+    id: "289",
     hebrew: "סָפַר",
     transliteration: "Sāphar",
     translation: "Contar, relatar",
@@ -3180,7 +3180,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 19:1", "Salmos 9:1", "\u00caxodo 10:2"],
   },
 {
-    id: "315",
+    id: "290",
     hebrew: "עָקַר",
     transliteration: "ʿĀqar",
     translation: "Arrancar, desenraizar",
@@ -3191,7 +3191,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Sofonias 2:4", "Josu\u00e9 8:17", "2 Reis 3:25"],
   },
 {
-    id: "316",
+    id: "291",
     hebrew: "פָּלַל",
     transliteration: "Pālal",
     translation: "Interceder, orar",
@@ -3202,7 +3202,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Samuel 1:10", "1 Reis 8:28", "Salmos 32:6"],
   },
 {
-    id: "317",
+    id: "292",
     hebrew: "צָדַק",
     transliteration: "Ṣāḏaq",
     translation: "Ser justo, justificar",
@@ -3213,7 +3213,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 38:26", "Isa\u00edas 53:11", "Deuteron\u00f4mio 25:1"],
   },
 {
-    id: "318",
+    id: "293",
     hebrew: "קָלַל",
     transliteration: "Qālal",
     translation: "Amaldiçoar, tornar leve",
@@ -3224,7 +3224,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 12:3", "\u00caxodo 21:17", "2 Samuel 16:5"],
   },
 {
-    id: "319",
+    id: "294",
     hebrew: "רָעַע",
     transliteration: "Rāʿaʿ",
     translation: "Ser mau, fazer o mal",
@@ -3235,7 +3235,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 6:5", "Ju\u00edzes 2:11", "Jeremias 18:10"],
   },
 {
-    id: "320",
+    id: "295",
     hebrew: "שָׁאַל",
     transliteration: "Šāʾal",
     translation: "Pedir, perguntar",
@@ -3246,7 +3246,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Samuel 1:27", "Salmos 2:8", "Êxodo 3:22"],
   },
 {
-    id: "321",
+    id: "296",
     hebrew: "אֲמַל",
     transliteration: "ʾĂmal",
     translation: "Esforçar-se, trabalhar arduamente",
@@ -3257,7 +3257,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Eclesiastes 1:3", "Salmos 90:10", "J\u00f3 7:2"],
   },
 {
-    id: "322",
+    id: "297",
     hebrew: "בָּעַר",
     transliteration: "Bāʿar",
     translation: "Queimar, consumir",
@@ -3268,7 +3268,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Lev\u00edtico 6:12", "Isa\u00edas 9:18", "Salmos 83:14"],
   },
 {
-    id: "323",
+    id: "298",
     hebrew: "דָּקַר",
     transliteration: "Dāqar",
     translation: "Perfurar, traspassar",
@@ -3279,7 +3279,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Zacarias 12:10", "Ju\u00edzes 9:54", "1 Samuel 31:4"],
   },
 {
-    id: "324",
+    id: "299",
     hebrew: "הָמָה",
     transliteration: "Hāmāh",
     translation: "Agitar-se, fazer barulho",
@@ -3290,7 +3290,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 46:6", "Isa\u00edas 17:12", "Jeremias 51:55"],
   },
 {
-    id: "325",
+    id: "300",
     hebrew: "זָרַם",
     transliteration: "Zāram",
     translation: "Fluir, inundar",
@@ -3301,7 +3301,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 28:2", "Naum 1:8", "Salmos 90:5"],
   },
 {
-    id: "326",
+    id: "301",
     hebrew: "טָבַח",
     transliteration: "Ṭāḇaḥ",
     translation: "Abater, sacrificar",
@@ -3312,7 +3312,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 43:16", "1 Samuel 25:11", "2 Cr\u00f4nicas 18:2"],
   },
 {
-    id: "327",
+    id: "302",
     hebrew: "יָגַע",
     transliteration: "Yāgaʿ",
     translation: "Cansar-se, fatigado",
@@ -3323,7 +3323,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 40:28", "Jeremias 45:3", "Salmos 6:6"],
   },
 {
-    id: "328",
+    id: "303",
     hebrew: "לָעַט",
     transliteration: "Lāʿaṭ",
     translation: "Cobrir, envolver",
@@ -3334,7 +3334,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Reis 19:13", "\u00caxodo 26:14", "Ezequiel 16:10"],
   },
 {
-    id: "329",
+    id: "304",
     hebrew: "מָעַךְ",
     transliteration: "Māʿaḵ",
     translation: "Esmagar, oprimir",
@@ -3345,7 +3345,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Ju\u00edzes 10:8", "J\u00f3 5:4", "Salmos 72:4"],
   },
 {
-    id: "330",
+    id: "305",
     hebrew: "נָחַת",
     transliteration: "Nāḥaṯ",
     translation: "Descer, repousar",
@@ -3356,7 +3356,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 19:11", "N\u00fameros 11:25", "Isa\u00edas 30:30"],
   },
 {
-    id: "331",
+    id: "306",
     hebrew: "סָעַר",
     transliteration: "Sāʿar",
     translation: "Tempestade, agitar",
@@ -3367,7 +3367,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Jonas 1:11", "Isa\u00edas 54:11", "Salmos 107:25"],
   },
 {
-    id: "332",
+    id: "307",
     hebrew: "עָלַז",
     transliteration: "ʿĀlaz",
     translation: "Exultar, alegrar-se",
@@ -3378,7 +3378,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 96:11", "1 Cr\u00f4nicas 16:31", "Isa\u00edas 23:7"],
   },
 {
-    id: "333",
+    id: "308",
     hebrew: "פָּרַשׂ",
     transliteration: "Pāraś",
     translation: "Estender, espalhar",
@@ -3389,7 +3389,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 9:29", "Isa\u00edas 1:15", "Salmos 143:6"],
   },
 {
-    id: "334",
+    id: "309",
     hebrew: "קָטַן",
     transliteration: "Qāṭan",
     translation: "Ser pequeno, insignificante",
@@ -3400,7 +3400,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Samuel 15:17", "G\u00eanesis 32:10", "Jeremias 6:13"],
   },
 {
-    id: "335",
+    id: "310",
     hebrew: "שָׁחַט",
     transliteration: "Šāḥaṭ",
     translation: "Abater, sacrificar",
@@ -3411,7 +3411,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Lev\u00edtico 1:5", "\u00caxodo 12:6", "2 Cr\u00f4nicas 29:22"],
   },
 {
-    id: "336",
+    id: "311",
     hebrew: "אָבַד",
     transliteration: "avad",
     translation: "Perecer, ser destruído",
@@ -3422,7 +3422,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Deuteron\u00f4mio 4:26", "Salmos 1:6", "Ezequiel 33:11"],
   },
 {
-    id: "337",
+    id: "312",
     hebrew: "גָּעַר",
     transliteration: "gaar",
     translation: "Repreender, censurar",
@@ -3433,7 +3433,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 106:9", "Naum 1:4", "Isa\u00edas 17:13"],
   },
 {
-    id: "338",
+    id: "313",
     hebrew: "דָּלַל",
     transliteration: "dalal",
     translation: "Enfraquecer, tornar-se pobre",
@@ -3444,7 +3444,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Ju\u00edzes 6:6", "Salmos 79:8", "Isa\u00edas 19:6"],
   },
 {
-    id: "339",
+    id: "314",
     hebrew: "הָלַם",
     transliteration: "halam",
     translation: "Golpear, bater",
@@ -3455,7 +3455,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Ju\u00edzes 5:26", "1 Samuel 17:49", "2 Samuel 22:39"],
   },
 {
-    id: "340",
+    id: "315",
     hebrew: "טָמַן",
     transliteration: "taman",
     translation: "Esconder, ocultar",
@@ -3466,7 +3466,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Josu\u00e9 2:6", "Salmos 64:5", "J\u00f3 3:16"],
   },
 {
-    id: "341",
+    id: "316",
     hebrew: "יָקַד",
     transliteration: "yaqad",
     translation: "Arder, inflamar",
@@ -3477,7 +3477,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 10:16", "Jeremias 15:14", "Deuteron\u00f4mio 32:22"],
   },
 {
-    id: "342",
+    id: "317",
     hebrew: "נָגַף",
     transliteration: "nagaf",
     translation: "Ferir, derrotar",
@@ -3488,7 +3488,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 12:23", "1 Samuel 4:2", "2 Cr\u00f4nicas 13:15"],
   },
 {
-    id: "343",
+    id: "318",
     hebrew: "סָלַח",
     transliteration: "salach",
     translation: "Perdoar",
@@ -3499,7 +3499,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["N\u00fameros 14:20", "1 Reis 8:30", "Salmos 103:3"],
   },
 {
-    id: "344",
+    id: "319",
     hebrew: "עָיֵף",
     transliteration: "ayef",
     translation: "Cansado, exausto",
@@ -3510,7 +3510,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 40:29", "2 Samuel 16:2", "Jeremias 31:25"],
   },
 {
-    id: "345",
+    id: "320",
     hebrew: "פָּתַל",
     transliteration: "patal",
     translation: "Torcer, lutar",
@@ -3521,7 +3521,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 30:8", "Ju\u00edzes 16:9", "Salmos 18:26"],
   },
 {
-    id: "346",
+    id: "321",
     hebrew: "רָעַשׁ",
     transliteration: "raash",
     translation: "Tremer, estremecer",
@@ -3532,7 +3532,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Reis 19:11", "Isa\u00edas 29:6", "Salmos 18:7"],
   },
 {
-    id: "347",
+    id: "322",
     hebrew: "אָחַר",
     transliteration: "achar",
     translation: "Atrasar, tardar",
@@ -3543,7 +3543,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 22:29", "Habacuque 2:3", "Deuteron\u00f4mio 23:21"],
   },
 {
-    id: "348",
+    id: "323",
     hebrew: "בָּעַל",
     transliteration: "baal",
     translation: "Possuir, dominar",
@@ -3554,7 +3554,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 1:3", "\u00caxodo 21:28", "Os\u00e9ias 2:16"],
   },
 {
-    id: "349",
+    id: "324",
     hebrew: "טָרַד",
     transliteration: "tarad",
     translation: "Expulsar, afugentar",
@@ -3565,7 +3565,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["J\u00f3 18:18", "Prov\u00e9rbios 19:26", "Salmos 68:2"],
   },
 {
-    id: "350",
+    id: "325",
     hebrew: "לָחַץ",
     transliteration: "lachats",
     translation: "Oprimir, pressionar",
@@ -3576,7 +3576,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 3:9", "Ju\u00edzes 2:18", "Salmos 56:1"],
   },
 {
-    id: "351",
+    id: "326",
     hebrew: "נָטַשׁ",
     transliteration: "natash",
     translation: "Abandonar, deixar",
@@ -3587,7 +3587,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Ju\u00edzes 2:12", "Jeremias 17:13", "Salmos 27:9"],
   },
 {
-    id: "352",
+    id: "327",
     hebrew: "עָשַׁק",
     transliteration: "ashaq",
     translation: "Oprimir, explorar",
@@ -3598,7 +3598,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Lev\u00edtico 19:13", "Eclesiastes 4:1", "Jeremias 22:3"],
   },
 {
-    id: "353",
+    id: "328",
     hebrew: "פָּגַע",
     transliteration: "paga",
     translation: "Encontrar, interceder",
@@ -3609,7 +3609,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 28:11", "Isa\u00edas 53:12", "Jeremias 7:16"],
   },
 {
-    id: "354",
+    id: "329",
     hebrew: "צָרַף",
     transliteration: "tsaraf",
     translation: "Refinar, purificar",
@@ -3620,7 +3620,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Malaquias 3:3", "Zacarias 13:9", "Salmos 12:6"],
   },
 {
-    id: "355",
+    id: "330",
     hebrew: "קָשַׁר",
     transliteration: "qashar",
     translation: "Ligar, conspirar",
@@ -3631,7 +3631,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Reis 16:9", "Neemias 4:8", "Os\u00e9ias 6:9"],
   },
 {
-    id: "356",
+    id: "331",
     hebrew: "רָוָה",
     transliteration: "ravah",
     translation: "Satisfazer, saciar",
@@ -3642,7 +3642,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 36:8", "Jeremias 31:25", "Isa\u00edas 55:10"],
   },
 {
-    id: "357",
+    id: "332",
     hebrew: "שָׁחַק",
     transliteration: "shachaq",
     translation: "Moer, triturar",
@@ -3653,7 +3653,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isa\u00edas 41:15", "J\u00f3 14:19", "Salmos 44:5"],
   },
 {
-    id: "358",
+    id: "333",
     hebrew: "תָּמַךְ",
     transliteration: "tamak",
     translation: "Sustentar, apoiar",
@@ -3664,7 +3664,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 37:17", "Salmos 63:8", "Isaías 41:10"],
   },
 {
-    id: "359",
+    id: "334",
     hebrew: "חָזוֹן",
     transliteration: "chazon",
     translation: "Visão profética",
@@ -3675,7 +3675,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Prov\u00e9rbios 29:18", "Isa\u00edas 1:1", "Daniel 8:1"],
   },
 {
-    id: "360",
+    id: "335",
     hebrew: "נָבָא",
     transliteration: "nava",
     translation: "Profetizar",
@@ -3686,7 +3686,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Samuel 10:10", "Jeremias 1:7", "Ezequiel 37:7"],
   },
 {
-    id: "361",
+    id: "336",
     hebrew: "רָאָה",
     transliteration: "raah",
     translation: "Ver (visão profética)",
@@ -3697,7 +3697,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Samuel 9:9", "Isa\u00edas 6:1", "Am\u00f3s 7:1"],
   },
 {
-    id: "362",
+    id: "337",
     hebrew: "יָשַׁע",
     transliteration: "yasha",
     translation: "Salvar, libertar",
@@ -3708,7 +3708,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 34:6", "Isa\u00edas 12:2", "2 Cr\u00f4nicas 20:9"],
   },
 {
-    id: "363",
+    id: "338",
     hebrew: "פְּדוּת",
     transliteration: "pedut",
     translation: "Redenção, resgate",
@@ -3719,7 +3719,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 111:9", "\u00caxodo 8:23", "Isa\u00edas 50:2"],
   },
 {
-    id: "364",
+    id: "339",
     hebrew: "נָצַל",
     transliteration: "natsal",
     translation: "Livrar, escapar",
@@ -3730,7 +3730,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 3:8", "Salmos 91:3", "Jeremias 1:8"],
   },
 {
-    id: "365",
+    id: "340",
     hebrew: "רָחַם",
     transliteration: "racham",
     translation: "Ter compaixão",
@@ -3741,7 +3741,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 103:13", "Isa\u00edas 49:15", "Lamenta\u00e7\u00f5es 3:22"],
   },
 {
-    id: "366",
+    id: "341",
     hebrew: "חֶמְדָּה",
     transliteration: "chemdah",
     translation: "Desejo, deleite",
@@ -3752,7 +3752,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Daniel 9:23", "2 Cr\u00f4nicas 21:20", "Ezequiel 24:16"],
   },
 {
-    id: "367",
+    id: "342",
     hebrew: "דּוֹד",
     transliteration: "dod",
     translation: "Amado, amado íntimo",
@@ -3763,7 +3763,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Cantares 1:2", "Cantares 5:16", "Cantares 6:3"],
   },
 {
-    id: "368",
+    id: "343",
     hebrew: "אוֹת",
     transliteration: "ot",
     translation: "Sinal",
@@ -3774,7 +3774,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 9:12", "\u00caxodo 31:13", "Isa\u00edas 7:14"],
   },
 {
-    id: "369",
+    id: "344",
     hebrew: "חֹק",
     transliteration: "choq",
     translation: "Estatuto",
@@ -3785,7 +3785,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 119:5", "Lev\u00edtico 18:5", "Deuteron\u00f4mio 4:1"],
   },
 {
-    id: "370",
+    id: "345",
     hebrew: "פִּקּוּד",
     transliteration: "piqqud",
     translation: "Preceito",
@@ -3796,7 +3796,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 19:8", "Salmos 119:15", "Salmos 119:27"],
   },
 {
-    id: "371",
+    id: "346",
     hebrew: "אֵל עֶלְיוֹן",
     transliteration: "el elyon",
     translation: "Deus Altíssimo",
@@ -3807,7 +3807,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 14:18", "Salmos 78:35", "Daniel 4:34"],
   },
 {
-    id: "372",
+    id: "347",
     hebrew: "אֵל שַׁדַּי",
     transliteration: "el shaddai",
     translation: "Deus Todo-Poderoso",
@@ -3818,7 +3818,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 17:1", "\u00caxodo 6:3", "J\u00f3 5:17"],
   },
 {
-    id: "373",
+    id: "348",
     hebrew: "יְהוָה יִרְאֶה",
     transliteration: "yhwh yireh",
     translation: "O Senhor proverá",
@@ -3829,7 +3829,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["G\u00eanesis 22:14", "Salmos 23:1", "Mateus 6:8"],
   },
 {
-    id: "374",
+    id: "349",
     hebrew: "יְהוָה נִסִּי",
     transliteration: "yhwh nissi",
     translation: "O Senhor é minha bandeira",
@@ -3840,7 +3840,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 17:15", "Salmos 20:5", "Isa\u00edas 11:10"],
   },
 {
-    id: "375",
+    id: "350",
     hebrew: "תַּחֲנוּן",
     transliteration: "tachanun",
     translation: "Súplica",
@@ -3851,7 +3851,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 6:9", "Jeremias 3:21", "Daniel 9:18"],
   },
 {
-    id: "376",
+    id: "351",
     hebrew: "זְעָקָה",
     transliteration: "zeaqah",
     translation: "Clamor",
@@ -3862,7 +3862,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["\u00caxodo 3:7", "J\u00f3 34:28", "Salmos 9:12"],
   },
 {
-    id: "377",
+    id: "352",
     hebrew: "בַּקָּשָׁה",
     transliteration: "baqashah",
     translation: "Petição",
@@ -3873,7 +3873,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Ester 5:3", "1 Reis 3:11", "Salmos 20:4"],
   },
 {
-    id: "378",
+    id: "353",
     hebrew: "קְדוּשָׁה",
     transliteration: "qedushah",
     translation: "Santidade",
@@ -3884,7 +3884,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 99:9", "Isa\u00edas 6:3", "1 Cr\u00f4nicas 16:29"],
   },
 {
-    id: "379",
+    id: "354",
     hebrew: "טָהוֹר",
     transliteration: "tahor",
     translation: "Puro",
@@ -3895,7 +3895,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 24:4", "Lev\u00edtico 10:10", "Ezequiel 36:25"],
   },
 {
-    id: "380",
+    id: "355",
     hebrew: "חָלַל",
     transliteration: "chalal",
     translation: "Profanar",
@@ -3906,7 +3906,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Lev\u00edtico 19:12", "Ezequiel 20:13", "Malaquias 1:12"],
   },
 {
-    id: "381",
+    id: "356",
     hebrew: "אֹפֶל",
     transliteration: "ofel",
     translation: "Trevas densas, escuridão profunda",
@@ -3917,7 +3917,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 29:18", "Isaías 60:2", "Jó 3:6"],
   },
 {
-    id: "382",
+    id: "357",
     hebrew: "בּוֹר",
     transliteration: "bor",
     translation: "Cova, poço profundo",
@@ -3928,7 +3928,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 40:2", "Jeremias 38:6", "Gênesis 37:24"],
   },
 {
-    id: "383",
+    id: "358",
     hebrew: "גּוּף",
     transliteration: "guf",
     translation: "Corpo",
@@ -3939,7 +3939,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Daniel 7:11", "Eclesiastes 12:7", "Jó 19:26"],
   },
 {
-    id: "384",
+    id: "359",
     hebrew: "דּוֹר",
     transliteration: "dor",
     translation: "Geração",
@@ -3950,7 +3950,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 24:6", "Deuteronômio 32:5", "Eclesiastes 1:4"],
   },
 {
-    id: "385",
+    id: "360",
     hebrew: "הֵיכָל",
     transliteration: "heikal",
     translation: "Templo, palácio",
@@ -3961,7 +3961,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 11:4", "Habacuque 2:20", "1 Reis 6:5"],
   },
 {
-    id: "386",
+    id: "361",
     hebrew: "וָו",
     transliteration: "vav",
     translation: "Gancho, prego",
@@ -3972,7 +3972,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 26:32", "Êxodo 27:10", "Êxodo 38:17"],
   },
 {
-    id: "387",
+    id: "362",
     hebrew: "זָעַף",
     transliteration: "zaaf",
     translation: "Ira, indignação",
@@ -3983,7 +3983,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Provérbios 19:12", "Daniel 1:10", "2 Crônicas 16:10"],
   },
 {
-    id: "388",
+    id: "363",
     hebrew: "חֶדֶר",
     transliteration: "cheder",
     translation: "Quarto, câmara",
@@ -3994,7 +3994,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["2 Reis 4:10", "Isaías 26:20", "Joel 2:16"],
   },
 {
-    id: "389",
+    id: "364",
     hebrew: "טַעַם",
     transliteration: "taam",
     translation: "Sabor, discernimento",
@@ -4005,7 +4005,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 34:8", "1 Samuel 25:33", "Jó 12:11"],
   },
 {
-    id: "390",
+    id: "365",
     hebrew: "יָבֵל",
     transliteration: "yavel",
     translation: "Ribeiro, curso de água",
@@ -4016,7 +4016,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 30:25", "Salmos 65:9", "Jó 28:10"],
   },
 {
-    id: "391",
+    id: "366",
     hebrew: "כֶּסֶף",
     transliteration: "kesef",
     translation: "Prata, dinheiro",
@@ -4027,7 +4027,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 13:2", "Provérbios 2:4", "Zacarias 13:9"],
   },
 {
-    id: "392",
+    id: "367",
     hebrew: "לֵבָב",
     transliteration: "levav",
     translation: "Coração, interior",
@@ -4038,7 +4038,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Deuteronômio 6:5", "Salmos 51:10", "Provérbios 4:23"],
   },
 {
-    id: "393",
+    id: "368",
     hebrew: "מַטָּר",
     transliteration: "matar",
     translation: "Chuva",
@@ -4049,7 +4049,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 7:12", "Deuteronômio 11:11", "Jó 36:27"],
   },
 {
-    id: "394",
+    id: "369",
     hebrew: "נָתִיב",
     transliteration: "nativ",
     translation: "Caminho, trilha",
@@ -4060,7 +4060,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 25:4", "Provérbios 3:6", "Isaías 26:7"],
   },
 {
-    id: "395",
+    id: "370",
     hebrew: "סְגֻלָּה",
     transliteration: "segulah",
     translation: "Tesouro especial",
@@ -4071,7 +4071,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 19:5", "Deuteronômio 7:6", "Malaquias 3:17"],
   },
 {
-    id: "396",
+    id: "371",
     hebrew: "עֵדֶן",
     transliteration: "eden",
     translation: "Prazer, delícia",
@@ -4082,7 +4082,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 2:8", "Isaías 51:3", "Ezequiel 36:35"],
   },
 {
-    id: "397",
+    id: "372",
     hebrew: "פֶּלֶךְ",
     transliteration: "pelech",
     translation: "Distrito, região",
@@ -4093,7 +4093,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Neemias 3:9", "Neemias 3:12", "Neemias 3:14"],
   },
 {
-    id: "398",
+    id: "373",
     hebrew: "צִיר",
     transliteration: "tsir",
     translation: "Mensageiro, embaixador",
@@ -4104,7 +4104,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Provérbios 13:17", "Isaías 18:2", "Jeremias 49:14"],
   },
 {
-    id: "399",
+    id: "374",
     hebrew: "קִיר",
     transliteration: "qir",
     translation: "Muro, parede",
@@ -4115,7 +4115,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["1 Reis 6:5", "Ezequiel 13:10", "Neemias 3:8"],
   },
 {
-    id: "400",
+    id: "375",
     hebrew: "רֹב",
     transliteration: "rov",
     translation: "Multidão, abundância",
@@ -4126,7 +4126,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 16:10", "Salmos 5:7", "Eclesiastes 5:10"],
   },
 {
-    id: "401",
+    id: "376",
     hebrew: "אֵיפָה",
     transliteration: "eifah",
     translation: "Medida de grãos",
@@ -4137,7 +4137,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 16:36", "Amós 8:5", "Zacarias 5:6"],
   },
 {
-    id: "402",
+    id: "377",
     hebrew: "אֲגַם",
     transliteration: "agam",
     translation: "Lago, pântano",
@@ -4148,7 +4148,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 35:7", "Isaías 41:18", "Salmos 107:35"],
   },
 {
-    id: "403",
+    id: "378",
     hebrew: "אֶגְרוֹף",
     transliteration: "egrof",
     translation: "Punho",
@@ -4159,7 +4159,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 21:18", "Isaías 58:4", "Jó 4:10"],
   },
 {
-    id: "404",
+    id: "379",
     hebrew: "בְּאֵר",
     transliteration: "beer",
     translation: "Poço de água",
@@ -4170,7 +4170,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 21:19", "Gênesis 26:18", "Números 21:17"],
   },
 {
-    id: "405",
+    id: "380",
     hebrew: "גַּן",
     transliteration: "gan",
     translation: "Jardim",
@@ -4181,7 +4181,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 2:8", "Cantares 4:12", "Isaías 58:11"],
   },
 {
-    id: "406",
+    id: "381",
     hebrew: "דְּבַשׁ",
     transliteration: "devash",
     translation: "Mel",
@@ -4192,7 +4192,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 3:8", "Provérbios 24:13", "Salmos 81:16"],
   },
 {
-    id: "407",
+    id: "382",
     hebrew: "הֶבֶל",
     transliteration: "hevel",
     translation: "Vapor, vaidade",
@@ -4203,7 +4203,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Eclesiastes 1:2", "Salmos 39:5", "Jó 7:16"],
   },
 {
-    id: "408",
+    id: "383",
     hebrew: "זְכוּת",
     transliteration: "zechut",
     translation: "Mérito, direito",
@@ -4214,7 +4214,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 26:10", "Salmos 106:31", "Daniel 9:18"],
   },
 {
-    id: "409",
+    id: "384",
     hebrew: "חֶלְקָה",
     transliteration: "chelqah",
     translation: "Porção, herança",
@@ -4225,7 +4225,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 16:5", "Josué 14:4", "Lamentações 3:24"],
   },
 {
-    id: "410",
+    id: "385",
     hebrew: "טוּב",
     transliteration: "tuv",
     translation: "Bondade, prosperidade",
@@ -4236,7 +4236,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 27:13", "Jeremias 31:12", "Êxodo 33:19"],
   },
 {
-    id: "411",
+    id: "386",
     hebrew: "יְתוֹם",
     transliteration: "yatom",
     translation: "Órfão",
@@ -4247,7 +4247,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 68:5", "Deuteronômio 10:18", "Isaías 1:17"],
   },
 {
-    id: "412",
+    id: "387",
     hebrew: "כְּלִי",
     transliteration: "kli",
     translation: "Vaso, instrumento",
@@ -4258,7 +4258,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Jeremias 18:4", "2 Timóteo 2:20", "Isaías 66:20"],
   },
 {
-    id: "413",
+    id: "388",
     hebrew: "לַהַט",
     transliteration: "lahat",
     translation: "Chama, fogo ardente",
@@ -4269,7 +4269,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 3:24", "Isaías 66:15", "Salmos 104:4"],
   },
 {
-    id: "414",
+    id: "389",
     hebrew: "מָעוֹז",
     transliteration: "maoz",
     translation: "Fortaleza, refúgio",
@@ -4280,7 +4280,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 27:1", "Naum 1:7", "Isaías 25:4"],
   },
 {
-    id: "415",
+    id: "390",
     hebrew: "נֹעַם",
     transliteration: "noam",
     translation: "Doçura, beleza",
@@ -4291,7 +4291,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 90:17", "Provérbios 3:17", "Salmos 27:4"],
   },
 {
-    id: "416",
+    id: "391",
     hebrew: "סֹלְלָה",
     transliteration: "solelah",
     translation: "Rampa, elevação",
@@ -4302,7 +4302,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Jeremias 6:6", "Ezequiel 4:2", "2 Reis 19:32"],
   },
 {
-    id: "417",
+    id: "392",
     hebrew: "עֹז",
     transliteration: "oz",
     translation: "Força, poder",
@@ -4313,7 +4313,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 29:11", "Salmos 68:35", "Isaías 40:29"],
   },
 {
-    id: "418",
+    id: "393",
     hebrew: "פְּאֵר",
     transliteration: "peer",
     translation: "Glória, ornamento",
@@ -4324,7 +4324,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 61:3", "Ezequiel 24:17", "Isaías 60:7"],
   },
 {
-    id: "419",
+    id: "394",
     hebrew: "צֹהַר",
     transliteration: "tzohar",
     translation: "Janela, abertura",
@@ -4335,7 +4335,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 6:16", "2 Reis 9:30", "Eclesiastes 12:3"],
   },
 {
-    id: "420",
+    id: "395",
     hebrew: "קֶשֶׁת",
     transliteration: "qeshet",
     translation: "Arco",
@@ -4346,7 +4346,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 9:13", "1 Samuel 31:3", "Salmos 7:12"],
   },
 {
-    id: "421",
+    id: "396",
     hebrew: "רֶגַע",
     transliteration: "rega",
     translation: "Momento, instante",
@@ -4357,7 +4357,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 54:7", "Salmos 30:5", "Jó 21:13"],
   },
 {
-    id: "422",
+    id: "397",
     hebrew: "שֹׁרֶשׁ",
     transliteration: "shoresh",
     translation: "Raiz",
@@ -4368,7 +4368,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 11:1", "Jó 14:8", "Provérbios 12:3"],
   },
 {
-    id: "423",
+    id: "398",
     hebrew: "תְּהוֹם",
     transliteration: "tehom",
     translation: "Abismo, profundidade",
@@ -4379,7 +4379,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:2", "Salmos 42:7", "Jonas 2:5"],
   },
 {
-    id: "424",
+    id: "399",
     hebrew: "אִי",
     transliteration: "i",
     translation: "Ilha, região costeira",
@@ -4390,7 +4390,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 42:4", "Isaías 49:1", "Jeremias 31:10"],
   },
 {
-    id: "425",
+    id: "400",
     hebrew: "בְּהִיר",
     transliteration: "bahir",
     translation: "Brilhante, claro",
@@ -4401,7 +4401,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Ezequiel 1:13", "Daniel 12:3", "Salmos 97:11"],
   },
 {
-    id: "426",
+    id: "401",
     hebrew: "גָּרַשׁ",
     transliteration: "garash",
     translation: "Expulsar, lançar fora",
@@ -4412,7 +4412,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 23:31", "Levítico 21:7", "Salmos 34:14"],
   },
 {
-    id: "427",
+    id: "402",
     hebrew: "דֶּשֶׁא",
     transliteration: "deshe",
     translation: "Relva, vegetação",
@@ -4423,7 +4423,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 1:11", "Salmos 23:2", "Isaías 66:14"],
   },
 {
-    id: "428",
+    id: "403",
     hebrew: "הָדָר",
     transliteration: "hadar",
     translation: "Esplendor, majestade",
@@ -4434,7 +4434,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 96:6", "Salmos 104:1", "Provérbios 20:29"],
   },
 {
-    id: "429",
+    id: "404",
     hebrew: "זָהָב",
     transliteration: "zahav",
     translation: "Ouro",
@@ -4445,7 +4445,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 25:11", "Provérbios 3:14", "Salmos 19:10"],
   },
 {
-    id: "430",
+    id: "405",
     hebrew: "חָרִישׁ",
     transliteration: "charish",
     translation: "Silêncio, quietude",
@@ -4456,7 +4456,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 39:2", "Isaías 62:1", "Eclesiastes 3:7"],
   },
 {
-    id: "431",
+    id: "406",
     hebrew: "טֶרֶם",
     transliteration: "terem",
     translation: "Antes, ainda não",
@@ -4467,7 +4467,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 2:5", "1 Samuel 3:3", "Isaías 65:24"],
   },
 {
-    id: "432",
+    id: "407",
     hebrew: "יָגֵעַ",
     transliteration: "yagea",
     translation: "Cansado, fatigado",
@@ -4478,7 +4478,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 40:28", "Jó 3:17", "Jeremias 31:25"],
   },
 {
-    id: "433",
+    id: "408",
     hebrew: "כָּסָה",
     transliteration: "kasah",
     translation: "Cobrir, ocultar",
@@ -4489,7 +4489,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 32:1", "Provérbios 10:12", "Isaías 6:2"],
   },
 {
-    id: "434",
+    id: "409",
     hebrew: "לָקַט",
     transliteration: "laqat",
     translation: "Ajuntar, recolher",
@@ -4500,7 +4500,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Levítico 19:9", "Rute 2:2", "Êxodo 16:4"],
   },
 {
-    id: "435",
+    id: "410",
     hebrew: "מָשַׁךְ",
     transliteration: "mashakh",
     translation: "Atrair, puxar",
@@ -4511,7 +4511,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Jeremias 31:3", "Oséias 11:4", "Salmos 10:9"],
   },
 {
-    id: "437",
+    id: "411",
     hebrew: "סָחַף",
     transliteration: "sachaf",
     translation: "Arrastar, levar embora",
@@ -4522,7 +4522,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Jó 14:19", "Isaías 28:17", "Salmos 69:2"],
   },
 {
-    id: "438",
+    id: "412",
     hebrew: "עָטַר",
     transliteration: "atar",
     translation: "Coroar, cercar",
@@ -4533,7 +4533,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 5:12", "Salmos 65:11", "Provérbios 14:18"],
   },
 {
-    id: "439",
+    id: "413",
     hebrew: "פָּזַז",
     transliteration: "pazaz",
     translation: "Saltar, alegrar-se",
@@ -4544,7 +4544,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["2 Samuel 6:16", "Salmos 114:4", "Isaías 35:6"],
   },
 {
-    id: "440",
+    id: "414",
     hebrew: "צָמֵא",
     transliteration: "tsame",
     translation: "Sedento",
@@ -4555,7 +4555,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 42:1", "Isaías 55:1", "Salmos 63:1"],
   },
 {
-    id: "441",
+    id: "415",
     hebrew: "קָפַץ",
     transliteration: "qafats",
     translation: "Fechar, apertar",
@@ -4566,7 +4566,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Deuteronômio 15:7", "Provérbios 21:13", "Isaías 33:15"],
   },
 {
-    id: "443",
+    id: "416",
     hebrew: "שָׁלַל",
     transliteration: "shalal",
     translation: "Despojo, saque",
@@ -4577,7 +4577,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 8:4", "2 Crônicas 20:25", "Salmos 68:12"],
   },
 {
-    id: "444",
+    id: "417",
     hebrew: "תָּמִיד",
     transliteration: "tamid",
     translation: "Continuamente",
@@ -4588,7 +4588,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 27:20", "Salmos 34:1", "Daniel 6:10"],
   },
 {
-    id: "100",
+    id: "418",
     hebrew: "בָּצַר",
     transliteration: "batsar",
     translation: "Fortificar, tornar inacessível",
@@ -4599,7 +4599,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Deuteronômio 1:28", "Isaías 2:15", "Jeremias 1:18"],
   },
 {
-    id: "101",
+    id: "419",
     hebrew: "גָּזַם",
     transliteration: "gazam",
     translation: "Cortar, devorar",
@@ -4610,7 +4610,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Joel 1:4", "Amós 4:9", "Naum 3:15"],
   },
 {
-    id: "102",
+    id: "420",
     hebrew: "דָּמָם",
     transliteration: "damam",
     translation: "Silenciar, ficar imóvel",
@@ -4621,7 +4621,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 37:7", "Lamentações 3:26", "Êxodo 14:14"],
   },
 {
-    id: "104",
+    id: "421",
     hebrew: "זָעַם",
     transliteration: "zaam",
     translation: "Indignar-se, irar-se",
@@ -4632,7 +4632,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 66:14", "Naum 1:2", "Zacarias 1:12"],
   },
 {
-    id: "105",
+    id: "422",
     hebrew: "חָלַק",
     transliteration: "chalaq",
     translation: "Dividir, repartir",
@@ -4643,7 +4643,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Josué 18:10", "Salmos 55:21", "Isaías 34:17"],
   },
 {
-    id: "107",
+    id: "423",
     hebrew: "יָשַׁן",
     transliteration: "yashan",
     translation: "Dormir, tornar-se antigo",
@@ -4654,7 +4654,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Levítico 26:10", "Jó 29:8", "Salmos 102:26"],
   },
 {
-    id: "109",
+    id: "424",
     hebrew: "לָבַט",
     transliteration: "lavat",
     translation: "Envolver, cobrir",
@@ -4665,7 +4665,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 32:7", "Isaías 25:7", "Jó 22:14"],
   },
 {
-    id: "110",
+    id: "425",
     hebrew: "מָעַד",
     transliteration: "maad",
     translation: "Tropeçar, vacilar",
@@ -4676,7 +4676,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 121:3", "Provérbios 24:16", "Isaías 40:30"],
   },
 {
-    id: "111",
+    id: "426",
     hebrew: "נָהַם",
     transliteration: "naham",
     translation: "Rugir, gemer",
@@ -4687,7 +4687,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Isaías 5:29", "Ezequiel 24:23", "Salmos 38:8"],
   },
 {
-    id: "112",
+    id: "427",
     hebrew: "סָכַךְ",
     transliteration: "sakhakh",
     translation: "Cobrir, proteger",
@@ -4698,7 +4698,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 91:4", "Êxodo 40:3", "Salmos 140:7"],
   },
 {
-    id: "114",
+    id: "428",
     hebrew: "פָּחַז",
     transliteration: "pachaz",
     translation: "Impulsivo, instável",
@@ -4709,7 +4709,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Gênesis 49:4", "Juízes 9:4", "Provérbios 25:28"],
   },
 {
-    id: "116",
+    id: "429",
     hebrew: "קָרַן",
     transliteration: "qaran",
     translation: "Brilhar, emitir raios",
@@ -4720,7 +4720,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Êxodo 34:29", "Habacuque 3:4", "Salmos 34:5"],
   },
 {
-    id: "117",
+    id: "430",
     hebrew: "רָגַע",
     transliteration: "raga",
     translation: "Acalmar, descansar",
@@ -4731,7 +4731,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Salmos 65:7", "Isaías 51:15", "Jeremias 31:35"],
   },
 {
-    id: "118",
+    id: "431",
     hebrew: "שָׁאַג",
     transliteration: "shaag",
     translation: "Rugir",
@@ -4742,7 +4742,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     references: ["Amós 3:8", "Joel 3:16", "Jeremias 25:30"],
   },
 {
-    id: "108",
+    id: "432",
     hebrew: "כָּפַר",
     transliteration: "kafar",
     translation: "Cobrir, expiar",
@@ -4752,8 +4752,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Kafar é um termo central na teologia bíblica, significando expiação ou cobertura do pecado. Está ligado aos sacrifícios que restauram a relação com Deus. Também pode significar purificação. Fundamenta o conceito de redenção no Antigo Testamento.",
     references: ["Levítico 16:30", "Êxodo 30:10", "Números 15:25"],
   },
-    {
-    id: "446",
+{
+    id: "433",
     hebrew: "אָוֶן",
     transliteration: "aven",
     translation: "Iniquidade, maldade",
@@ -4763,8 +4763,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Aven descreve iniquidade e ações perversas, muitas vezes ligadas à idolatria. Pode indicar vazio espiritual ou corrupção moral. Em textos proféticos, aparece como causa do juízo divino. Reflete afastamento de Deus.",
     references: ["Oséias 10:8", "Salmos 5:5", "Jó 15:35"],
   },
-  {
-    id: "447",
+{
+    id: "434",
     hebrew: "בָּטַח",
     transliteration: "batach",
     translation: "Confiar, sentir segurança",
@@ -4774,8 +4774,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Batach expressa confiança firme, especialmente em Deus. Indica segurança interior e ausência de medo. Frequentemente aparece em salmos como atitude espiritual correta. Reflete fé prática e dependência divina.",
     references: ["Salmos 4:5", "Provérbios 3:5", "Isaías 26:3"],
   },
-  {
-    id: "448",
+{
+    id: "435",
     hebrew: "גָּבַהּ",
     transliteration: "gavah",
     translation: "Ser alto, exaltado",
@@ -4785,8 +4785,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Gavah descreve altura ou exaltação. Pode ser literal ou simbólica, como orgulho humano. Também pode indicar grandeza divina. Em contexto negativo, está ligado à arrogância.",
     references: ["Isaías 2:11", "Jó 35:5", "Salmos 101:5"],
   },
-  {
-    id: "449",
+{
+    id: "436",
     hebrew: "דָּלַק",
     transliteration: "dalaq",
     translation: "Perseguir intensamente",
@@ -4796,8 +4796,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Dalaq descreve perseguição intensa, muitas vezes com intenção agressiva. Pode indicar opressão injusta. Também aparece em contextos de conflito. Reflete tensão social e espiritual.",
     references: ["Salmos 10:2", "Lamentações 4:19", "1 Samuel 26:20"],
   },
-  {
-    id: "450",
+{
+    id: "437",
     hebrew: "הָגָה",
     transliteration: "hagah",
     translation: "Meditar, murmurar",
@@ -4807,8 +4807,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Hagah descreve meditação contínua, especialmente na lei de Deus. Também pode significar murmurar ou falar suavemente. Indica internalização da Palavra. Reflete disciplina espiritual.",
     references: ["Josué 1:8", "Salmos 1:2", "Salmos 63:6"],
   },
-  {
-    id: "451",
+{
+    id: "438",
     hebrew: "וָתַר",
     transliteration: "vatar",
     translation: "Ceder, abrir mão",
@@ -4818,8 +4818,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Vatar indica concessão ou renúncia. Pode aparecer em contextos de negociação ou misericórdia. Também pode refletir atitude de humildade. Mostra escolha consciente de abrir mão.",
     references: ["Gênesis 13:9", "Provérbios 20:3", "Eclesiastes 3:6"],
   },
-  {
-    id: "452",
+{
+    id: "439",
     hebrew: "זָרַח",
     transliteration: "zarach",
     translation: "Brilhar, nascer (luz)",
@@ -4829,8 +4829,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Zarach descreve o nascer da luz, especialmente do sol. Pode simbolizar esperança e renovação. Em contexto espiritual, indica manifestação da glória divina. Reflete novos começos.",
     references: ["Malaquias 4:2", "Juízes 5:31", "Isaías 60:1"],
   },
-    {
-    id: "454",
+{
+    id: "440",
     hebrew: "טָעַם",
     transliteration: "taam",
     translation: "Provar, experimentar",
@@ -4840,8 +4840,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Taam descreve provar algo fisicamente ou experimentar algo espiritualmente. Em salmos, indica experimentar a bondade de Deus. Reflete vivência pessoal. Vai além do conhecimento teórico.",
     references: ["Salmos 34:8", "1 Samuel 14:24", "Jonas 3:7"],
   },
-  {
-    id: "455",
+{
+    id: "441",
     hebrew: "יָרֵא",
     transliteration: "yare",
     translation: "Temer, reverenciar",
@@ -4851,8 +4851,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Yare pode indicar medo ou reverência. No contexto bíblico, frequentemente aponta para temor do Senhor. Esse temor envolve respeito e obediência. É base da sabedoria.",
     references: ["Provérbios 1:7", "Deuteronômio 10:12", "Salmos 111:10"],
   },
-  {
-    id: "456",
+{
+    id: "442",
     hebrew: "כָּרַע",
     transliteration: "kara",
     translation: "Ajoelhar-se, curvar-se",
@@ -4862,8 +4862,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Kara descreve o ato de se ajoelhar ou curvar, geralmente em adoração. Também pode indicar submissão a autoridade. Reflete humildade diante de Deus. É gesto físico com significado espiritual.",
     references: ["Salmos 95:6", "2 Crônicas 6:13", "Isaías 45:23"],
   },
-  {
-    id: "457",
+{
+    id: "443",
     hebrew: "לָחַם",
     transliteration: "lacham",
     translation: "Lutar, combater",
@@ -4873,8 +4873,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Lacham descreve combate físico ou espiritual. Pode indicar guerras humanas ou batalhas espirituais. Frequentemente aparece com Deus como defensor. Reflete luta e dependência divina.",
     references: ["Êxodo 14:14", "1 Samuel 17:47", "Salmos 35:1"],
   },
-  {
-    id: "458",
+{
+    id: "444",
     hebrew: "מָהַר",
     transliteration: "mahar",
     translation: "Apressar-se",
@@ -4884,8 +4884,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Mahar indica pressa ou urgência. Pode ser positivo ou impulsivo. Em narrativas, mostra resposta imediata. Reflete intensidade de ação.",
     references: ["Gênesis 18:6", "Êxodo 12:33", "Salmos 119:60"],
   },
-  {
-    id: "459",
+{
+    id: "445",
     hebrew: "נָדַב",
     transliteration: "nadav",
     translation: "Oferecer voluntariamente",
@@ -4895,8 +4895,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Nadav expressa generosidade voluntária. Frequentemente ligado a ofertas. Reflete coração disposto. Indica adoração sincera.",
     references: ["Êxodo 35:29", "Salmos 110:3", "2 Crônicas 29:31"],
   },
-  {
-    id: "460",
+{
+    id: "446",
     hebrew: "סָעַד",
     transliteration: "saad",
     translation: "Sustentar, apoiar",
@@ -4906,8 +4906,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Saad descreve apoio físico ou emocional. Deus sustenta o justo. Também pode indicar cuidado humano. Reflete dependência e suporte.",
     references: ["Salmos 37:17", "Salmos 145:14", "Isaías 41:10"],
   },
-    {
-    id: "462",
+{
+    id: "447",
     hebrew: "פָּקַח",
     transliteration: "paqach",
     translation: "Abrir (olhos), tornar atento",
@@ -4917,8 +4917,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Paqach descreve abertura dos olhos físicos ou espirituais. Deus abre entendimento. Reflete revelação. Indica despertar espiritual.",
     references: ["2 Reis 6:17", "Salmos 119:18", "Isaías 42:7"],
   },
-  {
-    id: "463",
+{
+    id: "448",
     hebrew: "צָעַק",
     transliteration: "tsaaq",
     translation: "Clamar, gritar",
@@ -4928,8 +4928,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tsaaq descreve clamor urgente. Frequentemente em sofrimento. Deus responde ao clamor. Reflete dependência e desespero humano.",
     references: ["Êxodo 3:7", "Salmos 34:17", "Juízes 3:9"],
   },
-  {
-    id: "464",
+{
+    id: "449",
     hebrew: "קָוָה",
     transliteration: "qavah",
     translation: "Esperar, confiar",
@@ -4939,8 +4939,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Qavah expressa espera confiante em Deus. Não é passiva, mas cheia de expectativa. Frequentemente ligada à renovação. Reflete fé perseverante.",
     references: ["Isaías 40:31", "Salmos 27:14", "Lamentações 3:25"],
   },
-  {
-    id: "465",
+{
+    id: "450",
     hebrew: "אֵיתָן",
     transliteration: "eitan",
     translation: "Firme, constante, duradouro",
@@ -4950,8 +4950,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Eitan descreve algo sólido, resistente e duradouro. Pode se referir a rios permanentes ou força moral. Em sentido espiritual, aponta para estabilidade na fé. Também pode indicar constância no caráter diante das mudanças.",
     references: ["Deuteronômio 21:4", "Amós 5:24", "Salmos 89:28"],
   },
-  {
-    id: "466",
+{
+    id: "451",
     hebrew: "בָּהַל",
     transliteration: "bahal",
     translation: "Perturbar, alarmar",
@@ -4961,8 +4961,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Bahal descreve perturbação emocional súbita, como medo ou ansiedade. Frequentemente aparece em contextos de juízo ou surpresa. Também pode indicar confusão interior. Reflete fragilidade humana diante do inesperado.",
     references: ["Salmos 6:3", "Ester 3:15", "Daniel 5:6"],
   },
-  {
-    id: "467",
+{
+    id: "452",
     hebrew: "גָּלַשׁ",
     transliteration: "galash",
     translation: "Deslizar, escorregar",
@@ -4972,8 +4972,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Galash descreve o ato de escorregar ou perder firmeza. Pode ser literal ou figurado, indicando falha moral. Em textos poéticos, simboliza instabilidade. Reflete vulnerabilidade humana.",
     references: ["Salmos 38:16", "Provérbios 24:16", "Jó 12:5"],
   },
-      {
-    id: "470",
+{
+    id: "453",
     hebrew: "זָקַף",
     transliteration: "zaqaf",
     translation: "Endireitar, levantar",
@@ -4983,8 +4983,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Zaqaf indica o ato de levantar ou endireitar alguém. Frequentemente usado metaforicamente para restauração. Deus levanta os abatidos. Reflete ação de misericórdia e recuperação.",
     references: ["Salmos 146:8", "Isaías 58:6", "Jó 22:29"],
   },
-  {
-    id: "471",
+{
+    id: "454",
     hebrew: "חָמַק",
     transliteration: "chamaq",
     translation: "Escapar, evitar",
@@ -4994,8 +4994,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chamaq descreve fuga ou escape de uma situação perigosa. Pode indicar livramento humano ou divino. Em sentido espiritual, aponta para proteção de Deus. Reflete intervenção salvadora.",
     references: ["Salmos 124:7", "Provérbios 6:5", "Isaías 20:6"],
   },
-  {
-    id: "472",
+{
+    id: "455",
     hebrew: "טָפַף",
     transliteration: "tafaf",
     translation: "Gotejar, escorrer",
@@ -5005,8 +5005,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tafaf descreve gotejar ou fluir lentamente. Pode ser usado para chuva ou óleo. Em linguagem profética, pode simbolizar abundância. Também reflete suavidade e continuidade.",
     references: ["Juízes 5:4", "Amós 9:13", "Deuteronômio 32:2"],
   },
-    {
-    id: "474",
+{
+    id: "456",
     hebrew: "כָּפַל",
     transliteration: "kafal",
     translation: "Dobrar, duplicar",
@@ -5016,8 +5016,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Kafal descreve duplicação ou repetição. Pode indicar aumento ou reforço. Em contexto literário, reforça ideia importante. Reflete intensidade ou abundância.",
     references: ["Êxodo 26:9", "Isaías 40:2", "Jó 11:6"],
   },
-  {
-    id: "475",
+{
+    id: "457",
     hebrew: "לָטַשׁ",
     transliteration: "latash",
     translation: "Afiar, polir",
@@ -5027,8 +5027,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Latash refere-se a afiar armas ou ferramentas. Pode indicar preparação para ação. Em sentido figurado, aponta para desenvolvimento de habilidades. Reflete prontidão e preparo.",
     references: ["1 Samuel 13:20", "Salmos 7:12", "Provérbios 27:17"],
   },
-      {
-    id: "478",
+{
+    id: "458",
     hebrew: "סָחַר",
     transliteration: "sachar",
     translation: "Negociar, comerciar",
@@ -5038,8 +5038,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Sachar refere-se à atividade comercial. Pode indicar troca de bens ou lucro. Em textos poéticos, simboliza valor e sabedoria. Reflete dinâmica econômica antiga.",
     references: ["Provérbios 3:14", "Ezequiel 27:9", "Isaías 23:18"],
   },
-    {
-    id: "480",
+{
+    id: "459",
     hebrew: "פָּתַח",
     transliteration: "patach",
     translation: "Abrir",
@@ -5049,8 +5049,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Patach descreve abrir portas, bocas ou caminhos. Também pode indicar revelação. Em sentido espiritual, Deus abre entendimento. Reflete início de acesso ou revelação.",
     references: ["Salmos 119:130", "Gênesis 7:11", "Ezequiel 3:27"],
   },
-  {
-    id: "481",
+{
+    id: "460",
     hebrew: "צָלַל",
     transliteration: "tsalal",
     translation: "Afundar, mergulhar",
@@ -5060,8 +5060,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tsalal descreve descida nas águas ou queda profunda. Pode simbolizar julgamento ou derrota. Também aparece em contexto de destruição. Reflete profundidade e intensidade.",
     references: ["Êxodo 15:10", "Neemias 9:11", "Jó 41:31"],
   },
-          {
-    id: "486",
+{
+    id: "461",
     hebrew: "אֲבִישַׁי",
     transliteration: "avishai",
     translation: "Abisai",
@@ -5071,8 +5071,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Abisai foi um dos principais guerreiros de Davi e membro dos seus homens valentes. Demonstrou coragem em batalhas e lealdade ao rei. Seu nome reflete honra familiar e reconhecimento. Sua atuação destaca o valor da fidelidade e bravura no serviço a Deus.",
     references: ["1 Samuel 26:6", "2 Samuel 10:10", "1 Cr\u00f4nicas 2:16"],
   },
-  {
-    id: "487",
+{
+    id: "462",
     hebrew: "אֲחִיתֹפֶל",
     transliteration: "achitofel",
     translation: "Aitofel",
@@ -5082,8 +5082,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Aitofel foi conselheiro do rei Davi, conhecido por sua grande sabedoria estratégica. No entanto, traiu Davi ao apoiar a rebelião de Absalão. Sua história mostra como a sabedoria sem fidelidade pode levar à queda. Ele acabou tirando a própria vida após ver seu conselho rejeitado.",
     references: ["2 Samuel 15:12", "2 Samuel 16:23", "2 Samuel 17:23"],
   },
-  {
-    id: "488",
+{
+    id: "463",
     hebrew: "אֱלִישָׁמָע",
     transliteration: "elishama",
     translation: "Elisama",
@@ -5093,8 +5093,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Elisama aparece diversas vezes como nome de líderes em Israel. O significado expressa a ideia de que Deus ouve as orações do seu povo. Esse nome reflete a confiança na resposta divina. Também reforça a importância da oração e da liderança espiritual.",
     references: ["N\u00fameros 1:10", "2 Samuel 5:16", "1 Cr\u00f4nicas 3:6"],
   },
-  {
-    id: "489",
+{
+    id: "464",
     hebrew: "אֶלְקָנָה",
     transliteration: "elkana",
     translation: "Elcana",
@@ -5104,8 +5104,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Elcana foi o pai do profeta Samuel e marido de Ana. Era um homem temente a Deus, fiel nas suas práticas religiosas. Sua história está ligada ao nascimento milagroso de Samuel. Representa fé, perseverança e devoção familiar.",
     references: ["1 Samuel 1:1", "1 Samuel 1:19", "1 Cr\u00f4nicas 6:27"],
   },
-  {
-    id: "490",
+{
+    id: "465",
     hebrew: "בְּצַלְאֵל",
     transliteration: "betsalel",
     translation: "Bezalel",
@@ -5115,8 +5115,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Bezalel foi escolhido por Deus para liderar a construção do tabernáculo. Recebeu sabedoria divina para trabalhar com arte e precisão. Seu nome reflete proteção e inspiração divina. Mostra que habilidades também são dons espirituais.",
     references: ["\u00caxodo 31:2", "\u00caxodo 35:30", "\u00caxodo 38:22"],
   },
-  {
-    id: "491",
+{
+    id: "466",
     hebrew: "גְּדַלְיָה",
     transliteration: "gedalyah",
     translation: "Gedalias",
@@ -5126,8 +5126,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Gedalias foi nomeado governador após a destruição de Jerusalém. Ele buscou trazer estabilidade ao povo remanescente. No entanto, foi assassinado, trazendo mais caos. Sua história mostra desafios de liderança em tempos difíceis.",
     references: ["2 Reis 25:22", "Jeremias 40:5", "Jeremias 41:2"],
   },
-  {
-    id: "492",
+{
+    id: "467",
     hebrew: "חִזְקִיָּה",
     transliteration: "chizkiyah",
     translation: "Ezequias",
@@ -5137,8 +5137,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ezequias foi um dos reis mais justos de Judá. Promoveu reformas religiosas e confiou em Deus diante de ameaças. Sua oração levou à sua cura milagrosa. Sua vida demonstra fé, liderança e dependência divina.",
     references: ["2 Reis 18:5", "2 Reis 20:5", "2 Cr\u00f4nicas 29:3"],
   },
-  {
-    id: "493",
+{
+    id: "468",
     hebrew: "יִשַׁי",
     transliteration: "yishai",
     translation: "Jessé",
@@ -5148,8 +5148,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jessé foi o pai do rei Davi e parte da linhagem messiânica. Seu papel foi essencial na história de Israel. Ele representa origem humilde de grandes propósitos. Sua descendência aponta para o Messias.",
     references: ["1 Samuel 16:1", "Isa\u00edas 11:1", "Rute 4:22"],
   },
-  {
-    id: "494",
+{
+    id: "469",
     hebrew: "מַלְכִּיָּה",
     transliteration: "malkiyah",
     translation: "Malquias",
@@ -5159,8 +5159,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Malquias aparece em diferentes contextos como nome de líderes e sacerdotes. O nome enfatiza a soberania de Deus como rei. Reflete submissão e reconhecimento divino. Também demonstra identidade espiritual forte.",
     references: ["Jeremias 38:6", "Neemias 3:11", "1 Cr\u00f4nicas 9:12"],
   },
-  {
-    id: "495",
+{
+    id: "470",
     hebrew: "נְתַנְיָה",
     transliteration: "netanyah",
     translation: "Netanias",
@@ -5170,8 +5170,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Netanias aparece frequentemente entre líderes e músicos do templo. O nome expressa gratidão a Deus. Reflete reconhecimento de que tudo vem do Senhor. Indica propósito espiritual.",
     references: ["1 Cr\u00f4nicas 25:2", "Jeremias 36:14", "Neemias 12:21"],
   },
-  {
-    id: "496",
+{
+    id: "471",
     hebrew: "עֲמַרְיָה",
     transliteration: "amaryah",
     translation: "Amarias",
@@ -5181,8 +5181,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Amarias foi nome de vários sacerdotes importantes ao longo da história bíblica. Seu nome destaca a fidelidade de Deus em cumprir Suas promessas. Representa compromisso espiritual e continuidade da aliança. Também evidencia a importância da liderança sacerdotal fiel.",
     references: ["1 Cr\u00f4nicas 6:7", "2 Cr\u00f4nicas 19:11", "Neemias 11:4"],
   },
-  {
-    id: "497",
+{
+    id: "472",
     hebrew: "אֲחִימַעַץ",
     transliteration: "achimaats",
     translation: "Aimaás",
@@ -5192,8 +5192,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Aimaás foi filho de Zadoque e destacou-se por sua rapidez e fidelidade como mensageiro. Levou notícias importantes ao rei Davi durante a rebelião de Absalão. Demonstrou coragem e disposição em momentos críticos. Sua história ressalta a importância da lealdade no serviço.",
     references: ["2 Samuel 18:19", "2 Samuel 18:27", "1 Reis 4:15"],
   },
-  {
-    id: "498",
+{
+    id: "473",
     hebrew: "אֲבִינָדָב",
     transliteration: "avinadav",
     translation: "Abinadabe",
@@ -5203,8 +5203,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Abinadabe foi o homem em cuja casa a arca da aliança permaneceu por muitos anos. Seu filho foi consagrado para cuidar dela, tornando sua casa um local de reverência. Sua história destaca responsabilidade espiritual. Representa respeito pela presença de Deus.",
     references: ["1 Samuel 7:1", "2 Samuel 6:3", "1 Cr\u00f4nicas 13:7"],
   },
-  {
-    id: "499",
+{
+    id: "474",
     hebrew: "אֲדֹנִיָּה",
     transliteration: "adoniyah",
     translation: "Adonias",
@@ -5214,8 +5214,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Adonias foi filho de Davi e tentou se declarar rei sem aprovação divina. Sua tentativa foi interrompida com a ascensão de Salomão. Sua história revela os perigos da ambição sem direção de Deus. Mostra a importância da submissão ao plano divino.",
     references: ["1 Reis 1:5", "1 Reis 1:24", "1 Reis 2:25"],
   },
-  {
-    id: "500",
+{
+    id: "475",
     hebrew: "אֲחַזְיָה",
     transliteration: "achazyah",
     translation: "Acazias",
@@ -5225,8 +5225,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Acazias foi rei de Israel e filho de Acabe. Seu reinado foi marcado por idolatria e afastamento de Deus. Buscou orientação em deuses pagãos, ignorando o Senhor. Sua história demonstra as consequências da desobediência espiritual.",
     references: ["2 Reis 1:2", "2 Reis 8:25", "2 Cr\u00f4nicas 22:2"],
   },
-  {
-    id: "501",
+{
+    id: "476",
     hebrew: "אֲמַצְיָה",
     transliteration: "amatsyah",
     translation: "Amazias",
@@ -5236,8 +5236,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Amazias iniciou seu reinado fazendo o que era correto diante de Deus. No entanto, posteriormente desviou-se para práticas idólatras. Sua trajetória mostra que a fidelidade precisa ser constante. Representa a importância da perseverança espiritual.",
     references: ["2 Reis 14:3", "2 Cr\u00f4nicas 25:14", "2 Cr\u00f4nicas 25:27"],
   },
-  {
-    id: "502",
+{
+    id: "477",
     hebrew: "בַּעֲנָא",
     transliteration: "baana",
     translation: "Baana",
@@ -5247,8 +5247,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Baana participou do assassinato de Isbosete, filho de Saul, esperando recompensa de Davi. No entanto, foi punido por sua injustiça. Sua história demonstra que o mal não é aprovado por Deus. Reflete princípios de justiça divina.",
     references: ["2 Samuel 4:2", "2 Samuel 4:8", "2 Samuel 4:12"],
   },
-  {
-    id: "503",
+{
+    id: "478",
     hebrew: "גֹּמֶר",
     transliteration: "gomer",
     translation: "Gômer",
@@ -5258,8 +5258,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Gômer foi esposa do profeta Oséias e representou a infidelidade de Israel. Sua vida simboliza a relação entre Deus e o povo. Mesmo diante da infidelidade, houve restauração. Sua história revela o amor redentor e perseverante de Deus.",
     references: ["Os\u00e9ias 1:3", "Os\u00e9ias 2:5", "Os\u00e9ias 3:1"],
   },
-  {
-    id: "504",
+{
+    id: "479",
     hebrew: "דֹּאֵג",
     transliteration: "doeg",
     translation: "Doegue",
@@ -5269,8 +5269,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Doegue era um edomita a serviço de Saul. Ele denunciou os sacerdotes que ajudaram Davi, resultando em um massacre. Sua atitude revela traição e ambição descontrolada. Sua história serve como alerta contra o uso errado da informação.",
     references: ["1 Samuel 21:7", "1 Samuel 22:18", "Salmos 52:1"],
   },
-  {
-    id: "505",
+{
+    id: "480",
     hebrew: "זִכְרִי",
     transliteration: "zikri",
     translation: "Zicri",
@@ -5280,8 +5280,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Zicri aparece como nome de diferentes personagens na Bíblia, geralmente associados a homens de valor. O nome reflete memória e identidade dentro do povo de Deus. Representa continuidade histórica e espiritual. Indica reconhecimento e legado.",
     references: ["1 Cr\u00f4nicas 8:19", "2 Cr\u00f4nicas 28:7", "Neemias 11:9"],
   },
-  {
-    id: "506",
+{
+    id: "481",
     hebrew: "חֲנוֹךְ",
     transliteration: "chanok",
     translation: "Enoque",
@@ -5291,8 +5291,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Enoque destacou-se por sua profunda comunhão com Deus. Viveu de forma justa e foi levado por Deus sem experimentar a morte. Sua vida simboliza intimidade espiritual e santidade. Representa um modelo de relacionamento verdadeiro com Deus.",
     references: ["G\u00eanesis 5:24", "Hebreus 11:5", "Judas 1:14"],
   },
-  {
-    id: "507",
+{
+    id: "482",
     hebrew: "יְהוֹשֻׁעַ",
     transliteration: "yehoshua",
     translation: "Josué",
@@ -5302,8 +5302,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Josué foi escolhido por Deus para liderar Israel após Moisés. Demonstrou fé e coragem ao conduzir o povo na conquista de Canaã. Sua dependência de Deus foi essencial em batalhas decisivas. Representa obediência, liderança espiritual e confiança nas promessas divinas.",
     references: ["Josu\u00e9 1:1", "Josu\u00e9 6:20", "Josu\u00e9 24:15"],
   },
-  {
-    id: "508",
+{
+    id: "483",
     hebrew: "שְׁמוּאֵל",
     transliteration: "shemuel",
     translation: "Samuel",
@@ -5313,8 +5313,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Samuel foi dedicado a Deus desde o nascimento e se tornou profeta e juiz em Israel. Atuou na transição para a monarquia, ungindo Saul e Davi. Sua vida demonstra sensibilidade à voz de Deus. Representa fidelidade e autoridade espiritual.",
     references: ["1 Samuel 3:10", "1 Samuel 7:15", "1 Samuel 16:13"],
   },
-  {
-    id: "509",
+{
+    id: "484",
     hebrew: "שָׁאוּל",
     transliteration: "shaul",
     translation: "Saul",
@@ -5324,8 +5324,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Saul foi o primeiro rei de Israel, escolhido para liderar o povo. Começou bem, mas sua desobediência levou à rejeição divina. Sua história mostra os perigos da autossuficiência. Representa a importância de obedecer plenamente a Deus.",
     references: ["1 Samuel 9:2", "1 Samuel 15:23", "1 Samuel 31:4"],
   },
-  {
-    id: "510",
+{
+    id: "485",
     hebrew: "יְהוֹנָתָן",
     transliteration: "yehonatan",
     translation: "Jônatas",
@@ -5335,8 +5335,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jônatas foi conhecido por sua amizade leal com Davi. Mesmo sendo herdeiro do trono, reconheceu o propósito de Deus na vida de Davi. Demonstrou humildade e fidelidade. Sua vida é um exemplo de amizade verdadeira e submissão à vontade divina.",
     references: ["1 Samuel 18:1", "1 Samuel 20:17", "1 Samuel 23:16"],
   },
-  {
-    id: "511",
+{
+    id: "486",
     hebrew: "גִּדְעוֹן",
     transliteration: "gideon",
     translation: "Gideão",
@@ -5346,8 +5346,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Gideão foi chamado por Deus para libertar Israel dos midianitas. Inicialmente inseguro, confiou no Senhor e venceu com apenas 300 homens. Sua história mostra que Deus usa os improváveis. Representa fé, dependência e estratégia divina.",
     references: ["Ju\u00edzes 6:12", "Ju\u00edzes 7:7", "Ju\u00edzes 8:23"],
   },
-  {
-    id: "512",
+{
+    id: "487",
     hebrew: "שִׁמְשׁוֹן",
     transliteration: "shimshon",
     translation: "Sansão",
@@ -5357,8 +5357,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Sansão foi separado como nazireu desde o nascimento. Recebeu força sobrenatural para combater os filisteus. Sua fraqueza pessoal trouxe consequências graves. Sua vida mostra o conflito entre chamado e caráter.",
     references: ["Ju\u00edzes 13:5", "Ju\u00edzes 16:17", "Ju\u00edzes 16:30"],
   },
-  {
-    id: "513",
+{
+    id: "488",
     hebrew: "אִיּוֹב",
     transliteration: "iyov",
     translation: "Jó",
@@ -5368,8 +5368,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jó foi conhecido por sua integridade diante de Deus. Mesmo enfrentando perdas extremas, manteve sua fé. Sua história aborda sofrimento, justiça e soberania divina. Representa perseverança e confiança em Deus.",
     references: ["J\u00f3 1:1", "J\u00f3 2:10", "J\u00f3 42:10"],
   },
-  {
-    id: "514",
+{
+    id: "489",
     hebrew: "נֹחַ",
     transliteration: "noach",
     translation: "Noé",
@@ -5379,8 +5379,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Noé foi escolhido por Deus para preservar a vida durante o dilúvio. Construiu a arca em obediência. Sua história marca um novo começo para a humanidade. Representa justiça, fé e obediência.",
     references: ["G\u00eanesis 6:9", "G\u00eanesis 7:1", "G\u00eanesis 9:13"],
   },
-  {
-    id: "515",
+{
+    id: "490",
     hebrew: "חֲנַנְיָה",
     transliteration: "chananya",
     translation: "Hananias",
@@ -5390,8 +5390,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Hananias foi um dos companheiros de Daniel na Babilônia. Demonstrou fidelidade ao se recusar a adorar outros deuses. Foi lançado na fornalha, mas protegido por Deus. Representa coragem e fé inabalável.",
     references: ["Daniel 1:6", "Daniel 3:17", "Daniel 3:25"],
   },
-  {
-    id: "516",
+{
+    id: "491",
     hebrew: "עֲזַרְיָה",
     transliteration: "azaryah",
     translation: "Azarias",
@@ -5401,8 +5401,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Azarias, também conhecido como Abede-Nego, foi fiel a Deus na Babilônia. Recusou idolatria mesmo sob ameaça de morte. Sua fé resultou em livramento milagroso. Representa confiança absoluta em Deus.",
     references: ["Daniel 1:7", "Daniel 3:18", "Daniel 3:28"],
   },
-  {
-    id: "517",
+{
+    id: "492",
     hebrew: "שָׂרָה",
     transliteration: "sarah",
     translation: "Sara",
@@ -5412,8 +5412,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Sara foi esposa de Abraão e mãe de Isaque, o filho da promessa. Seu nome significa \"princesa\", refletindo sua posição na aliança divina. Mesmo enfrentando esterilidade, viu o cumprimento da promessa de Deus. Sua vida revela fé em meio à espera e o agir sobrenatural de Deus.",
     references: ["Gênesis 17:15", "Gênesis 21:2", "Hebreus 11:11"],
   },
-  {
-    id: "518",
+{
+    id: "493",
     hebrew: "רִבְקָה",
     transliteration: "rivqah",
     translation: "Rebeca",
@@ -5423,8 +5423,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Rebeca foi escolhida por Deus para ser esposa de Isaque. Seu nome pode estar ligado à ideia de \"ligar\" ou \"atar\". Demonstrou iniciativa e fé ao deixar sua terra. Participou ativamente no cumprimento da promessa envolvendo Jacó. Sua história mostra direção divina e decisões marcantes.",
     references: ["Gênesis 24:58", "Gênesis 25:23", "Gênesis 27:15"],
   },
-  {
-    id: "519",
+{
+    id: "494",
     hebrew: "רָחֵל",
     transliteration: "rachel",
     translation: "Raquel",
@@ -5434,8 +5434,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Raquel foi a esposa amada de Jacó e mãe de José e Benjamim. Seu nome significa \"ovelha\", simbolizando beleza e ternura. Enfrentou esterilidade antes de gerar filhos. Sua vida revela amor, rivalidade familiar e intervenção divina. Representa desejo, dor e realização.",
     references: ["Gênesis 29:20", "Gênesis 30:22", "Gênesis 35:18"],
   },
-  {
-    id: "520",
+{
+    id: "495",
     hebrew: "לֵאָה",
     transliteration: "leah",
     translation: "Lia",
@@ -5445,8 +5445,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Lia foi a primeira esposa de Jacó e mãe de seis tribos de Israel. Seu nome pode significar \"cansada\" ou \"delicada\". Apesar de não ser amada como Raquel, foi grandemente abençoada. Sua história mostra que Deus vê e honra os rejeitados.",
     references: ["Gênesis 29:32", "Gênesis 30:20", "Gênesis 49:31"],
   },
-  {
-    id: "521",
+{
+    id: "496",
     hebrew: "מִרְיָם",
     transliteration: "miryam",
     translation: "Miriã",
@@ -5456,8 +5456,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Miriã foi irmã de Moisés e Arão, atuando como profetisa. Seu nome pode significar \"amada\" ou \"rebelião\". Liderou o louvor após a travessia do Mar Vermelho. Sua vida mostra liderança espiritual, mas também lições sobre humildade.",
     references: ["Êxodo 15:20", "Números 12:1", "Miquéias 6:4"],
   },
-  {
-    id: "522",
+{
+    id: "497",
     hebrew: "דְּבוֹרָה",
     transliteration: "devorah",
     translation: "Débora",
@@ -5467,8 +5467,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Débora foi juíza e profetisa em Israel, liderando o povo em tempos de crise. Seu nome significa \"abelha\". Exerceu autoridade espiritual e militar. Sua liderança trouxe vitória sobre os inimigos. Representa coragem, sabedoria e direção divina.",
     references: ["Juízes 4:4", "Juízes 5:7", "Juízes 5:31"],
   },
-  {
-    id: "523",
+{
+    id: "498",
     hebrew: "רוּת",
     transliteration: "rut",
     translation: "Rute",
@@ -5478,8 +5478,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Rute foi uma estrangeira que demonstrou fidelidade à sua sogra Noemi. Seu nome pode significar \"amizade\" ou \"companheira\". Escolheu seguir o Deus de Israel. Tornou-se parte da linhagem de Davi e do Messias. Sua história revela lealdade e redenção.",
     references: ["Rute 1:16", "Rute 2:12", "Rute 4:17"],
   },
-  {
-    id: "524",
+{
+    id: "499",
     hebrew: "אֶסְתֵּר",
     transliteration: "ester",
     translation: "Ester",
@@ -5489,8 +5489,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ester foi uma jovem judia que se tornou rainha da Pérsia. Seu nome pode estar ligado a \"estrela\". Arriscou sua vida para salvar seu povo do extermínio. Sua história mostra coragem, propósito e intervenção divina.",
     references: ["Ester 4:14", "Ester 5:2", "Ester 7:3"],
   },
-  {
-    id: "525",
+{
+    id: "500",
     hebrew: "חַנָּה",
     transliteration: "channah",
     translation: "Ana",
@@ -5500,8 +5500,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ana foi uma mulher estéril que clamou a Deus por um filho. Seu nome significa \"graça\". Sua oração foi atendida com o nascimento de Samuel. Ela dedicou seu filho ao Senhor. Representa fé, entrega e resposta divina.",
     references: ["1 Samuel 1:10", "1 Samuel 1:20", "1 Samuel 2:1"],
   },
-  {
-    id: "526",
+{
+    id: "501",
     hebrew: "אֲבִיגַיִל",
     transliteration: "avigayil",
     translation: "Abigail",
@@ -5511,8 +5511,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Abigail foi conhecida por sua sabedoria e discernimento. Seu nome significa \"alegria do pai\". Interveio com prudência para evitar que Davi cometesse erro. Tornou-se posteriormente sua esposa. Sua história destaca inteligência, humildade e ação estratégica.",
     references: ["1 Samuel 25:18", "1 Samuel 25:32", "1 Samuel 25:42"],
   },
-  {
-    id: "527",
+{
+    id: "502",
     hebrew: "יְשַׁעְיָהוּ",
     transliteration: "yeshayahu",
     translation: "Isaías",
@@ -5522,8 +5522,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Isaías foi um dos maiores profetas de Israel, atuando em tempos de crise espiritual e política. Seu nome significa \"O Senhor é salvação\", refletindo sua mensagem central. Ele denunciou o pecado, mas também trouxe promessas de restauração. Suas profecias incluem detalhes sobre o Messias, destacando redenção, justiça e esperança futura.",
     references: ["Isaías 6:8", "Isaías 9:6", "Isaías 53:5"],
   },
-  {
-    id: "528",
+{
+    id: "503",
     hebrew: "יִרְמְיָהוּ",
     transliteration: "yirmeyahu",
     translation: "Jeremias",
@@ -5533,8 +5533,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jeremias foi chamado ainda jovem para profetizar em Judá. Seu nome pode ser entendido como \"O Senhor exalta\" ou \"O Senhor estabelece\". Ele advertiu sobre a destruição de Jerusalém devido à desobediência. Sofreu perseguições, mas permaneceu fiel. Sua mensagem inclui juízo, arrependimento e a promessa de uma nova aliança.",
     references: ["Jeremias 1:5", "Jeremias 7:23", "Jeremias 31:33"],
   },
-  {
-    id: "529",
+{
+    id: "504",
     hebrew: "יְחֶזְקֵאל",
     transliteration: "yechezqel",
     translation: "Ezequiel",
@@ -5544,8 +5544,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ezequiel foi profeta durante o exílio na Babilônia. Seu nome significa \"Deus fortalece\", refletindo sua missão em tempos difíceis. Ele teve visões marcantes, como o vale de ossos secos. Sua mensagem combina juízo contra o pecado e esperança de restauração. Destaca a responsabilidade individual e a renovação espiritual.",
     references: ["Ezequiel 1:1", "Ezequiel 37:5", "Ezequiel 36:26"],
   },
-  {
-    id: "530",
+{
+    id: "505",
     hebrew: "דָּנִיֵּאל",
     transliteration: "daniel",
     translation: "Daniel",
@@ -5555,8 +5555,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Daniel foi levado cativo para a Babilônia, onde se destacou por sua fidelidade a Deus. Seu nome significa \"Deus é meu juiz\". Ele interpretou sonhos e recebeu visões proféticas sobre reinos futuros. Mesmo sob pressão, manteve sua fé. Sua vida demonstra integridade, sabedoria e confiança absoluta em Deus.",
     references: ["Daniel 1:8", "Daniel 6:10", "Daniel 7:13"],
   },
-  {
-    id: "531",
+{
+    id: "506",
     hebrew: "הָגָר",
     transliteration: "hagar",
     translation: "Agar",
@@ -5566,8 +5566,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Agar foi serva de Sara e mãe de Ismael. Seu nome pode significar \"fuga\" ou \"estrangeira\". Após ser desprezada, teve um encontro com Deus no deserto. Ela reconheceu o Senhor como aquele que vê. Sua história revela cuidado divino pelos rejeitados.",
     references: ["Gênesis 16:7", "Gênesis 16:13", "Gênesis 21:17"],
   },
-  {
-    id: "532",
+{
+    id: "507",
     hebrew: "דִּינָה",
     transliteration: "dinah",
     translation: "Diná",
@@ -5577,8 +5577,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Diná foi filha de Jacó e Lia. Seu nome está ligado à ideia de \"justiça\". Sua história envolve um episódio de violência que gerou grande conflito. Esse evento trouxe consequências para sua família. Mostra tensões sociais e familiares na narrativa bíblica.",
     references: ["Gênesis 34:1", "Gênesis 34:13", "Gênesis 46:15"],
   },
-  {
-    id: "533",
+{
+    id: "508",
     hebrew: "תָּמָר",
     transliteration: "tamar",
     translation: "Tamar",
@@ -5588,8 +5588,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tamar garantiu a continuidade da linhagem de Judá por meio de uma atitude ousada. Seu nome significa \"palmeira\". Apesar das circunstâncias difíceis, foi incluída na genealogia do Messias. Sua história revela justiça, restauração e propósito divino.",
     references: ["Gênesis 38:26", "Rute 4:12", "Mateus 1:3"],
   },
-  {
-    id: "534",
+{
+    id: "509",
     hebrew: "בַּת־שֶׁבַע",
     transliteration: "bat-sheva",
     translation: "Bate-Seba",
@@ -5599,8 +5599,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Bate-Seba esteve envolvida em um episódio marcante com Davi. Seu nome significa \"filha do juramento\". Tornou-se mãe do rei Salomão. Sua história envolve pecado, arrependimento e restauração. Mostra como Deus pode redimir situações difíceis.",
     references: ["2 Samuel 11:3", "2 Samuel 12:24", "1 Reis 1:28"],
   },
-  {
-    id: "535",
+{
+    id: "510",
     hebrew: "יָעֵל",
     transliteration: "yael",
     translation: "Jael",
@@ -5610,8 +5610,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jael foi responsável pela morte de Sísera, inimigo de Israel. Seu nome significa \"cabra montesa\". Demonstrou coragem e iniciativa em um momento decisivo. Sua ação foi celebrada como libertação. Representa ousadia e intervenção estratégica.",
     references: ["Juízes 4:21", "Juízes 5:24", "Juízes 5:27"],
   },
-  {
-    id: "536",
+{
+    id: "511",
     hebrew: "נָעֳמִי",
     transliteration: "naomi",
     translation: "Noemi",
@@ -5621,8 +5621,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Noemi enfrentou grandes perdas familiares e retornou a Israel. Seu nome significa \"agradável\". Inicialmente marcada pela dor, experimentou restauração através de Rute. Sua história mostra transformação e fidelidade de Deus. Representa esperança após o sofrimento.",
     references: ["Rute 1:20", "Rute 2:20", "Rute 4:14"],
   },
-  {
-    id: "537",
+{
+    id: "512",
     hebrew: "אֹרְפָּה",
     transliteration: "orpa",
     translation: "Orfa",
@@ -5632,8 +5632,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Orfa foi nora de Noemi e inicialmente acompanhou sua sogra. Seu nome pode significar \"pescoço\". No entanto, decidiu retornar à sua terra. Sua escolha contrasta com a de Rute. Representa decisões que afastam do propósito.",
     references: ["Rute 1:4", "Rute 1:14", "Rute 3:11"],
   },
-  {
-    id: "538",
+{
+    id: "513",
     hebrew: "חוּלְדָּה",
     transliteration: "huldah",
     translation: "Hulda",
@@ -5643,8 +5643,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Hulda foi uma profetisa consultada pelo rei Josias. Seu nome pode significar \"doninha\". Ela transmitiu mensagens importantes sobre o futuro de Judá. Sua autoridade profética era reconhecida. Representa a voz profética feminina na história de Israel.",
     references: ["2 Reis 22:14", "2 Crônicas 34:22", "2 Reis 22:16"],
   },
-  {
-    id: "539",
+{
+    id: "514",
     hebrew: "אֱלִישֶׁבַע",
     transliteration: "elisheva",
     translation: "Eliseba",
@@ -5654,8 +5654,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Eliseba foi esposa de Arão e mãe de seus filhos sacerdotais. Seu nome significa \"meu Deus é juramento\". Participou da história do sacerdócio levítico. Sua linhagem foi fundamental para o sistema sacrificial. Representa o papel das mulheres na estrutura religiosa.",
     references: ["Êxodo 6:23", "Levítico 10:1", "Números 3:2"],
   },
-  {
-    id: "540",
+{
+    id: "515",
     hebrew: "שׁוּלַמִּית",
     transliteration: "shulamit",
     translation: "Sulamita",
@@ -5665,8 +5665,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A Sulamita é a personagem feminina principal do Cântico dos Cânticos. Seu nome pode estar relacionado a \"paz\" ou \"Salomão\". Representa o amor apaixonado e a beleza. Seu diálogo com o amado explora temas de amor, desejo e relacionamento. Simboliza a relação entre Deus e seu povo.",
     references: ["Cântico 1:1", "Cântico 6:13", "Cântico 7:1"],
   },
-    {
-    id: "542",
+{
+    id: "516",
     hebrew: "מַעֲכָה",
     transliteration: "maakah",
     translation: "Maaca",
@@ -5676,8 +5676,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Maaca foi rainha e mãe do rei Asa de Judá. Seu nome pode significar \"opressão\". Ela mantinha práticas idólatras que foram depois removidas. Sua história mostra a influência das mulheres na corte. Representa a tensão entre tradição e reforma religiosa.",
     references: ["1 Reis 15:13", "2 Crônicas 15:16", "1 Reis 15:2"],
   },
-  {
-    id: "543",
+{
+    id: "517",
     hebrew: "מְרָב",
     transliteration: "merav",
     translation: "Merabe",
@@ -5687,8 +5687,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Merabe foi filha de Saul, inicialmente prometida em casamento a Davi. Seu nome significa \"aumento\". Ela foi posteriormente dada a outro homem. Sua história ilustra as políticas matrimoniais da corte. Representa as mulheres como peças em estratégias políticas.",
     references: ["1 Samuel 14:49", "1 Samuel 18:17", "1 Samuel 18:19"],
   },
-  {
-    id: "544",
+{
+    id: "518",
     hebrew: "מִיכַל",
     transliteration: "mikal",
     translation: "Mical",
@@ -5698,8 +5698,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Mical foi filha de Saul e esposa de Davi. Seu nome significa \"quem é como Deus\". Ela ajudou Davi a escapar da perseguição de seu pai. Sua vida foi marcada por conflitos familiares e políticos. Representa lealdade dividida entre família e cônjuge.",
     references: ["1 Samuel 14:49", "1 Samuel 18:27", "2 Samuel 3:13"],
   },
-  {
-    id: "545",
+{
+    id: "519",
     hebrew: "אֲחִינוֹעַם",
     transliteration: "ahinoam",
     translation: "Ainoã",
@@ -5709,8 +5709,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ainoã foi uma das esposas de Davi e mãe de seu filho Amnom. Seu nome significa \"meu irmão é agradável\". Ela participou da vida política e familiar da corte. Sua história mostra o sistema de múltiplas esposas. Representa as mulheres da realeza.",
     references: ["1 Samuel 25:43", "2 Samuel 3:2", "1 Crônicas 3:1"],
   },
-  {
-    id: "546",
+{
+    id: "520",
     hebrew: "אֲבִישַׁג",
     transliteration: "abishag",
     translation: "Abisague",
@@ -5720,8 +5720,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Abisague foi uma jovem sunamita que cuidou do rei Davi em seus últimos dias. Seu nome significa \"pai é força\". Ela o aquecia e o servia. Sua presença na corte teve implicações políticas após a morte de Davi. Representa o cuidado e a vulnerabilidade da velhice.",
     references: ["1 Reis 1:3", "1 Reis 1:15", "1 Reis 2:17"],
   },
-  {
-    id: "547",
+{
+    id: "521",
     hebrew: "עֲתַלְיָה",
     transliteration: "atalia",
     translation: "Atalia",
@@ -5731,8 +5731,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Atalia foi rainha de Judá que usurpou o trono após a morte de seu filho. Seu nome pode significar \"Deus é exaltado\". Ela promoveu a idolatria e perseguiu a linhagem real. Sua morte marcou o fim de sua tirania. Representa o abuso do poder e a justiça divina.",
     references: ["2 Reis 11:1", "2 Crônicas 24:7", "2 Reis 11:16"],
   },
-  {
-    id: "548",
+{
+    id: "522",
     hebrew: "יְהוֹשַׁבְעַת",
     transliteration: "yehoshabat",
     translation: "Jeoseba",
@@ -5742,8 +5742,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jeoseba foi filha do rei Jorão e irmã do rei Acazias. Seu nome significa \"O Senhor é juramento\". Ela salvou seu sobrinho Joás da morte durante o reinado de Atalia. Sua coragem protegeu a linhagem davídica. Representa a fidelidade e o risco pessoal.",
     references: ["2 Reis 11:2", "2 Crônicas 22:11", "2 Reis 11:12"],
   },
-    {
-    id: "550",
+{
+    id: "523",
     hebrew: "עָדָה",
     transliteration: "ada",
     translation: "Ada",
@@ -5753,8 +5753,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ada foi uma das esposas de Lameque e mãe de Jabal e Jubal. Seu nome significa \"adorno\". Seus filhos foram pioneiros em artes e música. Sua história aparece nos primeiros capítulos de Gênesis. Representa as mulheres da era antediluviana.",
     references: ["Gênesis 4:19", "Gênesis 4:20", "Gênesis 4:21"],
   },
-  {
-    id: "551",
+{
+    id: "524",
     hebrew: "צִלָּה",
     transliteration: "zila",
     translation: "Zilá",
@@ -5764,8 +5764,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Zilá foi a segunda esposa de Lameque e mãe de Tubal-Caim. Seu nome significa \"sombra\". Seu filho foi inventor de instrumentos de bronze e ferro. Sua história também aparece nos primeiros capítulos de Gênesis. Representa a diversidade das primeiras gerações humanas.",
     references: ["Gênesis 4:19", "Gênesis 4:22", "Gênesis 4:23"],
   },
-  {
-    id: "552",
+{
+    id: "525",
     hebrew: "נַעֲמָה",
     transliteration: "naama",
     translation: "Naamá",
@@ -5775,8 +5775,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Naamá foi filha de Lameque e irmã de Tubal-Caim. Seu nome significa \"agradável\". Ela é mencionada brevemente na genealogia antediluviana. Pouco se sabe sobre sua vida específica. Representa as mulheres da era antediluviana.",
     references: ["Gênesis 4:22", "Gênesis 5:1", "Gênesis 6:2"],
   },
-  {
-    id: "553",
+{
+    id: "526",
     hebrew: "בִּלְהָה",
     transliteration: "bilha",
     translation: "Bila",
@@ -5786,8 +5786,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Bila foi serva de Raquel e mãe de filhos de Jacó. Seu nome pode significar \"tímida\". Ela gerou Dan e Naftali para Jacó. Sua história mostra as práticas de maternidade substituta. Representa as mulheres servas na estrutura familiar patriarcal.",
     references: ["Gênesis 29:29", "Gênesis 30:3", "Gênesis 35:25"],
   },
-  {
-    id: "554",
+{
+    id: "527",
     hebrew: "זִלְפָּה",
     transliteration: "zilpah",
     translation: "Zilpa",
@@ -5797,8 +5797,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Zilpa foi serva de Lia e mãe de filhos de Jacó. Seu nome pode significar \"gota\". Participou da formação das tribos. Sua presença reforça o crescimento de Israel. Representa contribuição silenciosa.",
     references: ["Gênesis 30:9", "Gênesis 35:26", "Gênesis 46:18"],
   },
-  {
-    id: "555",
+{
+    id: "528",
     hebrew: "אֶפְרָת",
     transliteration: "ephrat",
     translation: "Efrata",
@@ -5808,8 +5808,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Efrata está ligada à região e também a uma figura feminina. Seu nome significa \"frutífera\". Conecta-se à origem de Belém. Tem importância na genealogia. Representa fertilidade e promessa.",
     references: ["1 Crônicas 2:19", "Gênesis 35:19", "Rute 4:11"],
   },
-                    {
-    id: "565",
+{
+    id: "529",
     hebrew: "יִפְתָּח",
     transliteration: "yiftach",
     translation: "Jefté",
@@ -5819,8 +5819,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jefté foi levantado como juiz de Israel em tempos de conflito. Apesar de sua origem rejeitada, tornou-se líder militar. Sua vitória veio acompanhada de um voto imprudente. Representa fé misturada com falta de discernimento.",
     references: ["Juízes 11:1", "Juízes 11:30", "Juízes 11:35"],
   },
-  {
-    id: "566",
+{
+    id: "530",
     hebrew: "אֶלְדָּד",
     transliteration: "eldad",
     translation: "Eldade",
@@ -5830,8 +5830,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Eldade foi um dos setenta anciãos escolhidos por Moisés. Mesmo fora da tenda, recebeu o Espírito e profetizou. Sua experiência mostra que Deus age além de estruturas humanas. Representa liberdade do Espírito.",
     references: ["Números 11:26", "Números 11:27", "Números 11:29"],
   },
-  {
-    id: "567",
+{
+    id: "531",
     hebrew: "מֵידָד",
     transliteration: "medad",
     translation: "Medade",
@@ -5841,8 +5841,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Medade também recebeu o Espírito junto com Eldade. Ele profetizou no acampamento, fora do sistema formal. Isso demonstrou que Deus distribui seus dons livremente. Representa ação soberana do Espírito.",
     references: ["Números 11:26", "Números 11:27", "Números 11:29"],
   },
-  {
-    id: "568",
+{
+    id: "532",
     hebrew: "בָּרָק",
     transliteration: "barak",
     translation: "Baraque",
@@ -5852,8 +5852,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Baraque liderou o exército de Israel sob orientação da profetisa Débora. Demonstrou fé, embora inicialmente hesitante. Sua vitória foi resultado da direção divina. Representa cooperação e liderança guiada por Deus.",
     references: ["Juízes 4:6", "Juízes 4:9", "Juízes 5:1"],
   },
-  {
-    id: "569",
+{
+    id: "533",
     hebrew: "אֲבִימֶלֶךְ",
     transliteration: "avimelech",
     translation: "Abimeleque",
@@ -5863,8 +5863,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Abimeleque, filho de Gideão, tomou o poder de forma violenta. Eliminou seus irmãos para reinar. Seu governo foi marcado por destruição e julgamento. Representa ambição destrutiva.",
     references: ["Juízes 9:1", "Juízes 9:5", "Juízes 9:56"],
   },
-  {
-    id: "570",
+{
+    id: "534",
     hebrew: "תּוֹלָע",
     transliteration: "tola",
     translation: "Tola",
@@ -5874,8 +5874,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tola foi um dos juízes menores de Israel. Seu período foi marcado por paz e organização. Embora pouco detalhado, seu papel foi essencial. Representa liderança discreta e eficaz.",
     references: ["Juízes 10:1", "Juízes 10:2"],
   },
-  {
-    id: "571",
+{
+    id: "535",
     hebrew: "יָאִיר",
     transliteration: "yair",
     translation: "Jair",
@@ -5885,8 +5885,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jair liderou Israel e possuía diversas cidades. Sua liderança foi associada à estabilidade territorial. Seu nome está ligado a autoridade e influência. Representa expansão e organização.",
     references: ["Juízes 10:3", "Juízes 10:4"],
   },
-  {
-    id: "572",
+{
+    id: "536",
     hebrew: "אִבְצָן",
     transliteration: "ivtsan",
     translation: "Ibsã",
@@ -5896,8 +5896,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ibsã foi juiz de Israel e conhecido por sua grande descendência. Promoveu alianças familiares estratégicas. Seu período foi estável. Representa continuidade e estrutura social.",
     references: ["Juízes 12:8", "Juízes 12:9"],
   },
-  {
-    id: "573",
+{
+    id: "537",
     hebrew: "אֵילוֹן",
     transliteration: "elon",
     translation: "Elom",
@@ -5907,8 +5907,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Elom foi um juiz que liderou Israel por um curto período. Pouco se sabe sobre suas ações específicas. Mesmo assim, foi parte da sequência de liderança divina. Representa serviço fiel mesmo sem destaque.",
     references: ["Juízes 12:11", "Juízes 12:12"],
   },
-  {
-    id: "574",
+{
+    id: "538",
     hebrew: "עַבְדּוֹן",
     transliteration: "avdon",
     translation: "Abdom",
@@ -5918,8 +5918,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Abdom teve muitos filhos e netos, simbolizando prosperidade. Seu período foi de estabilidade. Ele governou com organização e influência. Representa prosperidade sob liderança.",
     references: ["Juízes 12:13", "Juízes 12:14"],
   },
-  {
-    id: "575",
+{
+    id: "539",
     hebrew: "אֱלִיחוּא",
     transliteration: "elihu",
     translation: "Eliú",
@@ -5929,8 +5929,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Eliú aparece no livro de Jó como alguém que traz uma nova perspectiva. Ele enfatiza a justiça e soberania de Deus. Sua fala prepara o caminho para a resposta divina. Representa zelo e discernimento.",
     references: ["Jó 32:2", "Jó 33:12", "Jó 36:5"],
   },
-  {
-    id: "576",
+{
+    id: "540",
     hebrew: "בִּלְעָם",
     transliteration: "bilam",
     translation: "Balaão",
@@ -5940,8 +5940,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Balaão foi chamado para amaldiçoar Israel, mas acabou abençoando. Apesar disso, demonstrou ganância e corrupção. Sua história revela conflito entre obediência e interesse próprio. Representa perigo espiritual.",
     references: ["Números 22:5", "Números 23:8", "Números 24:5"],
   },
-  {
-    id: "577",
+{
+    id: "541",
     hebrew: "פִּינְחָס",
     transliteration: "pinchas",
     translation: "Fineias",
@@ -5951,8 +5951,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Fineias demonstrou zelo extremo pela santidade de Deus. Sua ação interrompeu um juízo sobre Israel. Foi recompensado com uma aliança de paz. Representa zelo e justiça.",
     references: ["Números 25:7", "Números 25:11", "Salmos 106:30"],
   },
-  {
-    id: "578",
+{
+    id: "542",
     hebrew: "חֻר",
     transliteration: "chur",
     translation: "Hur",
@@ -5962,8 +5962,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Hur auxiliou Moisés durante a batalha contra Amaleque. Sustentou suas mãos junto com Arão. Sua participação foi essencial para a vitória. Representa apoio e cooperação espiritual.",
     references: ["Êxodo 17:10", "Êxodo 17:12"],
   },
-  {
-    id: "579",
+{
+    id: "543",
     hebrew: "שַׁמְגַּר",
     transliteration: "shamgar",
     translation: "Sangar",
@@ -5973,8 +5973,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Sangar derrotou inimigos usando uma aguilhada de bois. Sua história mostra que Deus usa recursos simples para grandes vitórias. Foi um libertador improvável. Representa ousadia e dependência de Deus.",
     references: ["Juízes 3:31"],
   },
-  {
-    id: "580",
+{
+    id: "544",
     hebrew: "אֶלְעָזָר",
     transliteration: "elazar",
     translation: "Eleazar",
@@ -5984,8 +5984,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Eleazar sucedeu Arão como sumo sacerdote. Participou da liderança espiritual de Israel. Seu ministério foi essencial na organização do culto. Representa continuidade sacerdotal.",
     references: ["Números 20:28", "Josué 14:1"],
   },
-  {
-    id: "581",
+{
+    id: "545",
     hebrew: "יִתְרוֹ",
     transliteration: "yitro",
     translation: "Jetro",
@@ -5995,8 +5995,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jetro aconselhou Moisés a organizar o povo com líderes. Sua sabedoria administrativa trouxe eficiência. Ele reconheceu a grandeza de Deus. Representa conselho sábio.",
     references: ["Êxodo 18:17", "Êxodo 18:21"],
   },
-  {
-    id: "582",
+{
+    id: "546",
     hebrew: "קֹרַח",
     transliteration: "korach",
     translation: "Corá",
@@ -6006,8 +6006,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Corá liderou uma rebelião contra Moisés e Arão. Questionou a autoridade estabelecida por Deus. Seu fim foi marcado por juízo severo. Representa rebeldia espiritual.",
     references: ["Números 16:1", "Números 16:32"],
   },
-  {
-    id: "583",
+{
+    id: "547",
     hebrew: "אֹהֶל",
     transliteration: "ohel",
     translation: "Oel",
@@ -6017,8 +6017,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Oel aparece como nome ligado a estruturas e descendência. Embora pouco citado como indivíduo, carrega significado simbólico. Está ligado à ideia de habitação e presença. Representa estrutura espiritual.",
     references: ["contexto geral bíblico"],
   },
-  {
-    id: "584",
+{
+    id: "548",
     hebrew: "עַכְסָה",
     transliteration: "achsah",
     translation: "Acsa",
@@ -6028,8 +6028,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Acsa foi filha de Calebe e demonstrou sabedoria ao pedir fontes de água. Sua atitude garantiu provisão para o futuro. Mostra discernimento e iniciativa. Representa sabedoria prática.",
     references: ["Josué 15:16", "Juízes 1:15"],
   },
-  {
-    id: "587",
+{
+    id: "549",
     hebrew: "לָבָן",
     transliteration: "lavan",
     translation: "Labão",
@@ -6039,8 +6039,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Labão foi sogro de Jacó e desempenhou papel importante em sua história. Ele enganou Jacó ao trocar Leia por Raquel. Sua vida mostra relações complexas e interesses pessoais. Representa astúcia e consequências.",
     references: ["Gênesis 29:23", "Gênesis 30:27", "Gênesis 31:7"],
   },
-  {
-    id: "589",
+{
+    id: "550",
     hebrew: "אֱלִיעֶזֶר",
     transliteration: "eliezer",
     translation: "Eliézer",
@@ -6050,8 +6050,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Eliézer foi servo de Abraão e responsável por encontrar esposa para Isaque. Demonstrou fidelidade e dependência de Deus em sua missão. Sua oração foi respondida claramente. Representa serviço fiel e direção divina.",
     references: ["Gênesis 24:2", "Gênesis 24:12", "Gênesis 24:27"],
   },
-  {
-    id: "591",
+{
+    id: "551",
     hebrew: "יִשְׁמָעֵאל",
     transliteration: "yishmael",
     translation: "Ismael",
@@ -6061,8 +6061,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ismael foi o filho de Abraão com Agar. Embora não fosse o filho da promessa, Deus fez dele uma grande nação. Sua vida mostra que Deus cumpre promessas mesmo fora do plano principal. Representa provisão divina.",
     references: ["Gênesis 16:15", "Gênesis 17:20", "Gênesis 21:18"],
   },
-  {
-    id: "592",
+{
+    id: "552",
     hebrew: "לֹט",
     transliteration: "lot",
     translation: "Ló",
@@ -6072,8 +6072,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ló escolheu viver em Sodoma, buscando vantagens materiais. Foi resgatado por Deus antes da destruição. Sua história revela escolhas e consequências. Representa livramento e advertência.",
     references: ["Gênesis 13:11", "Gênesis 19:16", "Gênesis 19:24"],
   },
-  {
-    id: "593",
+{
+    id: "553",
     hebrew: "מַלְכִּי־צֶדֶק",
     transliteration: "malkitsedek",
     translation: "Melquisedeque",
@@ -6083,8 +6083,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Melquisedeque foi rei de Salém e sacerdote do Deus Altíssimo. Abençoou Abraão e recebeu dízimos. Sua figura aponta para um sacerdócio eterno. Representa justiça e sacerdócio superior.",
     references: ["Gênesis 14:18", "Salmos 110:4"],
   },
-  {
-    id: "594",
+{
+    id: "554",
     hebrew: "שָׂרַי",
     transliteration: "sarai",
     translation: "Sarai",
@@ -6094,8 +6094,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Sarai foi o nome inicial de Sara antes da promessa de Deus. Sua transformação de nome marcou uma nova fase espiritual. Ela passou da esterilidade para a promessa cumprida. Representa mudança e propósito.",
     references: ["Gênesis 11:29", "Gênesis 17:15"],
   },
-  {
-    id: "595",
+{
+    id: "555",
     hebrew: "אֲחִימֶלֶךְ",
     transliteration: "achimelech",
     translation: "Aimeleque",
@@ -6105,8 +6105,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Aimeleque foi sacerdote que ajudou Davi em momento de fuga. Forneceu pão e espada. Por isso, acabou sendo morto por Saul. Representa fidelidade com alto custo.",
     references: ["1 Samuel 21:1", "1 Samuel 22:16"],
   },
-  {
-    id: "596",
+{
+    id: "556",
     hebrew: "מְפִיבֹשֶׁת",
     transliteration: "mefiboshet",
     translation: "Mefibosete",
@@ -6116,8 +6116,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Mefibosete era filho de Jônatas e tinha deficiência física. Davi o acolheu por amor à aliança com seu pai. Sua história revela graça imerecida. Representa misericórdia e restauração.",
     references: ["2 Samuel 9:6", "2 Samuel 9:13"],
   },
-  {
-    id: "598",
+{
+    id: "557",
     hebrew: "נָבָל",
     transliteration: "naval",
     translation: "Nabal",
@@ -6127,8 +6127,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Nabal foi um homem rico, porém arrogante e insensato. Recusou ajudar Davi e quase causou um conflito. Sua atitude resultou em juízo. Representa tolice e orgulho.",
     references: ["1 Samuel 25:10", "1 Samuel 25:38"],
   },
-  {
-    id: "599",
+{
+    id: "558",
     hebrew: "אֲחַשְׁוֵרוֹשׁ",
     transliteration: "achashverosh",
     translation: "Assuero",
@@ -6138,8 +6138,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Assuero foi rei da Pérsia durante a história de Ester. Seu reinado foi marcado por decisões influenciadas por conselheiros. Mesmo assim, Deus usou sua posição para salvar o povo. Representa autoridade sob providência divina.",
     references: ["Ester 1:1", "Ester 2:17"],
   },
-  {
-    id: "600",
+{
+    id: "559",
     hebrew: "וַשְׁתִּי",
     transliteration: "vashti",
     translation: "Vasti",
@@ -6149,8 +6149,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Vasti foi rainha que se recusou a obedecer ao rei Assuero. Sua atitude levou à sua remoção do trono. Sua história marca uma mudança importante. Representa dignidade e consequência.",
     references: ["Ester 1:12", "Ester 1:19"],
   },
-  {
-    id: "601",
+{
+    id: "560",
     hebrew: "הָמָן",
     transliteration: "haman",
     translation: "Hamã",
@@ -6160,8 +6160,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Hamã planejou destruir os judeus por orgulho e ódio. Sua trama foi revertida contra ele mesmo. Sua queda mostra a justiça divina. Representa orgulho e juízo.",
     references: ["Ester 3:5", "Ester 7:10"],
   },
-  {
-    id: "602",
+{
+    id: "561",
     hebrew: "שֵׁשַׁךְ",
     transliteration: "sheshak",
     translation: "Sesaque",
@@ -6171,8 +6171,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Sesaque é um nome simbólico usado para Babilônia. Aparece em contexto profético. Representa julgamento sobre nações. Mostra linguagem codificada nas profecias.",
     references: ["Jeremias 25:26", "Jeremias 51:41"],
   },
-  {
-    id: "603",
+{
+    id: "562",
     hebrew: "אוּרִיָּה",
     transliteration: "uriyah",
     translation: "Urias",
@@ -6182,8 +6182,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Urias foi um soldado leal do exército de Davi. Foi injustamente colocado na linha de frente e morto. Sua história expõe o pecado de Davi. Representa fidelidade e injustiça.",
     references: ["2 Samuel 11:3", "2 Samuel 11:17"],
   },
-  {
-    id: "604",
+{
+    id: "563",
     hebrew: "עֻזִּיָּהוּ",
     transliteration: "uzziyahu",
     translation: "Uzias",
@@ -6193,8 +6193,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Uzias significa “o Senhor é minha força”. Foi um rei que teve grande sucesso enquanto buscou a Deus. Tornou-se poderoso, mas seu orgulho o levou à queda. Sua história ensina sobre dependência contínua de Deus e os perigos da autossuficiência.",
     references: ["2 Crônicas 26:5", "2 Crônicas 26:16", "Isaías 6:1"],
   },
-  {
-    id: "605",
+{
+    id: "564",
     hebrew: "יֹאשִׁיָּהוּ",
     transliteration: "yoshiyahu",
     translation: "Josias",
@@ -6204,8 +6204,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Josias significa “o Senhor sustenta”. Foi um dos reis mais fiéis, restaurando a Lei e destruindo a idolatria. Sua liderança trouxe renovação espiritual ao povo. Representa zelo pela Palavra e compromisso com a verdade.",
     references: ["2 Reis 22:2", "2 Reis 23:25", "2 Crônicas 34:3"],
   },
-  {
-    id: "606",
+{
+    id: "565",
     hebrew: "חֲגַי",
     transliteration: "chaggai",
     translation: "Ageu",
@@ -6215,8 +6215,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ageu significa “festivo” ou “ligado a festa”. Ele exortou o povo a priorizar a casa de Deus. Sua mensagem trouxe motivação espiritual em tempos de desânimo. Representa prioridade espiritual e obediência prática.",
     references: ["Ageu 1:4", "Ageu 1:8", "Ageu 2:9"],
   },
-  {
-    id: "607",
+{
+    id: "566",
     hebrew: "זְכַרְיָה",
     transliteration: "zekharyah",
     translation: "Zacarias",
@@ -6226,8 +6226,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Zacarias significa “o Senhor se lembrou”. Suas profecias trouxeram esperança e apontaram para o Messias. Ele incentivou o povo após o exílio. Representa restauração e fidelidade de Deus às promessas.",
     references: ["Zacarias 1:3", "Zacarias 4:6", "Zacarias 9:9"],
   },
-  {
-    id: "608",
+{
+    id: "567",
     hebrew: "מַלְאָכִי",
     transliteration: "malakhi",
     translation: "Malaquias",
@@ -6237,8 +6237,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Malaquias significa “meu mensageiro”. Ele confrontou a corrupção espiritual e anunciou a vinda do Senhor. Sua mensagem chama ao arrependimento e fidelidade. Representa a voz final antes do silêncio profético.",
     references: ["Malaquias 1:6", "Malaquias 3:1", "Malaquias 4:2"],
   },
-  {
-    id: "609",
+{
+    id: "568",
     hebrew: "יְהוֹיָקִים",
     transliteration: "yehoiakim",
     translation: "Jeoaquim",
@@ -6248,8 +6248,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jeoaquim significa “o Senhor estabelece”. Apesar do nome, rejeitou a mensagem de Deus. Chegou a destruir rolos proféticos. Sua história revela resistência à verdade e suas consequências.",
     references: ["Jeremias 36:23", "2 Reis 23:36", "Jeremias 22:18"],
   },
-  {
-    id: "610",
+{
+    id: "569",
     hebrew: "יְהוֹיָכִין",
     transliteration: "yehoiachin",
     translation: "Jeoaquim (filho)",
@@ -6259,8 +6259,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jeoaquim (Jeconias) significa “o Senhor firma”. Foi levado ao exílio ainda jovem. Apesar do julgamento, recebeu graça posteriormente. Representa disciplina divina e restauração.",
     references: ["2 Reis 24:12", "Jeremias 52:31", "2 Reis 25:27"],
   },
-  {
-    id: "611",
+{
+    id: "570",
     hebrew: "צְפַנְיָה",
     transliteration: "tsephanyah",
     translation: "Sofonias",
@@ -6270,8 +6270,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Sofonias significa “o Senhor esconde/protege”. Ele anunciou juízo, mas também esperança. Sua mensagem equilibra justiça e misericórdia. Representa proteção divina em meio ao julgamento.",
     references: ["Sofonias 1:2", "Sofonias 3:17", "Sofonias 2:3"],
   },
-  {
-    id: "612",
+{
+    id: "571",
     hebrew: "חֲבַקּוּק",
     transliteration: "chavaqquq",
     translation: "Habacuque",
@@ -6281,8 +6281,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Habacuque significa “abraçar”. Questionou Deus sobre o mal e recebeu resposta de fé. Sua mensagem culmina na confiança: o justo viverá pela fé. Representa fé mesmo sem entender tudo.",
     references: ["Habacuque 1:2", "Habacuque 2:4", "Habacuque 3:19"],
   },
-  {
-    id: "613",
+{
+    id: "572",
     hebrew: "נַחוּם",
     transliteration: "nachum",
     translation: "Naum",
@@ -6292,8 +6292,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Naum significa “consolador”. Apesar de anunciar juízo, trouxe consolo ao povo de Deus. Sua mensagem mostra que Deus é justo. Representa justiça divina contra a opressão.",
     references: ["Naum 1:7", "Naum 1:2", "Naum 3:7"],
   },
-  {
-    id: "643",
+{
+    id: "573",
     hebrew: "יְהוֹרָם",
     transliteration: "yehoram",
     translation: "Jorão",
@@ -6303,8 +6303,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jorão significa “o Senhor é exaltado”. Apesar do nome, seu reinado foi marcado por idolatria e corrupção. Influenciado por alianças erradas, afastou-se de Deus. Sua história mostra que posição não substitui fidelidade espiritual.",
     references: ["2 Reis 8:18", "2 Crônicas 21:6", "2 Crônicas 21:20"],
   },
-  {
-    id: "644",
+{
+    id: "574",
     hebrew: "יְהוֹאָשׁ",
     transliteration: "yehoash",
     translation: "Joás",
@@ -6314,8 +6314,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Joás significa “o Senhor deu”. Foi restaurador do templo enquanto guiado por bons conselhos. Após a morte do sacerdote Joiada, desviou-se espiritualmente. Representa a importância de permanecer firme até o fim.",
     references: ["2 Reis 12:2", "2 Crônicas 24:17", "2 Crônicas 24:24"],
   },
-  {
-    id: "645",
+{
+    id: "575",
     hebrew: "יָרָבְעָם",
     transliteration: "yarovam",
     translation: "Jeroboão",
@@ -6325,8 +6325,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jeroboão significa “o povo se multiplica”. Tornou-se rei após divisão do reino, mas levou Israel à idolatria. Criou bezerros de ouro para culto. Sua história é símbolo de liderança que desvia o povo de Deus.",
     references: ["1 Reis 12:28", "1 Reis 13:33", "1 Reis 14:16"],
   },
-  {
-    id: "646",
+{
+    id: "576",
     hebrew: "עָמְרִי",
     transliteration: "omri",
     translation: "Onri",
@@ -6336,8 +6336,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Onri significa “feixe” ou “agrupado”. Foi um rei politicamente forte, fundando Samaria. Porém, fez o que era mau diante de Deus. Representa sucesso humano sem aprovação divina.",
     references: ["1 Reis 16:23", "1 Reis 16:25", "1 Reis 16:28"],
   },
-  {
-    id: "647",
+{
+    id: "577",
     hebrew: "אֲחְאָב",
     transliteration: "achav",
     translation: "Acabe",
@@ -6347,8 +6347,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Acabe significa “irmão do pai”. Seu reinado foi marcado por idolatria e injustiça. Influenciado por Jezabel, afastou o povo de Deus. Sua história mostra o perigo de liderança corrompida.",
     references: ["1 Reis 16:30", "1 Reis 18:18", "1 Reis 21:25"],
   },
-  {
-    id: "648",
+{
+    id: "578",
     hebrew: "אֱלִישָׁע",
     transliteration: "elisha",
     translation: "Eliseu",
@@ -6358,8 +6358,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Eliseu significa “Deus é salvação”. Realizou muitos milagres e continuou o ministério de Elias. Demonstrou compaixão e poder espiritual. Representa continuidade da obra de Deus.",
     references: ["2 Reis 2:9", "2 Reis 4:35", "2 Reis 6:17"],
   },
-  {
-    id: "649",
+{
+    id: "579",
     hebrew: "אֵלִי",
     transliteration: "eli",
     translation: "Eli",
@@ -6369,8 +6369,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Eli significa “elevado” ou “alto”. Foi sacerdote em Israel, mas falhou na disciplina de seus filhos. Ainda assim, ajudou Samuel a ouvir a voz de Deus. Representa responsabilidade espiritual e suas consequências.",
     references: ["1 Samuel 3:9", "1 Samuel 2:29", "1 Samuel 4:18"],
   },
-  {
-    id: "650",
+{
+    id: "580",
     hebrew: "כָּלֵב",
     transliteration: "kalev",
     translation: "Calebe",
@@ -6380,8 +6380,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Calebe significa “coração valente” ou “cão fiel”. Foi um dos poucos que confiaram em Deus ao explorar Canaã. Recebeu promessa especial pela sua fé. Representa perseverança e confiança nas promessas.",
     references: ["Números 14:24", "Josué 14:10", "Josué 14:14"],
   },
-  {
-    id: "651",
+{
+    id: "581",
     hebrew: "עָכָן",
     transliteration: "achan",
     translation: "Acã",
@@ -6391,8 +6391,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Acã significa “perturbador”. Desobedeceu a Deus ao esconder objetos proibidos. Sua ação trouxe derrota ao povo. Representa consequências do pecado oculto.",
     references: ["Josué 7:1", "Josué 7:20", "Josué 7:25"],
   },
-  {
-    id: "652",
+{
+    id: "582",
     hebrew: "אִיתָמָר",
     transliteration: "itamar",
     translation: "Itamar",
@@ -6402,8 +6402,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Itamar significa “ilha de palmeiras”. Foi sacerdote e responsável por partes do serviço do tabernáculo. Atuou na organização do culto. Representa estrutura e ordem no serviço a Deus.",
     references: ["Êxodo 38:21", "Números 4:28", "Levítico 10:6"],
   },
-  {
-    id: "653",
+{
+    id: "583",
     hebrew: "שְׁבַנְיָה",
     transliteration: "shevanyah",
     translation: "Sebanias",
@@ -6413,8 +6413,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Sebanias significa “o Senhor retornou”. Participou de momentos de confissão e renovação espiritual do povo. Atuou entre os levitas. Representa arrependimento coletivo e restauração espiritual.",
     references: ["Neemias 9:4", "Neemias 9:5", "Neemias 10:10"],
   },
-  {
-    id: "654",
+{
+    id: "584",
     hebrew: "דָּרְיָוֶשׁ",
     transliteration: "daryavesh",
     translation: "Dario",
@@ -6424,8 +6424,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Dario significa “possuidor” ou “aquele que mantém”. Governou durante o tempo de Daniel. Reconheceu o poder de Deus após o livramento na cova dos leões. Representa autoridade que se rende ao Deus verdadeiro.",
     references: ["Daniel 6:16", "Daniel 6:26", "Esdras 6:1"],
   },
-  {
-    id: "655",
+{
+    id: "585",
     hebrew: "כּוֹרֶשׁ",
     transliteration: "koresh",
     translation: "Ciro",
@@ -6435,8 +6435,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ciro significa “sol” ou “pastor”. Foi usado por Deus para permitir o retorno dos judeus a Jerusalém. Cumpriu profecias importantes. Representa soberania de Deus sobre as nações.",
     references: ["Esdras 1:1", "Isaías 45:1", "2 Crônicas 36:23"],
   },
-  {
-    id: "656",
+{
+    id: "586",
     hebrew: "זְרֻבָּבֶל",
     transliteration: "zerubavel",
     translation: "Zorobabel",
@@ -6446,8 +6446,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Zorobabel significa “semeado na Babilônia”. Liderou o retorno do exílio e a reconstrução do templo. Foi instrumento de restauração nacional. Representa recomeço e fidelidade ao propósito.",
     references: ["Esdras 3:2", "Ageu 2:23", "Zacarias 4:9"],
   },
-  {
-    id: "657",
+{
+    id: "587",
     hebrew: "נְחֶמְיָה",
     transliteration: "nechemyah",
     translation: "Neemias",
@@ -6457,8 +6457,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Neemias significa “o Senhor consola”. Foi um líder estratégico e espiritual. Reconstruiu os muros mesmo sob oposição. Representa liderança, perseverança e oração prática.",
     references: ["Neemias 2:17", "Neemias 4:6", "Neemias 6:15"],
   },
-  {
-    id: "659",
+{
+    id: "588",
     hebrew: "מָרְדֳּכַי",
     transliteration: "mordechai",
     translation: "Mardoqueu",
@@ -6468,8 +6468,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Mardoqueu significa possivelmente “servo de Marduque”. Foi essencial na preservação dos judeus no exílio. Demonstrou coragem e sabedoria. Representa fidelidade e discernimento em tempos difíceis.",
     references: ["Ester 2:5", "Ester 4:14", "Ester 10:3"],
   },
-  {
-    id: "660",
+{
+    id: "589",
     hebrew: "בִּלְשַׁאצַּר",
     transliteration: "belshatsar",
     translation: "Belsazar",
@@ -6479,8 +6479,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Belsazar significa “Bel proteja o rei”. Foi um governante arrogante que desrespeitou o sagrado. A escrita na parede anunciou seu fim. Representa juízo repentino sobre a soberba.",
     references: ["Daniel 5:1", "Daniel 5:5", "Daniel 5:30"],
   },
-  {
-    id: "661",
+{
+    id: "590",
     hebrew: "עֹבַדְיָה",
     transliteration: "ovadyah",
     translation: "Obadias",
@@ -6490,8 +6490,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Obadias significa “servo do Senhor”. Seu nome reflete submissão total a Deus. Também é autor de um livro profético. Representa serviço fiel mesmo em tempos difíceis.",
     references: ["Obadias 1:1", "1 Reis 18:3", "Obadias 1:15"],
   },
-  {
-    id: "662",
+{
+    id: "591",
     hebrew: "יוֹאֵל",
     transliteration: "yoel",
     translation: "Joel",
@@ -6501,8 +6501,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Joel significa “o Senhor é Deus”. Profetizou sobre derramamento do Espírito. Sua mensagem aponta para restauração espiritual. Representa esperança e renovação.",
     references: ["Joel 2:28", "Joel 1:14", "Atos 2:16"],
   },
-  {
-    id: "663",
+{
+    id: "592",
     hebrew: "עָמוֹס",
     transliteration: "amos",
     translation: "Amós",
@@ -6512,8 +6512,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Amós significa “carregador de fardos”. Denunciou injustiça e corrupção. Chamou o povo ao arrependimento verdadeiro. Representa justiça e integridade.",
     references: ["Amós 5:24", "Amós 3:7", "Amós 7:14"],
   },
-  {
-    id: "664",
+{
+    id: "593",
     hebrew: "מִיכָה",
     transliteration: "mikhah",
     translation: "Miquéias",
@@ -6523,8 +6523,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Miquéias significa “quem é como Deus?”. Profetizou tanto juízo quanto restauração. Anunciou o nascimento em Belém. Representa humildade e justiça.",
     references: ["Miquéias 5:2", "Miquéias 6:8", "Miquéias 7:18"],
   },
-  {
-    id: "665",
+{
+    id: "594",
     hebrew: "יוֹנָה",
     transliteration: "yonah",
     translation: "Jonas",
@@ -6534,8 +6534,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jonas significa “pomba”. Fugiu do chamado, mas foi restaurado. Sua missão mostrou a misericórdia de Deus. Representa graça e arrependimento.",
     references: ["Jonas 1:3", "Jonas 2:1", "Jonas 3:10"],
   },
-  {
-    id: "689",
+{
+    id: "595",
     hebrew: "חָסִיד",
     transliteration: "chasid",
     translation: "Piedoso",
@@ -6545,8 +6545,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chasid descreve alguém que vive em fidelidade e devoção constante a Deus. Está relacionado à prática da bondade e da aliança. O piedoso demonstra santidade no comportamento diário. É alguém que reflete o caráter de Deus em suas ações.",
     references: ["Salmos 4:3", "Salmos 30:4"],
   },
-  {
-    id: "690",
+{
+    id: "596",
     hebrew: "תָּמִים",
     transliteration: "tamim",
     translation: "Íntegro, perfeito",
@@ -6556,8 +6556,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tamim indica integridade moral e espiritual. É usado para descrever pessoas e sacrifícios sem defeito. Na vida espiritual, aponta para sinceridade e retidão diante de Deus. A santidade envolve esse tipo de integridade completa.",
     references: ["Gênesis 17:1", "Salmos 15:2"],
   },
-  {
-    id: "691",
+{
+    id: "597",
     hebrew: "זַךְ",
     transliteration: "zakh",
     translation: "Puro",
@@ -6567,8 +6567,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Zakh descreve pureza tanto física quanto espiritual. É usado para óleo puro e também para caráter limpo. Na santidade, indica ausência de corrupção moral. A pureza é essencial para estar na presença de Deus.",
     references: ["Êxodo 27:20", "Salmos 12:6"],
   },
-  {
-    id: "692",
+{
+    id: "598",
     hebrew: "בָּרַר",
     transliteration: "barar",
     translation: "Purificar",
@@ -6578,8 +6578,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Barar significa refinar e purificar, removendo impurezas. É um processo espiritual onde Deus limpa e aperfeiçoa o indivíduo. Relaciona-se com disciplina e transformação. A santidade muitas vezes vem através desse processo.",
     references: ["Daniel 11:35", "Salmos 18:26"],
   },
-  {
-    id: "693",
+{
+    id: "599",
     hebrew: "נָקִי",
     transliteration: "naqi",
     translation: "Inocente, limpo",
@@ -6589,8 +6589,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Naqi descreve alguém limpo diante da lei e de Deus. Está associado à inocência e justiça. Na santidade, aponta para um coração puro. Deus valoriza aqueles que vivem sem culpa diante dEle.",
     references: ["Salmos 24:4", "Êxodo 23:7"],
   },
-  {
-    id: "695",
+{
+    id: "600",
     hebrew: "בָּדַל",
     transliteration: "badal",
     translation: "Separar",
@@ -6600,8 +6600,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Badal é o ato de separar aquilo que pertence a Deus. A santidade exige distinção clara entre o santo e o profano. Deus separou Israel para si, e isso define identidade espiritual. Separação é base da vida santa.",
     references: ["Levítico 20:26", "Gênesis 1:4"],
   },
-  {
-    id: "697",
+{
+    id: "601",
     hebrew: "כָּבַס",
     transliteration: "kavas",
     translation: "Lavar, purificar",
@@ -6611,8 +6611,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Kavas é usado para descrever a lavagem de roupas como símbolo de purificação espiritual. Representa a remoção da impureza diante de Deus. Na santidade, aponta para arrependimento e renovação. Expressa preparação para estar na presença divina.",
     references: ["Êxodo 19:10", "Levítico 14:8"],
   },
-  {
-    id: "698",
+{
+    id: "602",
     hebrew: "רָחַץ",
     transliteration: "rachats",
     translation: "Lavar-se",
@@ -6622,8 +6622,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Rachats refere-se ao ato de lavar o corpo como preparação ritual. Era essencial antes de se aproximar de Deus no culto. Simboliza limpeza espiritual e reverência. A santidade exige esse tipo de preparação.",
     references: ["Êxodo 30:19", "Levítico 16:4"],
   },
-  {
-    id: "701",
+{
+    id: "603",
     hebrew: "מִקְדָּשׁ",
     transliteration: "miqdash",
     translation: "Santuário",
@@ -6633,8 +6633,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Miqdash é o local consagrado para a presença de Deus. Representa separação total do comum. O santuário é símbolo da santidade divina habitando entre o povo. Reflete a necessidade de pureza para se aproximar de Deus.",
     references: ["Êxodo 25:8", "Salmos 96:6"],
   },
-  {
-    id: "706",
+{
+    id: "604",
     hebrew: "מִשְׁמֶרֶת",
     transliteration: "mishmeret",
     translation: "Observância",
@@ -6644,8 +6644,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Mishmeret envolve guardar aquilo que Deus ordena. Está ligado à vigilância espiritual. A santidade exige constância e cuidado. Representa fidelidade prática.",
     references: ["Gênesis 26:5", "Levítico 18:30"],
   },
-  {
-    id: "713",
+{
+    id: "605",
     hebrew: "נָגַע",
     transliteration: "naga",
     translation: "Tocar",
@@ -6655,8 +6655,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Naga envolve contato que pode santificar ou contaminar. Mostra a sensibilidade da santidade. Nem todo contato é permitido. Reflete a necessidade de discernimento espiritual.",
     references: ["Levítico 5:2", "Isaías 6:7"],
   },
-  {
-    id: "715",
+{
+    id: "606",
     hebrew: "נָזִיר",
     transliteration: "nazir",
     translation: "Consagrado",
@@ -6666,8 +6666,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Nazir refere-se a alguém separado por voto para Deus. Representa dedicação total. A santidade pode envolver renúncia. Indica compromisso profundo.",
     references: ["Números 6:2", "Juízes 13:5"],
   },
-  {
-    id: "717",
+{
+    id: "607",
     hebrew: "נְאֻם",
     transliteration: "ne'um",
     translation: "Declaração solene",
@@ -6677,8 +6677,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ne'um é uma expressão usada para introduzir uma declaração direta de Deus. Indica que a mensagem não vem do profeta, mas do próprio Senhor. Confere peso e autoridade ao discurso profético. Representa a certeza e origem divina da revelação.",
     references: ["Jeremias 23:31", "Amós 1:3"],
   },
-  {
-    id: "719",
+{
+    id: "608",
     hebrew: "חָזָה",
     transliteration: "chazah",
     translation: "Contemplar em visão",
@@ -6688,8 +6688,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chazah descreve a experiência de contemplar visões divinas. Está ligado à função do vidente. Diferente da visão comum, envolve revelação espiritual. Reflete o papel do profeta como receptor da mensagem divina.",
     references: ["Isaías 1:1", "Miquéias 1:1"],
   },
-  {
-    id: "724",
+{
+    id: "609",
     hebrew: "סָתַם",
     transliteration: "satam",
     translation: "Selar, fechar",
@@ -6699,8 +6699,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Satam refere-se a fechar ou selar algo. Em contexto profético, pode indicar revelações guardadas para o tempo certo. Nem toda profecia é imediatamente compreendida. Representa mistério divino.",
     references: ["Daniel 12:4", "Daniel 12:9"],
   },
-  {
-    id: "728",
+{
+    id: "610",
     hebrew: "מָשָׁל",
     transliteration: "mashal",
     translation: "Parábola, provérbio",
@@ -6710,8 +6710,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Mashal é usado para expressar verdades por meio de figuras. Profetas frequentemente usavam linguagem simbólica. Isso exige interpretação espiritual. Representa profundidade da revelação.",
     references: ["Números 23:7", "Ezequiel 17:2"],
   },
-  {
-    id: "730",
+{
+    id: "611",
     hebrew: "מוֹעֵד",
     transliteration: "moed",
     translation: "Tempo determinado",
@@ -6721,8 +6721,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Moed refere-se a um tempo fixado por Deus. Profecias têm cumprimento no tempo certo. Nem sempre imediato. Representa soberania divina sobre o tempo.",
     references: ["Habacuque 2:3", "Gênesis 18:14"],
   },
-  {
-    id: "731",
+{
+    id: "612",
     hebrew: "חָכַם",
     transliteration: "chakam",
     translation: "Ser sábio",
@@ -6732,8 +6732,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chakam envolve sabedoria para entender revelações. Nem toda profecia é simples. Exige discernimento. Representa maturidade espiritual.",
     references: ["Daniel 12:10", "Provérbios 2:6"],
   },
-  {
-    id: "732",
+{
+    id: "613",
     hebrew: "בִּין",
     transliteration: "bin",
     translation: "Entender",
@@ -6743,8 +6743,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Bin é a capacidade de entender mensagens proféticas. Muitos ouviam, mas poucos entendiam. A profecia exige interpretação. Representa discernimento espiritual.",
     references: ["Daniel 9:22", "Isaías 6:9"],
   },
-  {
-    id: "733",
+{
+    id: "614",
     hebrew: "שָׁכַן",
     transliteration: "shakan",
     translation: "Habitar",
@@ -6754,8 +6754,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Shakan descreve a presença de Deus habitando entre o povo. Profetas falavam a partir dessa presença. A revelação vem da proximidade com Deus. Representa comunhão.",
     references: ["Êxodo 25:8", "Salmos 68:18"],
   },
-  {
-    id: "783",
+{
+    id: "615",
     hebrew: "זָעַק",
     transliteration: "za'aq",
     translation: "Clamar intensamente",
@@ -6765,8 +6765,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Za'aq descreve um clamor forte e desesperado dirigido a Deus. É frequentemente usado em contextos de sofrimento e necessidade urgente. Representa uma oração intensa e sincera. Mostra dependência total de Deus em momentos críticos.",
     references: ["Êxodo 2:23", "Juízes 3:9"],
   },
-  {
-    id: "784",
+{
+    id: "616",
     hebrew: "נָא",
     transliteration: "na",
     translation: "Por favor, rogo",
@@ -6776,8 +6776,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Na é uma partícula usada em pedidos respeitosos a Deus. Expressa humildade e submissão. Muito comum em orações sinceras. Representa dependência e reverência diante do Senhor.",
     references: ["Gênesis 18:3", "Êxodo 32:31"],
   },
-  {
-    id: "786",
+{
+    id: "617",
     hebrew: "בָּקַר",
     transliteration: "baqar",
     translation: "Buscar diligentemente",
@@ -6787,8 +6787,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Baqar implica uma busca cuidadosa e intencional. Na oração, reflete perseverança. Não é superficial, mas profunda. Representa dedicação espiritual.",
     references: ["Salmos 27:4", "Isaías 26:9"],
   },
-  {
-    id: "789",
+{
+    id: "618",
     hebrew: "חָפַשׂ",
     transliteration: "chaphas",
     translation: "Examinar, buscar",
@@ -6798,8 +6798,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chaphas envolve examinar profundamente. Na oração, pode significar sondar o coração. Relaciona-se com arrependimento. Representa sinceridade espiritual.",
     references: ["Lamentações 3:40", "Salmos 139:23"],
   },
-  {
-    id: "794",
+{
+    id: "619",
     hebrew: "בָּרַךְ",
     transliteration: "barak",
     translation: "Bendizer",
@@ -6809,8 +6809,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Barak envolve bendizer ao Senhor. É uma forma de oração baseada em gratidão. Reconhece a grandeza de Deus. Representa louvor e adoração.",
     references: ["Salmos 103:1", "Gênesis 24:27"],
   },
-  {
-    id: "795",
+{
+    id: "620",
     hebrew: "שָׂמַח",
     transliteration: "samach",
     translation: "Alegrar-se",
@@ -6820,8 +6820,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Samach expressa alegria espiritual. A oração também inclui celebração. Reflete confiança e gratidão. Representa relacionamento vivo com Deus.",
     references: ["Salmos 16:11", "Neemias 8:10"],
   },
-  {
-    id: "796",
+{
+    id: "621",
     hebrew: "יָחַל",
     transliteration: "yachal",
     translation: "Esperar",
@@ -6831,8 +6831,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Yachal envolve esperar com esperança. Após a oração, há confiança no agir de Deus. Reflete paciência espiritual. Representa fé contínua.",
     references: ["Salmos 130:5", "Lamentações 3:26"],
   },
-  {
-    id: "797",
+{
+    id: "622",
     hebrew: "חָסָה",
     transliteration: "chasah",
     translation: "Refugiar-se",
@@ -6842,8 +6842,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chasah indica buscar abrigo em Deus. A oração é refúgio espiritual. Demonstra confiança na proteção divina. Representa segurança em Deus.",
     references: ["Salmos 57:1", "Salmos 91:2"],
   },
-  {
-    id: "803",
+{
+    id: "623",
     hebrew: "נָצַר",
     transliteration: "natsar",
     translation: "Guardar, preservar",
@@ -6853,8 +6853,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Natsar significa guardar cuidadosamente algo valioso. No contexto de aliança, indica preservar os termos estabelecidos. Reflete zelo e responsabilidade. Representa fidelidade ativa.",
     references: ["Salmos 25:10", "Provérbios 2:8"],
   },
-  {
-    id: "805",
+{
+    id: "624",
     hebrew: "עֵד",
     transliteration: "ed",
     translation: "Testemunha",
@@ -6864,8 +6864,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ed refere-se a uma testemunha que valida um acordo. Muitas alianças bíblicas tinham testemunhas. Isso garante legitimidade. Representa confirmação pública.",
     references: ["Gênesis 31:48", "Josué 24:27"],
   },
-  {
-    id: "806",
+{
+    id: "625",
     hebrew: "קָבַע",
     transliteration: "qava",
     translation: "Estabelecer firmemente",
@@ -6875,8 +6875,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Qava implica definir algo de forma estável. Em alianças, indica determinação firme. Não há mudança fácil. Representa compromisso sólido.",
     references: ["Salmos 119:152", "Isaías 46:10"],
   },
-  {
-    id: "807",
+{
+    id: "626",
     hebrew: "יָסַד",
     transliteration: "yasad",
     translation: "Fundar",
@@ -6886,8 +6886,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Yasad significa lançar fundamentos. Alianças são estabelecidas sobre bases sólidas. Reflete estrutura e permanência. Representa origem firme do relacionamento com Deus.",
     references: ["Salmos 89:11", "Isaías 48:13"],
   },
-  {
-    id: "811",
+{
+    id: "627",
     hebrew: "נָשַׁב",
     transliteration: "nashav",
     translation: "Comprometer-se",
@@ -6897,8 +6897,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Nashav envolve assumir compromisso sério. Em alianças, indica responsabilidade assumida. Reflete intenção firme. Representa compromisso voluntário.",
     references: ["Deuteronômio 29:12", "Neemias 10:29"],
   },
-  {
-    id: "812",
+{
+    id: "628",
     hebrew: "דָּבַק",
     transliteration: "dabaq",
     translation: "Apegar-se",
@@ -6908,8 +6908,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Dabaq descreve apego forte. Em alianças, indica compromisso contínuo. Reflete fidelidade e proximidade. Representa ligação duradoura.",
     references: ["Deuteronômio 10:20", "Josué 23:8"],
   },
-  {
-    id: "816",
+{
+    id: "629",
     hebrew: "קָדַם",
     transliteration: "qadam",
     translation: "Ir adiante",
@@ -6919,8 +6919,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Qadam indica ir à frente. Deus muitas vezes age primeiro na aliança. Ele toma iniciativa. Representa graça antecipada.",
     references: ["Salmos 59:10", "Amós 3:3"],
   },
-  {
-    id: "821",
+{
+    id: "630",
     hebrew: "חָקַק",
     transliteration: "chaqaq",
     translation: "Gravar, decretar",
@@ -6930,8 +6930,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chaqaq refere-se a gravar leis de forma permanente. Na aliança, os mandamentos são firmemente estabelecidos. O termo indica autoridade e imutabilidade. Mostra que a vontade de Deus é definitiva.",
     references: ["Isaías 30:8", "Provérbios 8:15", "Jó 19:23"],
   },
-  {
-    id: "822",
+{
+    id: "631",
     hebrew: "יָעַד",
     transliteration: "yaad",
     translation: "Designar, determinar",
@@ -6941,8 +6941,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Yaad envolve designação e propósito definido. Deus estabelece planos específicos dentro da aliança. O termo mostra intenção divina. Reflete direção e destino do povo escolhido.",
     references: ["Êxodo 21:8", "Jeremias 47:7", "2 Samuel 20:5"],
   },
-  {
-    id: "824",
+{
+    id: "632",
     hebrew: "חָפֵץ",
     transliteration: "chafets",
     translation: "Ter prazer, desejar",
@@ -6952,8 +6952,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chafets expressa prazer e desejo profundo. A aliança não é apenas obrigação, mas relacionamento. Deus se agrada em seu povo fiel. Reflete amor e satisfação espiritual.",
     references: ["Salmos 1:2", "Isaías 62:4", "Miquéias 7:18"],
   },
-  {
-    id: "825",
+{
+    id: "633",
     hebrew: "אָמַן",
     transliteration: "aman",
     translation: "Ser fiel, confiar",
@@ -6963,8 +6963,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Aman é a raiz da ideia de fé e fidelidade. Representa confiança firme em Deus. Na aliança, indica estabilidade e lealdade. É fundamento do relacionamento entre Deus e o homem.",
     references: ["Gênesis 15:6", "Isaías 7:9", "Salmos 119:66"],
   },
-  {
-    id: "826",
+{
+    id: "634",
     hebrew: "חָיָה",
     transliteration: "chayah",
     translation: "Viver",
@@ -6974,8 +6974,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chayah expressa o ato de viver, mas também carrega o sentido de ser preservado ou restaurado por Deus. Frequentemente aparece em contextos onde a vida é concedida ou prolongada por intervenção divina. Reflete a ideia de que a verdadeira vida vem do Senhor. Está associado tanto à vida física quanto espiritual.",
     references: ["Deuteron\u00f4mio 8:3", "Habacuque 2:4", "Ezequiel 18:9"],
   },
-  {
-    id: "827",
+{
+    id: "635",
     hebrew: "פָּדָה",
     transliteration: "padah",
     translation: "Resgatar",
@@ -6985,8 +6985,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Padah descreve o ato de resgatar alguém de perigo, escravidão ou morte. Envolve a ideia de substituição ou pagamento para libertação. É frequentemente usado para descrever a ação de Deus ao salvar Israel. Reflete o conceito profundo de redenção no Antigo Testamento.",
     references: ["\u00caxodo 13:13", "Salmos 34:22", "Isa\u00edas 51:11"],
   },
-  {
-    id: "828",
+{
+    id: "636",
     hebrew: "מָלַט",
     transliteration: "malat",
     translation: "Escapar",
@@ -6996,8 +6996,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Malat indica livramento em situações críticas, onde a fuga é possível apenas pela intervenção divina. Aparece em contextos de guerra, perseguição e juízo. Destaca a proteção de Deus sobre os justos. Representa a ideia de escapar da destruição por graça divina.",
     references: ["G\u00eanesis 19:17", "2 Samuel 22:2", "Salmos 124:7"],
   },
-  {
-    id: "829",
+{
+    id: "637",
     hebrew: "חָלַץ",
     transliteration: "chalats",
     translation: "Libertar",
@@ -7007,8 +7007,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chalats descreve o ato de arrancar alguém de uma situação difícil. É usado especialmente para livramento de inimigos ou sofrimento. Indica ação direta de Deus em favor do seu povo. Reflete proteção ativa e intervenção divina.",
     references: ["Salmos 6:4", "Salmos 34:7", "2 Samuel 22:20"],
   },
-  {
-    id: "830",
+{
+    id: "638",
     hebrew: "תְּשׁוּעָה",
     transliteration: "teshuah",
     translation: "Libertação",
@@ -7018,8 +7018,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Teshuah representa vitória, especialmente em batalhas. Frequentemente usada para descrever livramento coletivo. Mostra que a salvação vem de Deus, não do esforço humano. Reflete intervenção divina em momentos decisivos.",
     references: ["1 Samuel 11:13", "2 Cr\u00f4nicas 20:17", "Salmos 3:8"],
   },
-  {
-    id: "831",
+{
+    id: "639",
     hebrew: "מָנוֹס",
     transliteration: "manos",
     translation: "Refúgio",
@@ -7029,8 +7029,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Manos refere-se a um lugar seguro onde alguém pode fugir. Frequentemente usado em contexto de perigo. Representa Deus como abrigo seguro. Expressa proteção e segurança espiritual.",
     references: ["Salmos 59:16", "Jeremias 16:19"],
   },
-  {
-    id: "832",
+{
+    id: "640",
     hebrew: "דֹּתָן",
     transliteration: "dotan",
     translation: "Dotã",
@@ -7040,8 +7040,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Dotã foi o lugar onde os irmãos de José conspiraram contra ele e o venderam como escravo. Esse local marca o início de uma grande mudança na história de Israel. Também aparece na história de Eliseu, quando Deus revelou seu exército espiritual. Representa tanto traição quanto intervenção divina.",
     references: ["G\u00eanesis 37:17", "2 Reis 6:13"],
   },
-  {
-    id: "833",
+{
+    id: "641",
     hebrew: "עַשְׁתָּרוֹת",
     transliteration: "ashtarot",
     translation: "Astarote",
@@ -7051,8 +7051,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Astarote foi uma cidade importante na região de Basã, associada a reis poderosos como Ogue. Era um centro político e estratégico. Também tinha ligação com práticas pagãs. Representa confronto entre o povo de Deus e culturas idólatras.",
     references: ["Deuteron\u00f4mio 1:4", "Josu\u00e9 9:10"],
   },
-  {
-    id: "834",
+{
+    id: "642",
     hebrew: "חַוּוֹת יָאִיר",
     transliteration: "chavot yair",
     translation: "Aldeias de Jair",
@@ -7062,8 +7062,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "As aldeias de Jair eram territórios conquistados na região de Gileade. Representam expansão territorial do povo de Israel. O nome está ligado à liderança e conquista. Reflete herança e domínio estabelecido.",
     references: ["N\u00fameros 32:41", "Ju\u00edzes 10:4"],
   },
-  {
-    id: "835",
+{
+    id: "643",
     hebrew: "מַדְמֵנָה",
     transliteration: "madmenah",
     translation: "Madmena",
@@ -7073,8 +7073,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Madmena aparece em profecias relacionadas ao julgamento divino. Seu nome está ligado a destruição iminente. Representa o avanço do juízo sobre as nações. Reflete a soberania de Deus sobre territórios.",
     references: ["Isa\u00edas 10:31"],
   },
-  {
-    id: "836",
+{
+    id: "644",
     hebrew: "צַרְתָּן",
     transliteration: "tsartan",
     translation: "Zaretã",
@@ -7084,8 +7084,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Zaretã foi um ponto geográfico importante próximo ao rio Jordão. Está ligado ao milagre da travessia, quando as águas se acumularam. Representa intervenção divina na natureza. Marca momentos decisivos na história de Israel.",
     references: ["Josu\u00e9 3:16", "1 Reis 4:12"],
   },
-  {
-    id: "837",
+{
+    id: "645",
     hebrew: "אָבֵל מְחוֹלָה",
     transliteration: "avel mecholah",
     translation: "Abel-Meolá",
@@ -7095,8 +7095,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Abel-Meolá foi o local de origem de Eliseu. Região agrícola, simboliza simplicidade antes do chamado profético. Representa início humilde de grandes propósitos. Mostra que Deus chama pessoas em contextos comuns.",
     references: ["Ju\u00edzes 7:22", "1 Reis 19:16"],
   },
-  {
-    id: "838",
+{
+    id: "646",
     hebrew: "גֹּרֶן",
     transliteration: "goren",
     translation: "Eira, local de debulha",
@@ -7106,8 +7106,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A eira era o local onde o trigo era separado da palha. Frequentemente usada simbolicamente como lugar de julgamento e purificação. Também foi cenário de eventos importantes na vida de Davi. Representa separação entre justo e injusto.",
     references: ["2 Samuel 24:18", "Rute 3:2"],
   },
-  {
-    id: "839",
+{
+    id: "647",
     hebrew: "מִשְׂפָּה",
     transliteration: "mispah",
     translation: "Torre de vigia",
@@ -7117,8 +7117,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Mispá significa lugar de observação ou vigia. Foi usado como ponto de reunião do povo de Israel. Também está associado a momentos de arrependimento e decisão. Representa vigilância espiritual e comunhão.",
     references: ["Ju\u00edzes 20:1", "1 Samuel 7:5"],
   },
-  {
-    id: "840",
+{
+    id: "648",
     hebrew: "אֵלוֹן",
     transliteration: "elon",
     translation: "Carvalho",
@@ -7128,8 +7128,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Elon refere-se a grandes árvores usadas como pontos de referência. Muitas vezes eram locais de encontro ou decisões importantes. Aparecem em narrativas patriarcais. Representa estabilidade e memória histórica.",
     references: ["G\u00eanesis 12:6", "Ju\u00edzes 9:6"],
   },
-  {
-    id: "841",
+{
+    id: "649",
     hebrew: "בֵּית מִלּוֹא",
     transliteration: "beit milo",
     translation: "Casa de Milo",
@@ -7139,8 +7139,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Beit Milo era uma fortificação importante dentro da cidade. Associada à defesa e organização urbana. Teve papel político e militar relevante. Representa estrutura e proteção dentro da cidade.",
     references: ["2 Samuel 5:9", "1 Reis 9:15"],
   },
-  {
-    id: "842",
+{
+    id: "650",
     hebrew: "יְרוּשָׁלַיִם",
     transliteration: "yerushalayim",
     translation: "Jerusalém",
@@ -7150,8 +7150,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jerusalém é o principal centro religioso da Bíblia, sendo palco de eventos fundamentais da história bíblica. Foi capital de Israel e local do templo de Deus. Representa a presença divina e o relacionamento entre Deus e seu povo. Também possui forte significado profético e escatológico.",
     references: ["Salmos 122:6", "2 Cr\u00f4nicas 6:6", "Isa\u00edas 2:3"],
   },
-  {
-    id: "843",
+{
+    id: "651",
     hebrew: "צִיּוֹן",
     transliteration: "tsiyon",
     translation: "Sião",
@@ -7161,8 +7161,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Sião inicialmente referia-se a uma fortaleza em Jerusalém, mas passou a representar toda a cidade e o povo de Deus. Tornou-se símbolo espiritual da habitação divina. É frequentemente associada à redenção e ao governo de Deus. Possui forte carga profética nas Escrituras.",
     references: ["Salmos 2:6", "Isa\u00edas 60:14", "Joel 2:32"],
   },
-  {
-    id: "844",
+{
+    id: "652",
     hebrew: "בֵּית לֶחֶם",
     transliteration: "beit lechem",
     translation: "Belém",
@@ -7172,8 +7172,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Belém é uma pequena cidade com grande importância bíblica. Foi o local de nascimento de Davi e está ligada à linhagem messiânica. Seu nome significa 'casa do pão'. Representa humildade e cumprimento das promessas divinas.",
     references: ["1 Samuel 16:1", "Miqu\u00e9ias 5:2", "Rute 1:1"],
   },
-  {
-    id: "845",
+{
+    id: "653",
     hebrew: "חֶבְרוֹן",
     transliteration: "chevron",
     translation: "Hebrom",
@@ -7183,8 +7183,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Hebrom é uma das cidades mais antigas da Bíblia e foi habitada por Abraão. Local de sepultamento dos patriarcas, possui grande importância histórica. Também foi uma das primeiras capitais do reinado de Davi. Representa aliança e herança.",
     references: ["G\u00eanesis 13:18", "G\u00eanesis 23:2", "2 Samuel 2:1"],
   },
-  {
-    id: "846",
+{
+    id: "654",
     hebrew: "יְרִיחוֹ",
     transliteration: "yericho",
     translation: "Jericó",
@@ -7194,8 +7194,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jericó é conhecida pela queda milagrosa de suas muralhas. Foi uma das primeiras cidades conquistadas por Israel na Terra Prometida. Sua história demonstra o poder de Deus em batalhas. Representa vitória pela fé e obediência.",
     references: ["Josu\u00e9 6:20", "Josu\u00e9 6:1", "Hebreus 11:30"],
   },
-  {
-    id: "847",
+{
+    id: "655",
     hebrew: "סִינַי",
     transliteration: "sinai",
     translation: "Sinai",
@@ -7205,8 +7205,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O monte Sinai foi o local onde Deus revelou os Dez Mandamentos a Moisés. Representa um dos momentos mais importantes da aliança divina. Também simboliza santidade e revelação. É um marco central na formação espiritual de Israel.",
     references: ["\u00caxodo 19:20", "\u00caxodo 20:1", "Deuteron\u00f4mio 5:2"],
   },
-  {
-    id: "848",
+{
+    id: "656",
     hebrew: "יַרְדֵּן",
     transliteration: "yarden",
     translation: "Jordão",
@@ -7216,8 +7216,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O rio Jordão foi palco de diversos acontecimentos importantes. Israel atravessou suas águas rumo à Terra Prometida. Também simboliza renovação e novos começos. Está ligado à ideia de transição espiritual.",
     references: ["Josu\u00e9 3:17", "2 Reis 5:14", "Salmos 114:3"],
   },
-  {
-    id: "849",
+{
+    id: "657",
     hebrew: "מִצְרַיִם",
     transliteration: "mitsrayim",
     translation: "Egito",
@@ -7227,8 +7227,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O Egito foi o local onde Israel viveu como escravo antes do êxodo. Representa opressão, mas também o poder libertador de Deus. Sua história está ligada a milagres e juízo. Simboliza saída do cativeiro espiritual.",
     references: ["\u00caxodo 1:13", "\u00caxodo 12:31", "Deuteron\u00f4mio 5:6"],
   },
-  {
-    id: "850",
+{
+    id: "658",
     hebrew: "בָּבֶל",
     transliteration: "babel",
     translation: "Babilônia",
@@ -7238,8 +7238,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Babilônia representa poder humano em oposição a Deus. Foi o local do exílio de Israel e símbolo de corrupção espiritual. Também aparece em contextos proféticos. Representa sistemas contrários à vontade divina.",
     references: ["G\u00eanesis 11:9", "2 Reis 25:8", "Jeremias 51:7"],
   },
-  {
-    id: "851",
+{
+    id: "659",
     hebrew: "נִינְוֵה",
     transliteration: "nineveh",
     translation: "Nínive",
@@ -7249,8 +7249,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Nínive era uma grande cidade conhecida por sua maldade. Após a pregação de Jonas, seus habitantes se arrependeram. Sua história demonstra a misericórdia de Deus. Representa arrependimento e mudança.",
     references: ["Jonas 3:5", "Jonas 3:10", "Naum 1:1"],
   },
-  {
-    id: "852",
+{
+    id: "660",
     hebrew: "גִּלְגָּל",
     transliteration: "gilgal",
     translation: "Gilgal",
@@ -7260,8 +7260,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Gilgal foi o primeiro local onde Israel acampou após atravessar o Jordão. Ali foram estabelecidos memoriais das pedras do rio. Também marcou um recomeço espiritual para o povo. Representa renovação, aliança e início de uma nova fase com Deus.",
     references: ["Josu\u00e9 4:20", "Josu\u00e9 5:9", "1 Samuel 11:15"],
   },
-  {
-    id: "853",
+{
+    id: "661",
     hebrew: "שִׁלֹה",
     transliteration: "shiloh",
     translation: "Siló",
@@ -7271,8 +7271,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Siló foi o local onde o tabernáculo permaneceu por muitos anos. Ali Samuel foi chamado por Deus ainda jovem. Era o principal centro de adoração antes de Jerusalém. Representa busca por Deus e início de ministérios proféticos.",
     references: ["1 Samuel 1:3", "1 Samuel 3:4", "Josu\u00e9 18:1"],
   },
-  {
-    id: "854",
+{
+    id: "662",
     hebrew: "בְּאֵר שֶׁבַע",
     transliteration: "beer sheva",
     translation: "Berseba",
@@ -7282,8 +7282,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Berseba foi habitada por Abraão, Isaque e Jacó. Era um ponto importante no sul de Israel. Frequentemente associada a alianças e juramentos. Representa promessa, herança e relacionamento com Deus.",
     references: ["G\u00eanesis 21:31", "G\u00eanesis 26:23", "G\u00eanesis 46:1"],
   },
-  {
-    id: "855",
+{
+    id: "663",
     hebrew: "רָמָה",
     transliteration: "ramah",
     translation: "Ramá",
@@ -7293,8 +7293,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ramá foi a cidade natal de Samuel e um centro profético importante. Ali ele julgava Israel e orientava o povo. Também era local de sepultamento do profeta. Representa liderança espiritual e direção divina.",
     references: ["1 Samuel 7:17", "1 Samuel 25:1", "Jeremias 31:15"],
   },
-  {
-    id: "856",
+{
+    id: "664",
     hebrew: "עֵין גֶּדִי",
     transliteration: "ein gedi",
     translation: "En-Gedi",
@@ -7304,8 +7304,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "En-Gedi era uma região de fontes de água no meio do deserto. Foi um esconderijo para Davi quando fugia de Saul. Mesmo em perseguição, Davi encontrou provisão ali. Representa proteção divina em tempos difíceis.",
     references: ["1 Samuel 24:1", "C\u00e2nticos 1:14", "Ezequiel 47:10"],
   },
-  {
-    id: "857",
+{
+    id: "665",
     hebrew: "יָפוֹ",
     transliteration: "yafo",
     translation: "Jope",
@@ -7315,8 +7315,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jope era um porto estratégico na costa do Mediterrâneo. Foi de lá que Jonas tentou fugir da presença de Deus. Também teve papel em eventos posteriores de expansão espiritual. Representa decisão e direção divina.",
     references: ["Jonas 1:3", "2 Cr\u00f4nicas 2:16", "Esdras 3:7"],
   },
-  {
-    id: "858",
+{
+    id: "666",
     hebrew: "עֵמֶק אֵלָה",
     transliteration: "emeq elah",
     translation: "Vale de Elá",
@@ -7326,8 +7326,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O vale de Elá foi o cenário do confronto entre Davi e Golias. Representa um dos episódios mais marcantes da Bíblia. Demonstra vitória pela fé, mesmo diante de grandes desafios. É símbolo de coragem e confiança em Deus.",
     references: ["1 Samuel 17:2", "1 Samuel 17:49"],
   },
-  {
-    id: "859",
+{
+    id: "667",
     hebrew: "גֶּת",
     transliteration: "gat",
     translation: "Gate",
@@ -7337,8 +7337,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Gate era uma das principais cidades dos filisteus e terra natal de Golias. Também foi local onde Davi se refugiou temporariamente. Representa território inimigo e tensão espiritual. Mostra conflitos entre povos e fé.",
     references: ["1 Samuel 17:4", "1 Samuel 21:10", "2 Samuel 1:20"],
   },
-  {
-    id: "860",
+{
+    id: "668",
     hebrew: "שׁוּשָׁן",
     transliteration: "shushan",
     translation: "Susã",
@@ -7348,8 +7348,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Susã foi uma importante cidade do império persa. Cenário do livro de Ester e também das visões de Daniel. Era centro político e administrativo. Representa influência, poder e intervenção divina em governos.",
     references: ["Ester 1:2", "Daniel 8:2", "Neemias 1:1"],
   },
-  {
-    id: "861",
+{
+    id: "669",
     hebrew: "דָּמֶשֶׂק",
     transliteration: "damesek",
     translation: "Damasco",
@@ -7359,8 +7359,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Damasco é uma das cidades mais antigas do mundo. Teve grande importância comercial e política. Aparece em várias narrativas bíblicas. Representa continuidade histórica e relevância regional.",
     references: ["G\u00eanesis 14:15", "2 Reis 5:1", "Isa\u00edas 17:1"],
   },
-  {
-    id: "862",
+{
+    id: "670",
     hebrew: "קָדֵשׁ",
     transliteration: "kadesh",
     translation: "Cades",
@@ -7370,8 +7370,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Cades foi um ponto central durante a peregrinação de Israel no deserto. Ali ocorreram decisões importantes e também momentos de rebelião. Está ligado à falta de fé do povo. Representa prova espiritual e consequências da desobediência.",
     references: ["N\u00fameros 13:26", "N\u00fameros 20:1", "Deuteron\u00f4mio 1:46"],
   },
-  {
-    id: "862",
+{
+    id: "671",
     hebrew: "חֹרֵב",
     transliteration: "chorev",
     translation: "Horebe",
@@ -7381,8 +7381,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Horebe é outro nome para o monte Sinai em alguns contextos bíblicos. Foi ali que Deus se revelou a Moisés na sarça ardente. Também está ligado à entrega da Lei. Representa encontro direto com Deus e revelação espiritual.",
     references: ["\u00caxodo 3:1", "\u00caxodo 17:6", "Deuteron\u00f4mio 5:2"],
   },
-  {
-    id: "862",
+{
+    id: "672",
     hebrew: "אֶבֶן הָעֵזֶר",
     transliteration: "even ha-ezer",
     translation: "Ebenézer",
@@ -7392,8 +7392,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ebenézer significa 'pedra de ajuda'. Foi levantada por Samuel após uma vitória sobre os filisteus. Representa reconhecimento da ajuda divina. Tornou-se símbolo de gratidão e memória das intervenções de Deus.",
     references: ["1 Samuel 7:12"],
   },
-  {
-    id: "862",
+{
+    id: "673",
     hebrew: "מָרוֹם",
     transliteration: "marom",
     translation: "Águas de Merom",
@@ -7403,8 +7403,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "As águas de Merom foram cenário de uma grande batalha liderada por Josué. Ali Israel derrotou uma coalizão de reis inimigos. Representa vitória estratégica e intervenção divina em conflitos. Mostra o cumprimento das promessas de conquista.",
     references: ["Josu\u00e9 11:5", "Josu\u00e9 11:7"],
   },
-  {
-    id: "862",
+{
+    id: "674",
     hebrew: "עָי",
     transliteration: "ai",
     translation: "Ai",
@@ -7414,8 +7414,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ai foi uma cidade que Israel tentou conquistar, mas inicialmente fracassou devido ao pecado de Acã. Após arrependimento, a cidade foi vencida. Representa a importância da obediência a Deus. Mostra que o pecado afeta resultados coletivos.",
     references: ["Josu\u00e9 7:2", "Josu\u00e9 8:1", "Josu\u00e9 8:28"],
   },
-  {
-    id: "862",
+{
+    id: "675",
     hebrew: "מִגְדּוֹל",
     transliteration: "migdol",
     translation: "Migdol",
@@ -7425,8 +7425,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Migdol foi um dos pontos mencionados durante a saída de Israel do Egito. Estava localizado próximo ao Mar Vermelho. Representa transição entre escravidão e liberdade. Marca o caminho rumo ao livramento.",
     references: ["\u00caxodo 14:2", "N\u00fameros 33:7"],
   },
-  {
-    id: "862",
+{
+    id: "676",
     hebrew: "תַּבְעֵרָה",
     transliteration: "taveerah",
     translation: "Taberá",
@@ -7436,8 +7436,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Taberá foi o lugar onde o fogo do Senhor se acendeu contra o povo devido às reclamações. Representa disciplina divina diante da rebeldia. O nome significa 'queima'. Reflete a seriedade da desobediência espiritual.",
     references: ["N\u00fameros 11:3"],
   },
-  {
-    id: "862",
+{
+    id: "677",
     hebrew: "קִבְרוֹת הַתַּאֲוָה",
     transliteration: "kivrot hataavah",
     translation: "Quibrote-Hataavá",
@@ -7447,8 +7447,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Quibrote-Hataavá significa 'sepulturas da cobiça'. Foi onde muitos morreram após desejarem carne em vez do maná. Representa consequências do desejo desenfreado. Mostra a importância da gratidão e dependência de Deus.",
     references: ["N\u00fameros 11:34", "N\u00fameros 33:16"],
   },
-  {
-    id: "862",
+{
+    id: "678",
     hebrew: "חֶרְמוֹן",
     transliteration: "chermon",
     translation: "Hermom",
@@ -7458,8 +7458,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O monte Hermom é uma das maiores elevações da região. Frequentemente associado a bênçãos e unidade. Também possui relevância geográfica e espiritual. Representa elevação, abundância e presença divina.",
     references: ["Salmos 133:3", "Deuteron\u00f4mio 3:8"],
   },
-  {
-    id: "862",
+{
+    id: "679",
     hebrew: "עֲדֻלָּם",
     transliteration: "adulam",
     translation: "Adulão",
@@ -7469,8 +7469,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Adulão foi o esconderijo de Davi durante sua fuga de Saul. Ali ele reuniu homens que se tornaram grandes guerreiros. Representa transformação em meio à adversidade. Mostra como Deus forma líderes em tempos difíceis.",
     references: ["1 Samuel 22:1", "2 Samuel 23:13"],
   },
-  {
-    id: "862",
+{
+    id: "680",
     hebrew: "צִקְלַג",
     transliteration: "tsiklag",
     translation: "Ziclague",
@@ -7480,8 +7480,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ziclague foi dada a Davi enquanto ele vivia entre os filisteus. Ali ele estabeleceu sua base antes de se tornar rei. A cidade foi atacada e destruída, mas depois restaurada. Representa fase de transição, teste e preparação para liderança.",
     references: ["1 Samuel 27:6", "1 Samuel 30:1", "2 Samuel 1:1"],
   },
-  {
-    id: "862",
+{
+    id: "681",
     hebrew: "אֲרָם",
     transliteration: "aram",
     translation: "Arã",
@@ -7491,8 +7491,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Arã era uma região ao norte de Israel, frequentemente envolvida em conflitos com o povo hebreu. Também está ligada à origem de alguns patriarcas. Representa tanto conexões familiares quanto desafios militares. Mostra relações complexas entre povos.",
     references: ["G\u00eanesis 24:10", "2 Samuel 8:5", "Os\u00e9ias 12:12"],
   },
-  {
-    id: "862",
+{
+    id: "682",
     hebrew: "פְּנוּאֵל",
     transliteration: "penuel",
     translation: "Penuel",
@@ -7502,8 +7502,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Penuel foi o lugar onde Jacó teve um encontro transformador com Deus. Após lutar, recebeu uma bênção e teve seu nome mudado. Representa mudança de identidade e experiência espiritual profunda. Marca um momento decisivo na vida de Jacó.",
     references: ["G\u00eanesis 32:30", "Ju\u00edzes 8:8"],
   },
-  {
-    id: "862",
+{
+    id: "683",
     hebrew: "סֻכּוֹת",
     transliteration: "sucot",
     translation: "Sucote",
@@ -7513,8 +7513,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Sucote foi um dos primeiros lugares onde Israel acampou ao sair do Egito. O nome está relacionado a cabanas ou abrigos temporários. Representa provisão e cuidado durante jornadas difíceis. Também simboliza dependência de Deus.",
     references: ["\u00caxodo 12:37", "G\u00eanesis 33:17"],
   },
-  {
-    id: "862",
+{
+    id: "684",
     hebrew: "עֲקְרָבִים",
     transliteration: "akrabbim",
     translation: "Acrabim",
@@ -7524,8 +7524,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Acrabim era uma subida conhecida por seu terreno difícil e perigoso. Servia como limite territorial. Representa desafios naturais enfrentados pelo povo. Simboliza obstáculos no caminho da promessa.",
     references: ["N\u00fameros 34:4", "Josu\u00e9 15:3"],
   },
-  {
-    id: "862",
+{
+    id: "685",
     hebrew: "מַחֲנַיִם",
     transliteration: "machanayim",
     translation: "Maanain",
@@ -7535,8 +7535,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Maanain significa 'dois acampamentos'. Foi ali que Jacó teve a visão de anjos de Deus. Também serviu como refúgio para Davi. Representa proteção espiritual e presença divina em meio ao perigo.",
     references: ["G\u00eanesis 32:2", "2 Samuel 17:24"],
   },
-  {
-    id: "862",
+{
+    id: "686",
     hebrew: "בָּמוֹת",
     transliteration: "bamot",
     translation: "Altos",
@@ -7546,8 +7546,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Bamot refere-se a lugares altos usados para culto. Muitas vezes associados à idolatria. Representam práticas religiosas fora do padrão estabelecido por Deus. Também mostram o conflito espiritual em Israel.",
     references: ["N\u00fameros 22:41", "1 Reis 14:23"],
   },
-  {
-    id: "862",
+{
+    id: "687",
     hebrew: "גֵּיא בֶן הִנֹּם",
     transliteration: "gei ben hinom",
     translation: "Vale de Hinom",
@@ -7557,8 +7557,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O vale de Hinom foi usado para práticas idólatras e sacrifícios. Posteriormente tornou-se símbolo de julgamento. Sua imagem evoluiu para representar condenação. Reflete as consequências do afastamento de Deus.",
     references: ["Jeremias 7:31", "2 Reis 23:10"],
   },
-  {
-    id: "862",
+{
+    id: "688",
     hebrew: "תִּרְצָה",
     transliteration: "tirtsah",
     translation: "Tirza",
@@ -7568,8 +7568,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tirza foi uma das primeiras capitais do reino de Israel. Era conhecida por sua beleza e importância política. Serviu como centro administrativo antes de Samaria. Representa poder e organização governamental.",
     references: ["1 Reis 14:17", "1 Reis 15:21", "C\u00e2nticos 6:4"],
   },
-  {
-    id: "862",
+{
+    id: "689",
     hebrew: "שְׁכֶם",
     transliteration: "shechem",
     translation: "Siquém",
@@ -7579,8 +7579,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Siquém foi um dos principais centros de decisões espirituais em Israel. Ali Deus apareceu a Abraão e também foi onde Josué renovou a aliança com o povo. Representa compromisso com Deus e escolhas espirituais. É um lugar marcante de definição de fé.",
     references: ["G\u00eanesis 12:6", "Josu\u00e9 24:1", "Ju\u00edzes 9:6"],
   },
-  {
-    id: "862",
+{
+    id: "690",
     hebrew: "בֵּית אֵל",
     transliteration: "beit el",
     translation: "Betel",
@@ -7590,8 +7590,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Betel significa 'casa de Deus' e foi onde Jacó teve a visão da escada ao céu. Tornou-se um lugar simbólico de encontro com o Senhor. Também foi centro de adoração em Israel. Representa revelação espiritual e presença divina.",
     references: ["G\u00eanesis 28:19", "G\u00eanesis 35:7", "1 Reis 12:29"],
   },
-  {
-    id: "862",
+{
+    id: "691",
     hebrew: "שֹׁמְרוֹן",
     transliteration: "shomron",
     translation: "Samaria",
@@ -7601,8 +7601,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Samaria foi a capital do reino de Israel após a divisão do reino. Tornou-se um centro político e religioso importante. Também foi marcada por idolatria em vários períodos. Representa tanto poder quanto desvio espiritual.",
     references: ["1 Reis 16:24", "2 Reis 17:6", "Os\u00e9ias 7:1"],
   },
-  {
-    id: "862",
+{
+    id: "692",
     hebrew: "חָרָן",
     transliteration: "charan",
     translation: "Harã",
@@ -7612,8 +7612,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Harã foi o lugar onde Abraão viveu antes de seguir para Canaã. Também foi onde Jacó encontrou Raquel. Representa início de jornadas e decisões importantes. Está ligado à origem de promessas divinas.",
     references: ["G\u00eanesis 11:31", "G\u00eanesis 12:4", "G\u00eanesis 29:4"],
   },
-  {
-    id: "862",
+{
+    id: "693",
     hebrew: "שׁוּר",
     transliteration: "shur",
     translation: "Sur",
@@ -7623,8 +7623,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O deserto de Sur foi um dos primeiros desafios enfrentados por Israel após sair do Egito. Ali o povo experimentou dificuldades com falta de água. Representa testes iniciais na caminhada com Deus. Mostra dependência e confiança.",
     references: ["\u00caxodo 15:22", "G\u00eanesis 16:7"],
   },
-  {
-    id: "862",
+{
+    id: "694",
     hebrew: "בֹּצְרָה",
     transliteration: "botsrah",
     translation: "Bozra",
@@ -7634,8 +7634,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Bozra era uma cidade principal do território de Edom. Frequentemente aparece em contextos proféticos. Representa juízo contra nações. Também simboliza orgulho e queda.",
     references: ["Isa\u00edas 34:6", "Jeremias 49:13"],
   },
-  {
-    id: "862",
+{
+    id: "695",
     hebrew: "חַצּוֹר",
     transliteration: "chatsor",
     translation: "Hazor",
@@ -7645,8 +7645,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Hazor foi uma das maiores cidades cananeias e foi destruída por Josué. Era um centro importante de poder. Representa vitória sobre forças dominantes. Mostra o cumprimento da promessa da terra.",
     references: ["Josu\u00e9 11:10", "Ju\u00edzes 4:2"],
   },
-  {
-    id: "862",
+{
+    id: "696",
     hebrew: "אֲשְׁקְלוֹן",
     transliteration: "ashkelon",
     translation: "Ascalom",
@@ -7656,8 +7656,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ascalom era uma das principais cidades dos filisteus. Frequentemente aparece em conflitos com Israel. Representa oposição e confronto espiritual. Também aparece em profecias de juízo.",
     references: ["Ju\u00edzes 1:18", "Jeremias 47:5"],
   },
-  {
-    id: "862",
+{
+    id: "697",
     hebrew: "עַזָּה",
     transliteration: "azzah",
     translation: "Gaza",
@@ -7667,8 +7667,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Gaza era uma cidade importante dos filisteus. Foi palco de eventos marcantes na vida de Sansão. Representa conflito entre força humana e propósito divino. Também simboliza oposição ao povo de Deus.",
     references: ["Ju\u00edzes 16:1", "Ju\u00edzes 16:30"],
   },
-  {
-    id: "862",
+{
+    id: "698",
     hebrew: "תַּדְמֹר",
     transliteration: "tadmor",
     translation: "Tadmor",
@@ -7678,8 +7678,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tadmor foi uma cidade construída ou fortalecida por Salomão no deserto. Servia como ponto estratégico comercial e militar. Representa expansão e organização do reino. Também demonstra sabedoria administrativa.",
     references: ["1 Reis 9:18", "2 Cr\u00f4nicas 8:4"],
   },
-  {
-    id: "862",
+{
+    id: "699",
     hebrew: "קִרְיַת יְעָרִים",
     transliteration: "kiryat yearim",
     translation: "Quiriate-Jearim",
@@ -7689,8 +7689,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Quiriate-Jearim foi o lugar onde a arca da aliança ficou por muitos anos antes de Jerusalém. Representa transição espiritual. Também mostra a importância da presença de Deus. Foi um ponto de preparação para centralização do culto.",
     references: ["1 Samuel 7:1", "2 Samuel 6:2"],
   },
-  {
-    id: "862",
+{
+    id: "700",
     hebrew: "גֶּבַע",
     transliteration: "geva",
     translation: "Geba",
@@ -7700,8 +7700,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Geba foi uma cidade importante em batalhas contra inimigos de Israel. Frequentemente aparece em contextos militares. Representa defesa e estratégia. Mostra a importância da posição geográfica nas guerras.",
     references: ["1 Samuel 13:3", "2 Reis 23:8"],
   },
-  {
-    id: "862",
+{
+    id: "701",
     hebrew: "מַעֲרַת הַמַּכְפֵּלָה",
     transliteration: "me'arat hamachpelah",
     translation: "Caverna de Macpela",
@@ -7711,8 +7711,8 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A caverna de Macpela foi comprada por Abraão como local de sepultamento. Ali foram enterrados vários patriarcas. Representa herança, promessa e ligação com a terra. É um dos locais mais importantes da história bíblica.",
     references: ["G\u00eanesis 23:9", "G\u00eanesis 25:9"],
   },
-  {
-    id: "862",
+{
+    id: "702",
     hebrew: "דָּן",
     transliteration: "dan",
     translation: "Dã",
@@ -7722,6 +7722,248 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Dã marcou o extremo norte do território de Israel. Ficou conhecido na expressão 'de Dã a Berseba'. Representa totalidade geográfica. Também foi um centro de culto no reino do norte.",
     references: ["Ju\u00edzes 18:29", "1 Reis 12:29"],
   },
+{
+    id: "703",
+    hebrew: "מֹרִיָּה",
+    transliteration: "moriya",
+    translation: "Moriá",
+    strongNumber: "H4179",
+    category: "Lugares",
+    shortDescription: "Monte da entrega total a Deus.",
+    fullContent: "Moriá foi o monte onde Abraão quase sacrificou Isaque em obediência a Deus. Também se tornou o local do templo em Jerusalém. Representa entrega total, fé extrema e provisão divina. É um dos lugares mais profundos espiritualmente na Bíblia.",
+    references: ["G\u00eanesis 22:2", "2 Cr\u00f4nicas 3:1"],
+  },
+{
+    id: "704",
+    hebrew: "בְּאֵר לַחַי רֹאִי",
+    transliteration: "beer lachay roi",
+    translation: "Beer-Laai-Roi",
+    strongNumber: "H883",
+    category: "Lugares",
+    shortDescription: "Lugar onde Deus vê e responde.",
+    fullContent: "Beer-Laai-Roi foi o local onde Agar teve um encontro com Deus no deserto. O nome significa 'poço do Deus que vive e me vê'. Representa cuidado divino mesmo nos momentos de abandono. Mostra que Deus vê e responde ao sofrimento.",
+    references: ["G\u00eanesis 16:14", "G\u00eanesis 24:62"],
+  },
+{
+    id: "705",
+    hebrew: "גֹּשֶׁן",
+    transliteration: "goshen",
+    translation: "Gósen",
+    strongNumber: "H1657",
+    category: "Lugares",
+    shortDescription: "Lugar de proteção no meio do juízo.",
+    fullContent: "Gósen foi a região onde os israelitas viveram no Egito. Durante as pragas, foi preservada por Deus. Representa proteção divina em meio ao caos. Mostra separação entre o povo de Deus e o mundo.",
+    references: ["G\u00eanesis 47:6", "\u00caxodo 8:22"],
+  },
+{
+    id: "706",
+    hebrew: "הַר הָאֱלֹהִים",
+    transliteration: "har haelohim",
+    translation: "Monte de Deus",
+    strongNumber: "H2022",
+    category: "Lugares",
+    shortDescription: "Local de encontro direto com Deus.",
+    fullContent: "O termo 'Monte de Deus' é usado para se referir ao Sinai/Horebe. Foi ali que Deus falou diretamente com Moisés. Representa revelação, autoridade divina e santidade. É símbolo de encontro transformador com Deus.",
+    references: ["\u00caxodo 3:1", "\u00caxodo 18:5"],
+  },
+{
+    id: "707",
+    hebrew: "נַחַל יַבֹּק",
+    transliteration: "nachal yabok",
+    translation: "Ribeiro de Jaboque",
+    strongNumber: "H2999",
+    category: "Lugares",
+    shortDescription: "Lugar de luta e transformação espiritual.",
+    fullContent: "O ribeiro de Jaboque foi onde Jacó lutou com Deus durante a noite. Após esse encontro, teve seu nome mudado para Israel. Representa transformação interior e rendição. É símbolo de mudança de identidade espiritual.",
+    references: ["G\u00eanesis 32:22", "G\u00eanesis 32:28"],
+  },
+{
+    id: "708",
+    hebrew: "בֵּית פְּעוֹר",
+    transliteration: "beit peor",
+    translation: "Bete-Peor",
+    strongNumber: "H1047",
+    category: "Lugares",
+    shortDescription: "Local associado à infidelidade espiritual.",
+    fullContent: "Bete-Peor foi o lugar onde Israel caiu em idolatria com Baal-Peor. Representa queda espiritual e corrupção moral. Mostra as consequências da mistura com práticas pagãs. Serve como alerta espiritual.",
+    references: ["Deuteron\u00f4mio 4:3", "N\u00fameros 25:3"],
+  },
+{
+    id: "709",
+    hebrew: "גִּבְעַת הָאֱלֹהִים",
+    transliteration: "giv'at haelohim",
+    translation: "Colina de Deus",
+    strongNumber: "H1390",
+    category: "Lugares",
+    shortDescription: "Local de manifestação espiritual.",
+    fullContent: "A colina de Deus foi um local onde ocorreram manifestações proféticas, especialmente na vida de Saul. Representa presença espiritual ativa. Também simboliza momentos de transformação pelo Espírito. É ligado a experiências sobrenaturais.",
+    references: ["1 Samuel 10:5", "1 Samuel 10:10"],
+  },
+{
+    id: "710",
+    hebrew: "מֵי מְרִיבָה",
+    transliteration: "mei merivah",
+    translation: "Águas de Meribá",
+    strongNumber: "H4809",
+    category: "Lugares",
+    shortDescription: "Lugar de contenda e desobediência.",
+    fullContent: "Meribá foi o local onde o povo murmurou por água e Moisés desobedeceu a Deus ao ferir a rocha. Representa conflito espiritual e falta de fé. Também mostra como líderes são responsáveis diante de Deus. É símbolo de advertência espiritual.",
+    references: ["N\u00fameros 20:13", "Salmos 106:32"],
+  },
+{
+    id: "711",
+    hebrew: "אֵלוֹן בָּכוּת",
+    transliteration: "elon bachut",
+    translation: "Carvalho do pranto",
+    strongNumber: "H439",
+    category: "Lugares",
+    shortDescription: "Lugar marcado por luto e memória.",
+    fullContent: "Elom-Bacute foi o local onde Débora, ama de Rebeca, foi sepultada. O nome significa 'carvalho do choro'. Representa dor, despedida e memória. Também simboliza momentos de perda na caminhada espiritual.",
+    references: ["G\u00eanesis 35:8"],
+  },
+{
+    id: "712",
+    hebrew: "דִּבְלָתַיִם",
+    transliteration: "divlatayim",
+    translation: "Diblataim",
+    strongNumber: "H1690",
+    category: "Lugares",
+    shortDescription: "Local citado em contexto profético.",
+    fullContent: "Diblataim aparece em profecias relacionadas ao juízo sobre Moabe. Representa a abrangência do julgamento divino. Também simboliza o alcance da justiça de Deus. Mostra que nenhuma nação está fora da sua soberania.",
+    references: ["Jeremias 48:22"],
+  },
+{
+    id: "713",
+    hebrew: "מַרָּה",
+    transliteration: "marah",
+    translation: "Mara",
+    strongNumber: "H4785",
+    category: "Lugares",
+    shortDescription: "Lugar de águas amargas transformadas.",
+    fullContent: "Mara foi o lugar onde as águas eram amargas e Deus as tornou doces. Representa transformação divina. Mostra que Deus pode mudar situações difíceis. Também simboliza cura e provisão.",
+    references: ["\u00caxodo 15:23", "\u00caxodo 15:25"],
+  },
+{
+    id: "714",
+    hebrew: "רִפִידִים",
+    transliteration: "refidim",
+    translation: "Refidim",
+    strongNumber: "H7508",
+    category: "Lugares",
+    shortDescription: "Lugar de batalha e provisão.",
+    fullContent: "Refidim foi onde Israel enfrentou os amalequitas e também recebeu água da rocha. Representa dependência de Deus em guerra e necessidade. Mostra que vitória vem da intervenção divina. Também simboliza sustento espiritual.",
+    references: ["\u00caxodo 17:1", "\u00caxodo 17:11"],
+  },
+{
+    id: "715",
+    hebrew: "גִּלְעָד",
+    transliteration: "gilad",
+    translation: "Gileade",
+    strongNumber: "H1568",
+    category: "Lugares",
+    shortDescription: "Lugar associado à cura.",
+    fullContent: "Gileade era conhecido por seu bálsamo medicinal. Tornou-se símbolo de cura e restauração. Frequentemente usado em linguagem profética. Representa esperança e recuperação espiritual.",
+    references: ["Jeremias 8:22", "G\u00eanesis 37:25"],
+  },
+{
+    id: "716",
+    hebrew: "עֵין רֹגֵל",
+    transliteration: "ein rogel",
+    translation: "En-Rogel",
+    strongNumber: "H5883",
+    category: "Lugares",
+    shortDescription: "Fonte associada a eventos políticos.",
+    fullContent: "En-Rogel foi um local importante nos arredores de Jerusalém. Associado a eventos envolvendo sucessão real. Representa decisões estratégicas e momentos de definição. Também simboliza pontos de virada na história.",
+    references: ["1 Reis 1:9", "2 Samuel 17:17"],
+  },
+{
+    id: "717",
+    hebrew: "לָכִישׁ",
+    transliteration: "lachish",
+    translation: "Laquis",
+    strongNumber: "H3923",
+    category: "Lugares",
+    shortDescription: "Cidade fortificada importante em Judá.",
+    fullContent: "Laquis foi uma das cidades mais importantes e fortificadas de Judá. Teve papel estratégico em guerras, especialmente contra a Assíria. Representa resistência e defesa do território. Também simboliza momentos críticos de confronto.",
+    references: ["2 Reis 18:14", "Josu\u00e9 10:31"],
+  },
+{
+    id: "718",
+    hebrew: "בֵּית חוֹרוֹן",
+    transliteration: "beit choron",
+    translation: "Bete-Horom",
+    strongNumber: "H1032",
+    category: "Lugares",
+    shortDescription: "Caminho estratégico de batalhas.",
+    fullContent: "Bete-Horom era uma passagem estratégica usada em batalhas importantes. Foi palco de vitórias milagrosas, incluindo a intervenção divina no tempo. Representa estratégia e intervenção sobrenatural. Mostra o agir de Deus em guerras.",
+    references: ["Josu\u00e9 10:10", "1 Samuel 13:18"],
+  },
+{
+    id: "719",
+    hebrew: "עֶצְיוֹן גֶּבֶר",
+    transliteration: "etsyon gever",
+    translation: "Eziom-Geber",
+    strongNumber: "H6100",
+    category: "Lugares",
+    shortDescription: "Porto importante no reinado de Salomão.",
+    fullContent: "Eziom-Geber foi um porto usado por Salomão para comércio marítimo. Representa expansão econômica e conexão com outras nações. Mostra prosperidade e desenvolvimento. Também simboliza sabedoria administrativa.",
+    references: ["1 Reis 9:26", "2 Cr\u00f4nicas 8:17"],
+  },
+{
+    id: "720",
+    hebrew: "חֶשְׁבּוֹן",
+    transliteration: "cheshbon",
+    translation: "Hesbom",
+    strongNumber: "H2809",
+    category: "Lugares",
+    shortDescription: "Cidade associada a reis amorreus.",
+    fullContent: "Hesbom foi a capital do rei Seom, derrotado por Israel. Tornou-se parte do território israelita. Representa vitória sobre inimigos e conquista da promessa. Também aparece em linguagem poética nas Escrituras.",
+    references: ["N\u00fameros 21:25", "C\u00e2nticos 7:4"],
+  },
+{
+    id: "721",
+    hebrew: "עֲרָד",
+    transliteration: "arad",
+    translation: "Arade",
+    strongNumber: "H6166",
+    category: "Lugares",
+    shortDescription: "Cidade cananeia derrotada por Israel.",
+    fullContent: "Arade foi uma cidade cujo rei enfrentou Israel no deserto. Após conflito, foi derrotada. Representa confrontos iniciais antes da conquista da terra. Mostra o agir de Deus em favor do povo.",
+    references: ["N\u00fameros 21:1", "Ju\u00edzes 1:16"],
+  },
+{
+    id: "722",
+    hebrew: "דְּבִיר",
+    transliteration: "devir",
+    translation: "Debir",
+    strongNumber: "H1688",
+    category: "Lugares",
+    shortDescription: "Cidade conquistada por Calebe.",
+    fullContent: "Debir foi conquistada por Calebe durante a ocupação de Canaã. Tornou-se símbolo de coragem e recompensa. Representa conquista pela fé. Também mostra liderança e determinação.",
+    references: ["Josu\u00e9 15:15", "Ju\u00edzes 1:11"],
+  },
+{
+    id: "723",
+    hebrew: "מַקֵּדָה",
+    transliteration: "makedah",
+    translation: "Maquedá",
+    strongNumber: "H4719",
+    category: "Lugares",
+    shortDescription: "Local de vitória sobre reis inimigos.",
+    fullContent: "Maquedá foi o local onde cinco reis inimigos foram derrotados e capturados por Josué. Representa vitória total sobre adversários. Também simboliza autoridade concedida por Deus. Marca domínio sobre oposição.",
+    references: ["Josu\u00e9 10:16", "Josu\u00e9 10:28"],
+  },
+{
+    id: "724",
+    hebrew: "מִדְיָן",
+    transliteration: "midyan",
+    translation: "Midiã",
+    strongNumber: "H4080",
+    category: "Lugares",
+    shortDescription: "Região ligada à história de Moisés.",
+    fullContent: "Midiã foi a região onde Moisés viveu após fugir do Egito. Ali teve seu chamado através da sarça ardente. Representa preparação antes do propósito. Também simboliza transformação de vida.",
+    references: ["\u00caxodo 2:15", "\u00caxodo 3:1"],
+  }
 ];
 
 export const CATEGORIES = [
