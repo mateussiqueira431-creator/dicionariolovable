@@ -15,7 +15,8 @@ export type WordCategory =
   | "Personagens Bíblicos"
   | "Lugares"
   | "Objetos"
-  | "Pecado";
+  | "Pecado"
+  | "Arrependimento";
 
 export interface HebrewWord {
   id: string;
