@@ -3,7 +3,6 @@ export type WordCategory =
   | "Adoração"
   | "Salvação"
   | "Aliança"
-  | "Animais"
   | "Profecia"
   | "Criação"
   | "Sabedoria"
