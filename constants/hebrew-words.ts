@@ -1,6 +1,7 @@
 import { HebrewWord } from "@/types/word";
 
-export const HEBREW_WORDS: HebrewWord[] = [{
+export const HEBREW_WORDS: HebrewWord[] = [
+{
     id: "1",
     hebrew: "אֱלֹהִים",
     transliteration: "Elohim",
@@ -7964,7 +7965,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Midiã foi a região onde Moisés viveu após fugir do Egito. Ali teve seu chamado através da sarça ardente. Representa preparação antes do propósito. Também simboliza transformação de vida.",
     references: ["\u00caxodo 2:15", "\u00caxodo 3:1"],
   },
-  {
+{
     id: "725",
     hebrew: "תֵּבָה",
     transliteration: "tevah",
@@ -7975,7 +7976,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A arca de Noé foi construída sob orientação divina para preservar a vida durante o dilúvio. Representa salvação, obediência e proteção de Deus. É um dos símbolos mais fortes de livramento na Bíblia. Também aponta para um recomeço após o juízo.",
     references: ["G\u00eanesis 6:14", "G\u00eanesis 7:7"],
   },
-  {
+{
     id: "726",
     hebrew: "אֲרוֹן הַבְּרִית",
     transliteration: "aron habrit",
@@ -7986,7 +7987,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A arca da aliança era o objeto mais sagrado de Israel, contendo as tábuas da lei. Representava a presença de Deus entre o povo. Era central no tabernáculo e no templo. Simboliza aliança, santidade e autoridade divina.",
     references: ["\u00caxodo 25:10", "2 Samuel 6:2"],
   },
-  {
+{
     id: "727",
     hebrew: "מְנוֹרָה",
     transliteration: "menorah",
@@ -7997,7 +7998,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A menorá era um candelabro de sete lâmpadas feito de ouro puro. Ficava no tabernáculo e simbolizava luz contínua. Representa iluminação divina e presença constante de Deus. Também aponta para direção espiritual.",
     references: ["\u00caxodo 25:31", "Lev\u00edtico 24:2"],
   },
-  {
+{
     id: "728",
     hebrew: "מִזְבֵּחַ",
     transliteration: "mizbeach",
@@ -8008,7 +8009,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O altar era usado para sacrifícios e ofertas ao Senhor. Era um ponto de encontro entre Deus e o homem. Representa expiação, entrega e adoração. Também simboliza reconciliação espiritual.",
     references: ["G\u00eanesis 8:20", "\u00caxodo 27:1"],
   },
-  {
+{
     id: "729",
     hebrew: "שׁוֹפָר",
     transliteration: "shofar",
@@ -8019,7 +8020,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O shofar era feito de chifre de animal e usado para convocar o povo ou anunciar acontecimentos. Também tinha uso em guerras e celebrações. Representa chamado, alerta e manifestação divina. Está ligado a momentos decisivos.",
     references: ["Josu\u00e9 6:4", "Lev\u00edtico 25:9"],
   },
-  {
+{
     id: "730",
     hebrew: "לוּחוֹת",
     transliteration: "luchot",
@@ -8030,7 +8031,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "As tábuas da lei foram escritas pelo próprio Deus e entregues a Moisés. Contêm os Dez Mandamentos. Representam a aliança e a lei divina. Também simbolizam autoridade moral e espiritual.",
     references: ["\u00caxodo 31:18", "Deuteron\u00f4mio 9:10"],
   },
-  {
+{
     id: "731",
     hebrew: "צִנְצֶנֶת",
     transliteration: "tsintsenet",
@@ -8041,7 +8042,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O vaso de maná foi colocado diante do Senhor como memorial. Representa provisão divina no deserto. Também simboliza dependência contínua de Deus. É lembrança do cuidado sobrenatural.",
     references: ["\u00caxodo 16:33", "Hebreus 9:4"],
   },
-  {
+{
     id: "732",
     hebrew: "כִּיּוֹר",
     transliteration: "kiyor",
@@ -8052,7 +8053,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A bacia de bronze era usada pelos sacerdotes para lavar mãos e pés antes do serviço. Representa purificação e santidade. Mostra a necessidade de limpeza espiritual. Também simboliza preparação para servir a Deus.",
     references: ["\u00caxodo 30:18", "\u00caxodo 40:31"],
   },
-  {
+{
     id: "733",
     hebrew: "מַסֵּכָה",
     transliteration: "masechah",
@@ -8063,7 +8064,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ídolos fundidos eram objetos de adoração proibida. Representam desvio espiritual e idolatria. Mostram a tendência humana de substituir Deus. Servem como alerta contra falsos deuses.",
     references: ["\u00caxodo 32:4", "Isa\u00edas 44:10"],
   },
-  {
+{
     id: "734",
     hebrew: "חֶרֶב",
     transliteration: "cherev",
@@ -8074,7 +8075,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A espada era uma das principais armas de guerra. Representa poder, julgamento e defesa. Frequentemente usada simbolicamente para autoridade divina. Também indica conflitos espirituais.",
     references: ["1 Samuel 17:51", "Isa\u00edas 34:5"],
   },
-  {
+{
     id: "735",
     hebrew: "קֶלַע",
     transliteration: "qela",
@@ -8085,7 +8086,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A funda foi usada por Davi para derrotar Golias. Representa vitória com recursos simples. Mostra que Deus capacita além das limitações humanas. Simboliza fé em ação.",
     references: ["1 Samuel 17:40", "1 Samuel 17:49"],
   },
-  {
+{
     id: "736",
     hebrew: "כֶּתֶר",
     transliteration: "keter",
@@ -8096,7 +8097,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A coroa era usada por reis e simboliza autoridade e domínio. Representa honra e posição elevada. Também pode indicar recompensa espiritual. Está ligada ao governo e liderança.",
     references: ["2 Samuel 12:30", "Zacarias 6:11"],
   },
-  {
+{
     id: "737",
     hebrew: "מַרְאָה",
     transliteration: "marah",
@@ -8107,7 +8108,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Espelhos eram feitos de bronze polido e usados para refletir a imagem. Representam autoavaliação e reflexão. Também simbolizam percepção espiritual. Ligados à consciência interior.",
     references: ["\u00caxodo 38:8"],
   },
-  {
+{
     id: "738",
     hebrew: "מַפָּה",
     transliteration: "mapah",
@@ -8118,7 +8119,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Panos eram usados para cobrir, envolver ou servir alimentos. Representam cuidado e utilidade diária. Também aparecem em contextos simbólicos. Ligados à vida cotidiana.",
     references: ["Prov\u00e9rbios 31:21"],
   },
-  {
+{
     id: "739",
     hebrew: "נָבֶל",
     transliteration: "navel",
@@ -8129,7 +8130,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A harpa era usada para louvor e adoração a Deus. Associada principalmente a Davi. Representa alegria e expressão espiritual. Também simboliza conexão com Deus através da música.",
     references: ["1 Samuel 16:23", "Salmos 33:2"],
   },
-  {
+{
     id: "740",
     hebrew: "חֲצֹצְרָה",
     transliteration: "chatsotserah",
@@ -8140,7 +8141,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A trombeta era usada para reunir o povo e anunciar eventos importantes. Representa chamado e alerta. Também simboliza intervenção divina. Muito usada em momentos decisivos.",
     references: ["N\u00fameros 10:2", "2 Cr\u00f4nicas 5:12"],
   },
-  {
+{
     id: "741",
     hebrew: "חֹתָם",
     transliteration: "chotam",
@@ -8151,7 +8152,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O selo era usado para autenticar documentos e decisões. Representa autoridade e validação. Também simboliza propriedade e identidade. Indica algo confirmado oficialmente.",
     references: ["Jeremias 22:24", "C\u00e2nticos 8:6"],
   },
-  {
+{
     id: "742",
     hebrew: "צְלוֹחִית",
     transliteration: "tselohit",
@@ -8162,7 +8163,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A botija de azeite da viúva foi multiplicada pelo profeta Eliseu, não cessando enquanto havia recipientes disponíveis. Representa provisão sobrenatural em tempos de escassez. Mostra que Deus supre além das limitações humanas. Também simboliza fé em ação.",
     references: ["2 Reis 4:2", "2 Reis 4:6"],
   },
-  {
+{
     id: "743",
     hebrew: "קֶמַח",
     transliteration: "qemach",
@@ -8173,7 +8174,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A farinha da viúva de Sarepta não se esgotou durante o período de fome, conforme palavra do profeta Elias. Representa sustento contínuo vindo de Deus. Mostra fidelidade divina mesmo em tempos difíceis. Também simboliza provisão diária.",
     references: ["1 Reis 17:12", "1 Reis 17:16"],
   },
-  {
+{
     id: "744",
     hebrew: "צַפַּחַת",
     transliteration: "tsappachat",
@@ -8184,7 +8185,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A jarra de azeite da viúva de Sarepta permaneceu cheia durante toda a seca. Representa milagre contínuo e provisão divina. Mostra que Deus sustenta os que confiam nele. Também simboliza abundância sobrenatural.",
     references: ["1 Reis 17:14", "1 Reis 17:16"],
   },
-  {
+{
     id: "745",
     hebrew: "מֶלַח",
     transliteration: "melach",
@@ -8195,7 +8196,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O profeta Eliseu lançou sal em águas contaminadas, tornando-as puras. Representa purificação e restauração. Mostra que Deus transforma o que está corrompido. Também simboliza renovação espiritual.",
     references: ["2 Reis 2:21"],
   },
-  {
+{
     id: "746",
     hebrew: "אֲרוּבָּה",
     transliteration: "arubbah",
@@ -8206,7 +8207,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A ideia de 'janelas do céu' abertas simboliza a liberação de bênçãos e provisão divina. Representa intervenção sobrenatural. Mostra que Deus controla recursos e provisões. Também simboliza abundância inesperada.",
     references: ["2 Reis 7:2", "G\u00eanesis 7:11"],
   },
-  {
+{
     id: "747",
     hebrew: "שֶׁמֶן",
     transliteration: "shemen",
@@ -8217,7 +8218,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O azeite aparece em vários milagres como símbolo de provisão e unção. Sua multiplicação mostra o agir sobrenatural de Deus. Representa abundância espiritual. Também simboliza presença e poder divino.",
     references: ["2 Reis 4:3", "1 Reis 17:14"],
   },
-  {
+{
     id: "748",
     hebrew: "לֶחֶם",
     transliteration: "lechem",
@@ -8228,7 +8229,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O pão foi multiplicado milagrosamente em diversas ocasiões. Representa provisão divina. Mostra que Deus sustenta seu povo. Também simboliza dependência diária.",
     references: ["1 Reis 17:6"],
   },
-  {
+{
     id: "749",
     hebrew: "סִיר",
     transliteration: "sir",
@@ -8239,7 +8240,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Uma panela contaminada foi purificada por Eliseu, tornando o alimento seguro. Representa restauração e intervenção divina. Mostra que Deus remove o mal. Também simboliza cura.",
     references: ["2 Reis 4:38", "2 Reis 4:41"],
   },
-  {
+{
     id: "750",
     hebrew: "שְׂעֹרָה",
     transliteration: "seorah",
@@ -8250,7 +8251,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A cevada foi usada em um milagre de multiplicação realizado por Eliseu. Representa provisão em abundância. Mostra que Deus multiplica o pouco. Também simboliza generosidade divina.",
     references: ["2 Reis 4:42", "2 Reis 4:44"],
   },
-  {
+{
     id: "751",
     hebrew: "מִטָּה",
     transliteration: "mittah",
@@ -8261,7 +8262,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O leito do filho da sunamita foi o local onde Eliseu realizou um milagre de ressurreição. Representa restauração da vida. Mostra o poder de Deus sobre a morte. Também simboliza esperança.",
     references: ["2 Reis 4:32", "2 Reis 4:35"],
   },
-  {
+{
     id: "752",
     hebrew: "קֶבֶר",
     transliteration: "qever",
@@ -8272,7 +8273,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Um homem voltou à vida ao tocar os ossos de Eliseu em um sepulcro. Representa poder além da morte. Mostra a continuidade do agir de Deus. Também simboliza vitória sobre a morte.",
     references: ["2 Reis 13:21"],
   },
-  {
+{
     id: "753",
     hebrew: "עָפָר",
     transliteration: "afar",
@@ -8283,7 +8284,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O pó aparece em milagres e juízos, como pragas no Egito. Representa fragilidade humana e poder divino. Mostra transformação do natural em sobrenatural. Também simboliza julgamento.",
     references: ["\u00caxodo 8:17"],
   },
-  {
+{
     id: "754",
     hebrew: "כִּכָּר",
     transliteration: "kikkar",
@@ -8294,7 +8295,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O talento era uma medida de peso usada para metais preciosos. Em contextos milagrosos, representa provisão e abundância. Mostra o controle de Deus sobre recursos. Também simboliza riqueza concedida.",
     references: ["1 Reis 10:14"],
   },
-  {
+{
     id: "755",
     hebrew: "חַלּוֹן",
     transliteration: "challon",
@@ -8305,7 +8306,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Janelas aparecem em momentos de intervenção divina, como livramentos e sinais. Representam acesso entre dimensões. Mostram o agir inesperado de Deus. Também simbolizam oportunidade divina.",
     references: ["2 Reis 9:30", "Josu\u00e9 2:15"],
   },
-  {
+{
     id: "756",
     hebrew: "סֵפֶר",
     transliteration: "sefer",
@@ -8316,7 +8317,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O livro representa registro e revelação divina. Em contextos milagrosos, está ligado à palavra de Deus que se cumpre. Representa autoridade espiritual. Também simboliza memória divina.",
     references: ["2 Reis 22:8"],
   },
-  {
+{
     id: "757",
     hebrew: "אֶבֶן",
     transliteration: "even",
@@ -8327,7 +8328,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Pedras foram usadas em diversos momentos marcantes, como memoriais e intervenções divinas. Também aparecem em contextos de juízo e livramento. Representam firmeza e testemunho. Em muitos casos, simbolizam a ação de Deus em situações concretas.",
     references: ["Josu\u00e9 4:7", "1 Samuel 17:49"],
   },
-  {
+{
     id: "758",
     hebrew: "גִּזְרָה",
     transliteration: "gizrah",
@@ -8338,7 +8339,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A lã foi usada por Gideão como teste para confirmar a vontade de Deus, ficando ora molhada, ora seca. Representa busca por direção divina. Mostra paciência e confirmação espiritual. Também simboliza dependência de Deus.",
     references: ["Ju\u00edzes 6:37", "Ju\u00edzes 6:40"],
   },
-  {
+{
     id: "759",
     hebrew: "חָרוּץ",
     transliteration: "charuts",
@@ -8349,7 +8350,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ferramentas agrícolas aparecem em contextos onde Deus intervém na produção e sustento. Representam trabalho humano associado à bênção divina. Mostram que Deus atua também no cotidiano. Simbolizam provisão e esforço guiado.",
     references: ["Isa\u00edas 28:27"],
   },
-  {
+{
     id: "760",
     hebrew: "סֻלָּם",
     transliteration: "sullam",
@@ -8360,7 +8361,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A escada do sonho de Jacó ligava céu e terra com anjos subindo e descendo. Representa conexão entre Deus e o homem. Mostra revelação divina. Também simboliza acesso espiritual.",
     references: ["G\u00eanesis 28:12"],
   },
-  {
+{
     id: "761",
     hebrew: "מִכְתָּב",
     transliteration: "michtav",
@@ -8371,7 +8372,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Escritos aparecem em momentos em que Deus comunica juízo ou revelação. Representam autoridade divina registrada. Mostram que a palavra de Deus se manifesta de forma concreta. Também simbolizam revelação direta.",
     references: ["Daniel 5:5"],
   },
-  {
+{
     id: "762",
     hebrew: "מְגִלָּה",
     transliteration: "megillah",
@@ -8382,7 +8383,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O rolo aparece em visões proféticas como portador de mensagens divinas. Representa julgamento ou direção espiritual. Mostra a revelação escrita de Deus. Também simboliza missão profética.",
     references: ["Ezequiel 2:9"],
   },
-  {
+{
     id: "763",
     hebrew: "פַּטִּישׁ",
     transliteration: "pattish",
@@ -8393,7 +8394,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O martelo aparece simbolicamente como instrumento que quebra rochas, representando o poder da palavra de Deus. Mostra transformação radical. Representa impacto espiritual. Também simboliza autoridade divina.",
     references: ["Jeremias 23:29"],
   },
-  {
+{
     id: "764",
     hebrew: "מַטְעֵה",
     transliteration: "matteh",
@@ -8404,7 +8405,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O plantio aparece em contextos onde Deus acelera ou abençoa o crescimento. Representa prosperidade divina. Mostra que Deus controla os ciclos naturais. Também simboliza fruto espiritual.",
     references: ["Am\u00f3s 9:13"],
   },
-  {
+{
     id: "765",
     hebrew: "מַשְׁקוֹף",
     transliteration: "mashqof",
@@ -8415,7 +8416,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A verga da porta foi marcada com sangue na Páscoa, protegendo as casas do juízo. Representa livramento e proteção divina. Mostra obediência como chave para salvação. Também simboliza aliança.",
     references: ["\u00caxodo 12:7"],
   },
-  {
+{
     id: "766",
     hebrew: "מְזוּזָה",
     transliteration: "mezuzah",
@@ -8426,7 +8427,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O batente das portas foi usado como sinal visível de proteção. Representa identidade do povo de Deus. Mostra separação espiritual. Também simboliza obediência e fé.",
     references: ["\u00caxodo 12:7"],
   },
-  {
+{
     id: "767",
     hebrew: "עֲנָן",
     transliteration: "anan",
@@ -8437,7 +8438,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A nuvem guiava Israel no deserto e representava a presença de Deus. Também protegia e direcionava o povo. Simboliza liderança divina. Mostra cuidado constante.",
     references: ["\u00caxodo 13:21"],
   },
-  {
+{
     id: "768",
     hebrew: "טַל",
     transliteration: "tal",
@@ -8448,7 +8449,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O orvalho foi usado como sinal na prova de Gideão. Representa confirmação e provisão suave. Mostra cuidado de Deus nos detalhes. Também simboliza bênção silenciosa.",
     references: ["Ju\u00edzes 6:38"],
   },
-  {
+{
     id: "769",
     hebrew: "גַּחֶלֶת",
     transliteration: "gachelet",
@@ -8459,7 +8460,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A brasa foi usada para purificar os lábios do profeta Isaías. Representa purificação e santificação. Mostra transformação espiritual. Também simboliza toque divino.",
     references: ["Isa\u00edas 6:6"],
   },
-  {
+{
     id: "770",
     hebrew: "חֵץ",
     transliteration: "chets",
@@ -8470,7 +8471,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Flechas foram usadas como sinais proféticos, indicando vitória ou derrota. Representam direção divina. Mostram comunicação simbólica de Deus. Também simbolizam destino.",
     references: ["2 Reis 13:17"],
   },
-  {
+{
     id: "771",
     hebrew: "כַּר",
     transliteration: "kar",
@@ -8481,7 +8482,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A almofada aparece como objeto de descanso e conforto. Representa pausa e cuidado físico. Também simboliza tranquilidade em meio às atividades. Está ligada à vida cotidiana e ao bem-estar.",
     references: ["1 Samuel 19:13"],
   },
-  {
+{
     id: "772",
     hebrew: "כַּד",
     transliteration: "kad",
@@ -8492,7 +8493,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O jarro era usado para buscar e armazenar água. Muito presente no cotidiano, especialmente entre mulheres. Representa provisão e serviço. Também simboliza rotina e cuidado diário.",
     references: ["G\u00eanesis 24:14"],
   },
-  {
+{
     id: "773",
     hebrew: "חֲגוֹר",
     transliteration: "chagor",
@@ -8503,7 +8504,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O cinto era essencial para prender roupas e preparar para trabalho ou viagem. Representa prontidão. Também simboliza preparação e ação. Está ligado à disciplina.",
     references: ["2 Reis 1:8"],
   },
-  {
+{
     id: "774",
     hebrew: "מַזְלֵג",
     transliteration: "mazleg",
@@ -8514,7 +8515,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O garfo era utilizado no preparo e manuseio de carnes. Representa alimentação e provisão. Também simboliza organização no preparo dos alimentos. Está ligado à rotina doméstica.",
     references: ["1 Samuel 2:13"],
   },
-  {
+{
     id: "775",
     hebrew: "מַגָּל",
     transliteration: "magal",
@@ -8525,7 +8526,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A foice era usada para cortar cereais durante a colheita. Representa fim de ciclos e produtividade. Também simboliza juízo em linguagem figurada. Está ligada ao trabalho agrícola.",
     references: ["Joel 3:13"],
   },
-  {
+{
     id: "776",
     hebrew: "רֶכֶב",
     transliteration: "rekhev",
@@ -8536,7 +8537,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Os carros eram usados em batalhas e deslocamentos importantes. Representam poder e mobilidade. Também simbolizam força militar. Estão ligados a conquistas e estratégias.",
     references: ["\u00caxodo 14:7"],
   },
-  {
+{
     id: "777",
     hebrew: "כִּירַיִם",
     transliteration: "kirayim",
@@ -8547,7 +8548,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O fogão era usado para preparar alimentos no cotidiano. Representa sustento e cuidado familiar. Também simboliza calor e convivência. Está ligado à vida doméstica.",
     references: ["Lev\u00edtico 11:35"],
   },
-  {
+{
     id: "778",
     hebrew: "סַל",
     transliteration: "sal",
@@ -8558,7 +8559,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Cestos eram usados para transportar pães e outros alimentos. Representam provisão e partilha. Também simbolizam abundância. Estão ligados à rotina alimentar.",
     references: ["G\u00eanesis 40:16"],
   },
-  {
+{
     id: "779",
     hebrew: "מַרְכָּבָה",
     transliteration: "merkavah",
@@ -8569,7 +8570,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Carruagens eram usadas por reis e oficiais. Representam status e poder. Também simbolizam movimento e domínio. Estão ligadas à liderança e autoridade.",
     references: ["1 Reis 1:5"],
   },
-  {
+{
     id: "780",
     hebrew: "נָאד",
     transliteration: "nod",
@@ -8580,7 +8581,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O odre era usado para armazenar água ou vinho. Representa preservação e adaptação. Também simboliza contenção de algo valioso. Está ligado à vida prática.",
     references: ["Josu\u00e9 9:4"],
   },
-  {
+{
     id: "781",
     hebrew: "מַסְרֵק",
     transliteration: "masreq",
@@ -8591,7 +8592,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O pente era usado para higiene e cuidado pessoal. Representa organização e aparência. Também simboliza atenção aos detalhes. Está ligado à rotina pessoal.",
     references: ["Ju\u00edzes 16:13"],
   },
-  {
+{
     id: "782",
     hebrew: "טַס",
     transliteration: "tas",
@@ -8602,7 +8603,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Placas eram usadas em ornamentos, especialmente em contextos religiosos. Representam identificação e consagração. Também simbolizam dedicação. Estão ligadas ao serviço espiritual.",
     references: ["\u00caxodo 28:36"],
   },
-  {
+{
     id: "783",
     hebrew: "שַׂרְפָּה",
     transliteration: "sarafah",
@@ -8613,7 +8614,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O forno era usado para assar alimentos e produzir materiais. Representa transformação pelo calor. Também simboliza processos intensos. Está ligado à mudança e produção.",
     references: ["G\u00eanesis 15:17"],
   },
-  {
+{
     id: "784",
     hebrew: "כַּרְכֹּב",
     transliteration: "karkov",
@@ -8624,7 +8625,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A base era parte essencial de estruturas, garantindo estabilidade. Representa fundamento e firmeza. Também simboliza aquilo que sustenta toda construção. Está ligada à ideia de segurança e permanência.",
     references: ["\u00caxodo 27:5"],
   },
-  {
+{
     id: "785",
     hebrew: "יָתֵד",
     transliteration: "yated",
@@ -8635,7 +8636,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A estaca era usada para firmar tendas no solo. Representa estabilidade e fixação. Também simboliza segurança em ambientes instáveis. Muito ligada à vida no deserto.",
     references: ["Ju\u00edzes 4:21"],
   },
-  {
+{
     id: "786",
     hebrew: "מַכְבֵּשׁ",
     transliteration: "makbesh",
@@ -8646,7 +8647,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A prensa era usada para extrair azeite ou vinho. Representa pressão que gera resultado. Também simboliza transformação. Está ligada ao trabalho agrícola.",
     references: ["Ju\u00edzes 6:11"],
   },
-  {
+{
     id: "787",
     hebrew: "גָּרְזֶן",
     transliteration: "garzen",
@@ -8657,7 +8658,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O machado era usado para derrubar árvores e preparar madeira. Representa força e ação. Também simboliza corte e decisão. Está ligado ao trabalho manual.",
     references: ["Deuteron\u00f4mio 19:5"],
   },
-  {
+{
     id: "788",
     hebrew: "מַעְגֵּל",
     transliteration: "maagel",
@@ -8668,7 +8669,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O rolo era usado na agricultura para nivelar o solo. Representa preparação e organização. Também simboliza ordem. Está ligado ao cuidado com a terra.",
     references: ["Isa\u00edas 28:25"],
   },
-  {
+{
     id: "789",
     hebrew: "שֹׂרֵג",
     transliteration: "soreg",
@@ -8679,7 +8680,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Grades eram usadas para proteção ou divisão de espaços. Representam separação e segurança. Também simbolizam limites. Estão ligadas à organização.",
     references: ["\u00caxodo 27:4"],
   },
-  {
+{
     id: "790",
     hebrew: "חָלִיל",
     transliteration: "chalil",
@@ -8690,7 +8691,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A flauta era usada em celebrações e momentos festivos. Representa alegria e expressão cultural. Também simboliza leveza. Está ligada à música e tradição.",
     references: ["1 Samuel 10:5"],
   },
-  {
+{
     id: "791",
     hebrew: "תֹּף",
     transliteration: "tof",
@@ -8701,7 +8702,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O tambor era usado em festas e celebrações religiosas. Representa alegria e celebração coletiva. Também simboliza louvor. Está ligado à adoração.",
     references: ["\u00caxodo 15:20"],
   },
-  {
+{
     id: "792",
     hebrew: "שַׁרְשֶׁרֶת",
     transliteration: "sharsheret",
@@ -8712,7 +8713,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Correntes eram usadas tanto para prender quanto para ornamentação. Representam ligação ou restrição. Também simbolizam dependência ou opressão. Estão ligadas a diferentes contextos.",
     references: ["Ju\u00edzes 8:26"],
   },
-  {
+{
     id: "793",
     hebrew: "טַבְּלָה",
     transliteration: "tavlah",
@@ -8723,7 +8724,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Placas eram usadas para registrar informações. Representam comunicação e memória. Também simbolizam registro permanente. Estão ligadas à transmissão de conhecimento.",
     references: ["Habacuque 2:2"],
   },
-  {
+{
     id: "794",
     hebrew: "מַכְסֶה",
     transliteration: "makseh",
@@ -8734,7 +8735,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Coberturas eram usadas para proteger pessoas e objetos. Representam segurança e abrigo. Também simbolizam cuidado. Estão ligadas à proteção contra elementos externos.",
     references: ["\u00caxodo 26:14"],
   },
-  {
+{
     id: "795",
     hebrew: "קָנֶה",
     transliteration: "qaneh",
@@ -8745,7 +8746,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A cana era usada como material leve em construções e medidas. Representa fragilidade. Também simboliza flexibilidade. Está ligada à simplicidade.",
     references: ["1 Reis 14:15"],
   },
-  {
+{
     id: "796",
     hebrew: "מַשְׁקוֹל",
     transliteration: "mishqol",
@@ -8756,7 +8757,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Pesos eram usados em comércio para medir produtos. Representam justiça e equilíbrio. Também simbolizam honestidade. Estão ligados à integridade.",
     references: ["Lev\u00edtico 19:36"],
   },
-  {
+{
     id: "797",
     hebrew: "פַּלָּס",
     transliteration: "palas",
@@ -8767,7 +8768,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O nível era usado para garantir alinhamento em construções. Representa precisão e retidão. Também simboliza justiça. Está ligado à correção.",
     references: ["Isa\u00edas 28:17"],
   },
-  {
+{
     id: "798",
     hebrew: "מַעְדֵּר",
     transliteration: "maader",
@@ -8778,7 +8779,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A enxada era usada para trabalhar a terra. Representa esforço e produção. Também simboliza preparação. Está ligada ao cultivo.",
     references: ["Isa\u00edas 7:25"],
   },
-  {
+{
     id: "799",
     hebrew: "מַשְׁחֵתָה",
     transliteration: "mashcheta",
@@ -8789,7 +8790,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Recipientes eram usados para guardar líquidos e alimentos. Representam armazenamento e cuidado. Também simbolizam provisão. Estão ligados ao cotidiano.",
     references: ["Jeremias 32:14"],
   },
-  {
+{
     id: "800",
     hebrew: "כַּף",
     transliteration: "kaf",
@@ -8800,7 +8801,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Colheres eram usadas para servir alimentos ou incenso. Representam cuidado e distribuição. Também simbolizam serviço. Estão ligadas ao cotidiano e ao templo.",
     references: ["\u00caxodo 25:29"],
   },
-  {
+{
     id: "801",
     hebrew: "מַטְבֵּעַ",
     transliteration: "matbea",
@@ -8811,7 +8812,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Moedas eram usadas em comércio e pagamento. Representam valor e troca. Também simbolizam riqueza. Estão ligadas à economia e sociedade.",
     references: ["2 Reis 12:4"],
   },
-  {
+{
     id: "802",
     hebrew: "מִכְרֶה",
     transliteration: "mikreh",
@@ -8822,7 +8823,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Compartimentos eram usados para dividir e organizar objetos. Representam ordem e separação. Também simbolizam estrutura. Estão ligados à organização.",
     references: ["1 Reis 6:6"],
   },
-  {
+{
     id: "803",
     hebrew: "גָּלִיל",
     transliteration: "galil",
@@ -8833,7 +8834,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Objetos cilíndricos eram usados em construção e utensílios. Representam continuidade e movimento. Também simbolizam forma funcional. Estão ligados à utilidade.",
     references: ["1 Reis 7:31"],
   },
-  {
+{
     id: "804",
     hebrew: "מַשְׁרֵת",
     transliteration: "mashret",
@@ -8844,7 +8845,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Utensílios eram usados em diversas tarefas domésticas. Representam serviço e funcionalidade. Também simbolizam apoio às atividades diárias. Estão ligados ao cotidiano.",
     references: ["\u00caxodo 27:19"],
   },
-  {
+{
     id: "805",
     hebrew: "מַחֲבַת",
     transliteration: "machavat",
@@ -8855,7 +8856,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A frigideira era usada no preparo de alimentos. Representa sustento e cuidado. Também simboliza preparo. Está ligada à alimentação.",
     references: ["Lev\u00edtico 2:5"],
   },
-  {
+{
     id: "806",
     hebrew: "רָחַיִם",
     transliteration: "rachayim",
@@ -8866,7 +8867,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O moinho era usado para transformar grãos em farinha. Representa transformação e sustento. Também simboliza processo. Está ligado à produção de alimento.",
     references: ["\u00caxodo 11:5"],
   },
-  {
+{
     id: "807",
     hebrew: "פֶּלֶךְ",
     transliteration: "pelech",
@@ -8877,7 +8878,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O fuso era usado na produção de fios e tecidos. Representa trabalho manual e habilidade. Também simboliza produção. Está ligado à economia doméstica.",
     references: ["Prov\u00e9rbios 31:19"],
   },
-  {
+{
     id: "808",
     hebrew: "אֹרֶג",
     transliteration: "oreg",
@@ -8888,7 +8889,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O tear era usado para produzir tecidos. Representa criação e habilidade. Também simboliza construção de algo útil. Está ligado ao trabalho artesanal.",
     references: ["Ju\u00edzes 16:13"],
   },
-  {
+{
     id: "809",
     hebrew: "מַשְׁקֶה",
     transliteration: "mashqeh",
@@ -8899,7 +8900,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O bebedouro era usado para fornecer água. Representa sustento e vida. Também simboliza provisão. Está ligado à sobrevivência.",
     references: ["G\u00eanesis 24:20"],
   },
-  {
+{
     id: "810",
     hebrew: "דּוּד",
     transliteration: "dud",
@@ -8910,7 +8911,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "O caldeirão era usado para cozinhar grandes quantidades. Representa abundância. Também simboliza provisão coletiva. Está ligado à comunidade.",
     references: ["1 Samuel 2:14"],
   },
-  {
+{
     id: "811",
     hebrew: "כַּן",
     transliteration: "kan",
@@ -8921,7 +8922,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Bases eram usadas para sustentar objetos importantes. Representam estabilidade. Também simbolizam apoio. Estão ligadas à estrutura.",
     references: ["1 Reis 7:27"],
   },
-  {
+{
     id: "812",
     hebrew: "מַכְשִׁיר",
     transliteration: "makhshir",
@@ -8932,7 +8933,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Instrumentos eram usados em diversas atividades. Representam utilidade e ação. Também simbolizam trabalho. Estão ligados ao cotidiano.",
     references: ["2 Cr\u00f4nicas 2:7"],
   },
-  {
+{
     id: "813",
     hebrew: "חָבִית",
     transliteration: "chavit",
@@ -8943,7 +8944,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Barris eram usados para guardar líquidos. Representam armazenamento e conservação. Também simbolizam reserva. Estão ligados à provisão.",
     references: ["1 Reis 17:12"],
   },
-  {
+{
     id: "814",
     hebrew: "מַדָּף",
     transliteration: "madaf",
@@ -8954,7 +8955,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Prateleiras eram usadas para organizar itens. Representam ordem e armazenamento. Também simbolizam organização. Estão ligadas à estrutura doméstica.",
     references: ["1 Reis 6:5"],
   },
-  {
+{
     id: "815",
     hebrew: "כִּרְכָּר",
     transliteration: "kirkar",
@@ -8965,7 +8966,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Estruturas giratórias eram usadas em mecanismos simples. Representam movimento e funcionamento. Também simbolizam dinamismo. Estão ligadas à mecânica básica.",
     references: ["Ju\u00edzes 8:10"],
   },
-  {
+{
     id: "816",
     hebrew: "מַחֲצֶה",
     transliteration: "machatzah",
@@ -8976,7 +8977,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Divisores eram usados para separar espaços. Representam organização e limite. Também simbolizam distinção. Estão ligados à estrutura.",
     references: ["\u00caxodo 26:33"],
   },
-  {
+{
     id: "817",
     hebrew: "קֻבָּה",
     transliteration: "qubah",
@@ -8987,7 +8988,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "A tenda interna era usada como espaço reservado. Representa privacidade. Também simboliza separação. Está ligada à organização interna.",
     references: ["N\u00fameros 25:8"],
   },
-  {
+{
     id: "818",
     hebrew: "מַחְסוֹם",
     transliteration: "machsom",
@@ -8998,7 +8999,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Barreiras eram usadas para bloquear acesso. Representam limite e proteção. Também simbolizam restrição. Estão ligadas à segurança.",
     references: ["Salmos 141:3"],
   },
-  {
+{
     id: "819",
     hebrew: "שִׁבְכָה",
     transliteration: "shivkah",
@@ -9009,7 +9010,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Redes eram usadas para capturar ou segurar objetos. Representam ligação e retenção. Também simbolizam estratégia. Estão ligadas ao trabalho.",
     references: ["Ezequiel 12:13"],
   },
-  {
+{
     id: "820",
     hebrew: "חֵטְא",
     transliteration: "chet",
@@ -9020,7 +9021,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chet significa errar o alvo. Representa falha espiritual diante de Deus. Também simboliza afastamento do caminho correto. Está ligado à condição humana.",
     references: ["Salmos 51:2", "Prov\u00e9rbios 28:13", "Isa\u00edas 1:18"],
   },
-  {
+{
     id: "821",
     hebrew: "עָוֹן",
     transliteration: "avon",
@@ -9031,7 +9032,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Avon representa perversidade e culpa acumulada. Vai além do erro, indicando corrupção interior. Também simboliza consequência do pecado. Está ligado à responsabilidade espiritual.",
     references: ["Isa\u00edas 53:6", "Salmos 32:5", "\u00caxodo 34:7"],
   },
-  {
+{
     id: "822",
     hebrew: "רֶשַׁע",
     transliteration: "resha",
@@ -9042,7 +9043,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Resha representa comportamento perverso. Está ligado à injustiça e impiedade. Também simboliza afastamento de Deus. Reflete ações contínuas de maldade.",
     references: ["Salmos 1:1", "Prov\u00e9rbios 4:14", "Isa\u00edas 55:7"],
   },
-  {
+{
     id: "823",
     hebrew: "אָשָׁם",
     transliteration: "asham",
@@ -9053,7 +9054,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Asham representa culpa e necessidade de reparação. Está ligado ao reconhecimento do pecado. Também simboliza necessidade de expiação. Reflete consciência moral.",
     references: ["Lev\u00edtico 5:6", "Lev\u00edtico 5:17", "Isa\u00edas 53:10"],
   },
-  {
+{
     id: "824",
     hebrew: "זָדוֹן",
     transliteration: "zadon",
@@ -9064,7 +9065,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Zadon representa orgulho e presunção. Está ligado à autossuficiência. Também simboliza rebelião interior. É raiz de muitos pecados.",
     references: ["Salmos 19:13", "Prov\u00e9rbios 21:24", "Malaquias 4:1"],
   },
-  {
+{
     id: "825",
     hebrew: "חָנֵף",
     transliteration: "chanef",
@@ -9075,7 +9076,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chanef indica falsidade religiosa. Representa aparência sem verdade. Também simboliza corrupção interior. Está ligado à falta de sinceridade.",
     references: ["J\u00f3 8:13", "Isa\u00edas 9:17", "J\u00f3 13:16"],
   },
-  {
+{
     id: "826",
     hebrew: "שָׁחַת",
     transliteration: "shachat",
@@ -9086,7 +9087,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Shachat significa corromper ou destruir. Representa decadência espiritual. Também simboliza perda de integridade. Está ligado à degeneração moral.",
     references: ["G\u00eanesis 6:12", "Salmos 14:1", "Deuteron\u00f4mio 32:5"],
   },
-  {
+{
     id: "827",
     hebrew: "מַעַל",
     transliteration: "maal",
@@ -9097,7 +9098,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Maal representa traição ou infidelidade, especialmente contra Deus. Está ligado à quebra de aliança. Também simboliza deslealdade espiritual. Reflete afastamento consciente.",
     references: ["Lev\u00edtico 5:15", "Josu\u00e9 7:1", "2 Cr\u00f4nicas 29:6"],
   },
-  {
+{
     id: "828",
     hebrew: "מְרִי",
     transliteration: "meri",
@@ -9108,7 +9109,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Meri indica rebeldia e resistência contra Deus. Representa oposição à vontade divina. Também simboliza endurecimento do coração. Está ligado à desobediência persistente.",
     references: ["N\u00fameros 20:10", "Deuteron\u00f4mio 9:7", "Ezequiel 2:3"],
   },
-  {
+{
     id: "829",
     hebrew: "סָרַר",
     transliteration: "sarar",
@@ -9119,7 +9120,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Sarar significa desviar-se ou ser rebelde. Representa abandono da verdade. Também simboliza resistência contínua. Está ligado ao afastamento espiritual.",
     references: ["Deuteron\u00f4mio 21:18", "Salmos 78:8", "Isa\u00edas 1:23"],
   },
-  {
+{
     id: "830",
     hebrew: "נָאַץ",
     transliteration: "naats",
@@ -9130,7 +9131,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Naats indica desprezo por Deus ou sua palavra. Representa rejeição consciente. Também simboliza arrogância espiritual. Está ligado à desobediência.",
     references: ["2 Samuel 12:9", "N\u00fameros 14:11", "Isa\u00edas 5:24"],
   },
-  {
+{
     id: "831",
     hebrew: "גָּנַב",
     transliteration: "ganav",
@@ -9141,7 +9142,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ganav significa roubar ou furtar. Representa injustiça contra o próximo. Também simboliza desonestidade. Está ligado à quebra de mandamentos.",
     references: ["\u00caxodo 20:15", "Jeremias 7:9", "Zacarias 5:3"],
   },
-  {
+{
     id: "832",
     hebrew: "נָאַף",
     transliteration: "naaf",
@@ -9152,7 +9153,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Naaf significa cometer adultério. Representa quebra de aliança. Também simboliza infidelidade espiritual. Está ligado à traição.",
     references: ["\u00caxodo 20:14", "Jeremias 3:8", "Prov\u00e9rbios 6:32"],
   },
-  {
+{
     id: "833",
     hebrew: "שָׁקַר",
     transliteration: "shaqar",
@@ -9163,7 +9164,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Shaqar significa mentir ou enganar. Representa distorção da verdade. Também simboliza falsidade. Está ligado à corrupção moral.",
     references: ["Lev\u00edtico 19:11", "Salmos 101:7", "Jeremias 9:5"],
   },
-  {
+{
     id: "834",
     hebrew: "חָמַס",
     transliteration: "chamas",
@@ -9174,7 +9175,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chamas representa violência e opressão. Está ligado à injustiça social. Também simboliza agressividade. Reflete destruição moral.",
     references: ["G\u00eanesis 6:11", "Habacuque 1:2", "Salmos 11:5"],
   },
-  {
+{
     id: "835",
     hebrew: "קָשָׁה",
     transliteration: "qashah",
@@ -9185,7 +9186,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Qashah significa endurecer o coração. Representa resistência espiritual. Também simboliza rejeição de Deus. Está ligado à obstinação.",
     references: ["\u00caxodo 7:13", "Prov\u00e9rbios 28:14", "Hebreus 3:15"],
   },
-  {
+{
     id: "836",
     hebrew: "בָּגַד",
     transliteration: "bagad",
@@ -9196,7 +9197,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Bagad representa traição e infidelidade. Está ligado à quebra de confiança. Também simboliza deslealdade espiritual. Reflete abandono da aliança.",
     references: ["Malaquias 2:10", "Jeremias 3:20", "Os\u00e9ias 6:7"],
   },
-  {
+{
     id: "837",
     hebrew: "חָרַף",
     transliteration: "charaf",
@@ -9207,7 +9208,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Charaf significa insultar ou blasfemar. Representa desrespeito a Deus. Também simboliza irreverência. Está ligado à rebelião verbal.",
     references: ["2 Reis 19:6", "Isa\u00edas 37:23", "Salmos 74:10"],
   },
-  {
+{
     id: "838",
     hebrew: "עָוַל",
     transliteration: "aval",
@@ -9218,7 +9219,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Aval representa injustiça e perversidade. Está ligado à violação da justiça. Também simboliza corrupção moral. Reflete desvio ético.",
     references: ["J\u00f3 34:12", "Salmos 92:15", "Sofonias 3:5"],
   },
-  {
+{
     id: "839",
     hebrew: "סָטָה",
     transliteration: "satah",
@@ -9229,7 +9230,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Satah significa desviar-se do caminho. Representa abandono da direção certa. Também simboliza erro espiritual. Está ligado à perda de alinhamento com Deus.",
     references: ["N\u00fameros 5:12", "Prov\u00e9rbios 4:27", "Salmos 119:102"],
   },
-  {
+{
     id: "840",
     hebrew: "כָּחַשׁ",
     transliteration: "kachash",
@@ -9240,7 +9241,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Kachash significa negar ou mentir. Representa rejeição da verdade. Também simboliza falsidade consciente. Está ligado à corrupção moral.",
     references: ["Lev\u00edtico 6:2", "Os\u00e9ias 4:2", "Salmos 78:36"],
   },
-  {
+{
     id: "841",
     hebrew: "רָמָה",
     transliteration: "ramah",
@@ -9251,7 +9252,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ramah significa enganar ou trapacear. Representa desonestidade. Também simboliza manipulação. Está ligado à quebra de confiança.",
     references: ["G\u00eanesis 29:25", "Jeremias 9:8", "Salmos 52:2"],
   },
-  {
+{
     id: "842",
     hebrew: "חָמַד",
     transliteration: "chamad",
@@ -9262,7 +9263,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chamad significa cobiçar. Representa desejo desordenado. Também simboliza insatisfação. Está ligado à raiz de muitos pecados.",
     references: ["\u00caxodo 20:17", "Miqu\u00e9ias 2:2", "Josu\u00e9 7:21"],
   },
-  {
+{
     id: "843",
     hebrew: "שָׂנֵא",
     transliteration: "sane",
@@ -9273,7 +9274,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Sane significa odiar. Representa rejeição profunda. Também simboliza falta de amor. Está ligado à destruição de relacionamentos.",
     references: ["Lev\u00edtico 19:17", "Prov\u00e9rbios 10:12", "1 Jo\u00e3o 3:15"],
   },
-  {
+{
     id: "844",
     hebrew: "נָקַם",
     transliteration: "naqam",
@@ -9284,7 +9285,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Naqam significa vingar-se. Representa justiça pessoal fora do controle de Deus. Também simboliza ira. Está ligado à falta de perdão.",
     references: ["Lev\u00edtico 19:18", "Deuteron\u00f4mio 32:35", "Prov\u00e9rbios 20:22"],
   },
-  {
+{
     id: "845",
     hebrew: "רָגַז",
     transliteration: "ragaz",
@@ -9295,7 +9296,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ragaz indica ira intensa. Representa descontrole emocional. Também simboliza reação impulsiva. Está ligado a conflitos.",
     references: ["Salmos 4:4", "Prov\u00e9rbios 29:22", "Eclesiastes 7:9"],
   },
-  {
+{
     id: "846",
     hebrew: "עָצַל",
     transliteration: "atsal",
@@ -9306,7 +9307,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Atsal representa preguiça. Indica negligência. Também simboliza falta de responsabilidade. Está ligado ao desperdício de potencial.",
     references: ["Prov\u00e9rbios 6:9", "Prov\u00e9rbios 10:4", "Prov\u00e9rbios 13:4"],
   },
-  {
+{
     id: "847",
     hebrew: "מָרַד",
     transliteration: "marad",
@@ -9317,7 +9318,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Marad significa rebelar-se. Representa oposição direta. Também simboliza rejeição de liderança. Está ligado à insubmissão.",
     references: ["2 Reis 18:7", "Neemias 9:26", "Daniel 9:9"],
   },
-  {
+{
     id: "848",
     hebrew: "רָשַׁע",
     transliteration: "rasha",
@@ -9328,7 +9329,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Rasha significa agir de forma ímpia. Representa prática contínua do mal. Também simboliza rejeição da justiça. Está ligado à corrupção moral.",
     references: ["Isa\u00edas 48:22", "Salmos 1:6", "Eclesiastes 8:12"],
   },
-  {
+{
     id: "849",
     hebrew: "דָּכָא",
     transliteration: "daka",
@@ -9339,7 +9340,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Daka representa quebrantamento interior. Indica humildade diante de Deus. Também simboliza arrependimento sincero. Está ligado à rendição espiritual.",
     references: ["Salmos 34:18", "Salmos 51:17", "Isa\u00edas 57:15"],
   },
-  {
+{
     id: "850",
     hebrew: "בָּכָה",
     transliteration: "bakah",
@@ -9350,7 +9351,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Bakah significa chorar. Representa tristeza genuína. Também simboliza dor pelo erro. Está ligado ao arrependimento sincero.",
     references: ["Joel 2:12", "2 Reis 22:19", "Salmos 6:6"],
   },
-  {
+{
     id: "851",
     hebrew: "קָרַע",
     transliteration: "qara",
@@ -9361,7 +9362,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Qara significa rasgar vestes. Representa tristeza profunda. Também simboliza reconhecimento público do erro. Está ligado ao arrependimento visível.",
     references: ["Joel 2:13", "2 Reis 22:11", "G\u00eanesis 37:34"],
   },
-  {
+{
     id: "852",
     hebrew: "חָרַט",
     transliteration: "charat",
@@ -9372,7 +9373,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Charat representa remorso ou tristeza. Está ligado à consciência do erro. Também simboliza dor interior. Pode levar ao arrependimento verdadeiro.",
     references: ["1 Samuel 24:5", "2 Samuel 24:10", "Jeremias 31:19"],
   },
-  {
+{
     id: "853",
     hebrew: "עָנָה",
     transliteration: "anah",
@@ -9383,7 +9384,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Anah significa se afligir. Representa dor espiritual. Também simboliza humildade. Está ligado à busca por restauração.",
     references: ["Lev\u00edtico 16:29", "Salmos 35:13", "Esdras 8:21"],
   },
-  {
+{
     id: "854",
     hebrew: "סוּר",
     transliteration: "sur",
@@ -9394,7 +9395,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Sur significa afastar-se. Representa abandono do erro. Também simboliza mudança prática. Está ligado à santificação.",
     references: ["Prov\u00e9rbios 3:7", "J\u00f3 1:1", "Salmos 34:14"],
   },
-  {
+{
     id: "855",
     hebrew: "חָדַל",
     transliteration: "chadal",
@@ -9405,7 +9406,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chadal significa parar ou cessar. Representa abandono do pecado. Também simboliza decisão firme. Está ligado à mudança de comportamento.",
     references: ["Isa\u00edas 1:16", "Salmos 37:8", "Prov\u00e9rbios 23:4"],
   },
-  {
+{
     id: "856",
     hebrew: "שָׁפֵל",
     transliteration: "shafel",
@@ -9416,7 +9417,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Shafel significa se tornar humilde. Representa reconhecimento da própria limitação. Também simboliza submissão. Está ligado ao coração arrependido.",
     references: ["Isa\u00edas 2:11", "Salmos 138:6", "Prov\u00e9rbios 29:23"],
   },
-  {
+{
     id: "857",
     hebrew: "כָּפַף",
     transliteration: "kafaf",
@@ -9427,7 +9428,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Kafaf significa curvar-se. Representa rendição diante de Deus. Também simboliza reverência. Está ligado à atitude de arrependimento.",
     references: ["Salmos 38:6", "Isa\u00edas 58:5", "Miqu\u00e9ias 6:6"],
   },
-  {
+{
     id: "858",
     hebrew: "חָזַר",
     transliteration: "chazar",
@@ -9438,7 +9439,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chazar indica retorno. Representa mudança de direção. Também simboliza restauração. Está ligado ao arrependimento prático.",
     references: ["Os\u00e9ias 6:1", "Jeremias 24:7", "Isa\u00edas 19:22"],
   },
-  {
+{
     id: "859",
     hebrew: "צָם",
     transliteration: "tsam",
@@ -9449,7 +9450,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tsam significa jejuar. Representa busca por Deus. Também simboliza arrependimento sincero. Está ligado à consagração espiritual.",
     references: ["Joel 2:12", "Jonas 3:5", "Esdras 8:23"],
   },
-  {
+{
     id: "860",
     hebrew: "קָדַר",
     transliteration: "qadar",
@@ -9460,7 +9461,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Qadar indica luto interior. Representa tristeza espiritual. Também simboliza dor pelo pecado. Está ligado ao arrependimento genuíno.",
     references: ["Salmos 38:6", "J\u00f3 30:28", "Miqu\u00e9ias 3:6"],
   },
-  {
+{
     id: "861",
     hebrew: "עָזַב",
     transliteration: "azav",
@@ -9471,7 +9472,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Azav significa abandonar. Representa decisão de mudança. Também simboliza separação do erro. Está ligado ao arrependimento verdadeiro.",
     references: ["Prov\u00e9rbios 28:13", "Isa\u00edas 55:7", "2 Cr\u00f4nicas 7:14"],
   },
-  {
+{
     id: "862",
     hebrew: "אָנַח",
     transliteration: "anach",
@@ -9482,7 +9483,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Anach significa gemer profundamente. Representa sofrimento interno pelo pecado. Também simboliza dor espiritual sincera. Está ligado ao arrependimento verdadeiro.",
     references: ["Ezequiel 9:4", "Salmos 38:9", "J\u00f3 23:2"],
   },
-  {
+{
     id: "863",
     hebrew: "כָּאָב",
     transliteration: "kaav",
@@ -9493,7 +9494,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Kaav significa sentir dor. Representa sofrimento causado pelo pecado. Também simboliza consciência espiritual. Está ligado ao arrependimento sincero.",
     references: ["Jeremias 15:18", "Salmos 69:29", "J\u00f3 14:22"],
   },
-  {
+{
     id: "864",
     hebrew: "דָּאַג",
     transliteration: "daag",
@@ -9504,7 +9505,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Daag indica preocupação profunda. Representa inquietação espiritual. Também simboliza temor das consequências. Está ligado à reflexão interior.",
     references: ["Jeremias 17:8", "1 Samuel 9:5", "Ezequiel 4:16"],
   },
-  {
+{
     id: "865",
     hebrew: "בָּחַן",
     transliteration: "bachan",
@@ -9515,7 +9516,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Bachan significa examinar. Representa avaliação interior. Também simboliza busca por mudança. Está ligado ao crescimento espiritual.",
     references: ["Salmos 26:2", "Jeremias 17:10", "Salmos 139:23"],
   },
-  {
+{
     id: "866",
     hebrew: "נָכָה",
     transliteration: "nakah",
@@ -9526,7 +9527,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Nakah pode indicar ferida interior. Representa convicção espiritual. Também simboliza consciência do pecado. Está ligado ao arrependimento profundo.",
     references: ["2 Samuel 24:10", "1 Samuel 24:5", "Salmos 109:16"],
   },
-  {
+{
     id: "867",
     hebrew: "חָשַׂף",
     transliteration: "chasaf",
@@ -9537,7 +9538,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chasaf significa expor. Representa revelação do erro. Também simboliza transparência. Está ligado à libertação espiritual.",
     references: ["Isa\u00edas 47:3", "Lamenta\u00e7\u00f5es 4:22", "Salmos 90:8"],
   },
-  {
+{
     id: "868",
     hebrew: "שָׁנָא",
     transliteration: "shana",
@@ -9548,7 +9549,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Shana significa mudar. Representa transformação interior. Também simboliza nova direção. Está ligado à renovação espiritual.",
     references: ["1 Samuel 10:6", "Salmos 102:27", "Malaquias 3:6"],
   },
-  {
+{
     id: "869",
     hebrew: "מָחָה",
     transliteration: "machah",
@@ -9559,7 +9560,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Machah significa apagar completamente. Representa remoção total do erro. Também simboliza esquecimento divino. Está ligado à restauração plena.",
     references: ["Isa\u00edas 43:25", "Salmos 51:1", "Colossenses 2:14"],
   },
-  {
+{
     id: "870",
     hebrew: "עָבַר",
     transliteration: "avar",
@@ -9570,7 +9571,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Avar significa passar adiante. Representa Deus ignorando o pecado. Também simboliza misericórdia. Está ligado ao perdão gracioso.",
     references: ["Miqu\u00e9ias 7:18", "Prov\u00e9rbios 19:11", "\u00caxodo 12:13"],
   },
-  {
+{
     id: "871",
     hebrew: "שָׁבַת",
     transliteration: "shavat",
@@ -9581,7 +9582,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Shavat significa cessar. Representa fim da condenação. Também simboliza descanso espiritual. Está ligado ao alívio do perdão.",
     references: ["Isa\u00edas 14:3", "Lamenta\u00e7\u00f5es 5:15", "Salmos 85:4"],
   },
-  {
+{
     id: "872",
     hebrew: "חָשַׁךְ",
     transliteration: "chashak",
@@ -9592,7 +9593,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chashak pode indicar retenção ou não imputação. Representa Deus não contabilizando o pecado. Também simboliza graça. Está ligado à justificação.",
     references: ["Salmos 32:2", "Isa\u00edas 53:11", "2 Samuel 19:19"],
   },
-  {
+{
     id: "873",
     hebrew: "שָׁקַט",
     transliteration: "shaqat",
@@ -9603,7 +9604,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Shaqat significa ficar tranquilo. Representa paz interior. Também simboliza descanso espiritual. Está ligado ao alívio após o perdão.",
     references: ["Isa\u00edas 14:7", "Ju\u00edzes 3:11", "Salmos 107:30"],
   },
-  {
+{
     id: "874",
     hebrew: "נָחַל",
     transliteration: "nachal",
@@ -9614,7 +9615,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Nachal significa herdar. Representa restauração do relacionamento. Também simboliza aceitação divina. Está ligado ao perdão completo.",
     references: ["Salmos 37:9", "Isa\u00edas 57:13", "Deuteron\u00f4mio 4:21"],
   },
-  {
+{
     id: "875",
     hebrew: "עָדַן",
     transliteration: "adan",
@@ -9625,7 +9626,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Adan significa desfrutar. Representa alegria após perdão. Também simboliza prazer espiritual. Está ligado à restauração emocional.",
     references: ["Salmos 37:4", "Isa\u00edas 55:2", "Neemias 8:10"],
   },
-  {
+{
     id: "876",
     hebrew: "נָשַׁק",
     transliteration: "nashaq",
@@ -9636,7 +9637,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Nashaq significa beijar. Representa reconciliação. Também simboliza aceitação. Está ligado ao relacionamento restaurado.",
     references: ["G\u00eanesis 33:4", "Salmos 2:12", "1 Samuel 20:41"],
   },
-  {
+{
     id: "877",
     hebrew: "רָצָה",
     transliteration: "ratsah",
@@ -9647,7 +9648,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ratsah significa ser aceito. Representa reconciliação com Deus. Também simboliza favor divino. Está ligado ao perdão que restaura o relacionamento.",
     references: ["Lev\u00edtico 1:4", "Isa\u00edas 40:2", "Salmos 51:19"],
   },
-  {
+{
     id: "878",
     hebrew: "חָפַר",
     transliteration: "chafar",
@@ -9658,7 +9659,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chafar pode indicar vergonha removida. Representa restauração da dignidade. Também simboliza perdão que cobre o passado. Está ligado à renovação emocional.",
     references: ["Salmos 69:6", "Isa\u00edas 54:4", "Joel 2:26"],
   },
-  {
+{
     id: "879",
     hebrew: "שָׂאֵת",
     transliteration: "sa'et",
@@ -9669,7 +9670,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Sa'et significa elevação. Representa levantar-se após o erro. Também simboliza restauração espiritual. Está ligado ao perdão que reergue.",
     references: ["G\u00eanesis 4:7", "J\u00f3 11:15", "Salmos 3:3"],
   },
-  {
+{
     id: "880",
     hebrew: "טוֹב",
     transliteration: "tov",
@@ -9680,7 +9681,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tov significa bom. Representa caráter bondoso de Deus. Também simboliza graça. Está ligado ao perdão como expressão de amor.",
     references: ["Salmos 100:5", "Salmos 34:8", "Naum 1:7"],
   },
-  {
+{
     id: "881",
     hebrew: "יָקַר",
     transliteration: "yaqar",
@@ -9691,7 +9692,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Yaqar significa precioso. Representa valor restaurado. Também simboliza importância diante de Deus. Está ligado ao perdão que redefine identidade.",
     references: ["Salmos 116:15", "Isa\u00edas 43:4", "1 Samuel 26:21"],
   },
-  {
+{
     id: "882",
     hebrew: "פָּלָא",
     transliteration: "pala",
@@ -9702,7 +9703,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Pala significa algo extraordinário. Representa o milagre do perdão. Também simboliza ação divina. Está ligado à graça surpreendente.",
     references: ["Salmos 77:14", "Isa\u00edas 9:6", "Ju\u00edzes 13:18"],
   },
-  {
+{
     id: "883",
     hebrew: "בֵּית שֶׁמֶשׁ",
     transliteration: "Beit Shemesh",
@@ -9713,7 +9714,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Bete-Semes foi onde a arca retornou dos filisteus. Representa reverência à presença de Deus. Também simboliza julgamento quando há desrespeito ao sagrado.",
     references: ["1 Samuel 6:12", "Josu\u00e9 15:10", "2 Reis 14:11"],
   },
-  {
+{
     id: "884",
     hebrew: "עֲנָתוֹת",
     transliteration: "Anatot",
@@ -9724,7 +9725,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Anatote foi a cidade natal de Jeremias. Representa chamado profético. Também simboliza fidelidade mesmo em rejeição.",
     references: ["Jeremias 1:1", "Jeremias 11:21", "Neemias 11:32"],
   },
-  {
+{
     id: "885",
     hebrew: "תִּפְסַח",
     transliteration: "Tifsach",
@@ -9735,7 +9736,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tifsá marcou fronteiras do reino. Representa expansão. Também simboliza autoridade e domínio estabelecido.",
     references: ["1 Reis 4:24", "2 Reis 15:16", "Josu\u00e9 13:5"],
   },
-  {
+{
     id: "886",
     hebrew: "סְלִיחָה",
     transliteration: "selichah",
@@ -9746,7 +9747,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Selichah representa o perdão concedido por Deus. Está ligado à misericórdia divina e à restauração do relacionamento com Ele.",
     references: ["Neemias 9:17", "Daniel 9:9", "Salmos 130:4"],
   },
-  {
+{
     id: "887",
     hebrew: "כִּפֻּר",
     transliteration: "kippur",
@@ -9757,7 +9758,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Kippur representa a expiação. Indica que o pecado foi coberto diante de Deus. Está ligado ao perdão sacrificial.",
     references: ["Lev\u00edtico 16:30", "Lev\u00edtico 23:27", "N\u00fameros 29:7"],
   },
-  {
+{
     id: "888",
     hebrew: "רַחֲמִים",
     transliteration: "rachamim",
@@ -9768,7 +9769,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Rachamim expressa misericórdia intensa. Está ligado ao perdão baseado na compaixão de Deus.",
     references: ["Lamenta\u00e7\u00f5es 3:22", "Isa\u00edas 63:7", "Salmos 103:4"],
   },
-  {
+{
     id: "889",
     hebrew: "טָהֳרָה",
     transliteration: "tohorah",
@@ -9779,7 +9780,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tohorah representa purificação. Indica que o pecado foi removido e a pessoa está limpa diante de Deus.",
     references: ["Salmos 51:7", "Lev\u00edtico 12:4", "Ezequiel 36:25"],
   },
-  {
+{
     id: "890",
     hebrew: "בַּעַל פְּרָצִים",
     transliteration: "Baal Peratsim",
@@ -9790,7 +9791,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Baal-Perazim foi onde Davi venceu seus inimigos. Representa Deus rompendo barreiras. Também simboliza vitória sobrenatural.",
     references: ["2 Samuel 5:20", "1 Cr\u00f4nicas 14:11", "Isa\u00edas 28:21"],
   },
-  {
+{
     id: "891",
     hebrew: "חֲצֵרֹת",
     transliteration: "Chatserot",
@@ -9801,7 +9802,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Hazerote foi uma estação no deserto. Representa jornada espiritual. Também simboliza aprendizado durante o caminho.",
     references: ["N\u00fameros 11:35", "N\u00fameros 12:16", "Deuteron\u00f4mio 1:1"],
   },
-  {
+{
     id: "892",
     hebrew: "יִזְרְעֶאל",
     transliteration: "Yizreel",
@@ -9812,7 +9813,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jezreel foi um local de conflitos e decisões importantes. Representa julgamento e colheita espiritual. Também simboliza consequência das ações.",
     references: ["1 Reis 21:1", "Os\u00e9ias 1:5", "2 Reis 9:30"],
   },
-  {
+{
     id: "893",
     hebrew: "עֵין מִשְׁפָּט",
     transliteration: "En Mishpat",
@@ -9823,7 +9824,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "En-Mispate era associado a julgamento. Representa justiça divina. Também simboliza avaliação espiritual.",
     references: ["G\u00eanesis 14:7", "N\u00fameros 20:13", "Deuteron\u00f4mio 33:21"],
   },
-  {
+{
     id: "894",
     hebrew: "פִּתֹם",
     transliteration: "Pitom",
@@ -9834,7 +9835,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Pitom foi construída pelos israelitas como escravos. Representa opressão. Também simboliza sofrimento antes da libertação.",
     references: ["\u00caxodo 1:11", "\u00caxodo 12:37", "G\u00eanesis 47:11"],
   },
-  {
+{
     id: "895",
     hebrew: "רִתְמָה",
     transliteration: "Ritmah",
@@ -9845,7 +9846,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Ritmá foi uma das paradas de Israel. Representa momentos de pausa. Também simboliza dependência de Deus na jornada.",
     references: ["N\u00fameros 33:18", "N\u00fameros 33:19", "Deuteron\u00f4mio 1:46"],
   },
-  {
+{
     id: "896",
     hebrew: "עַלְמוֹן דִּבְלָתָיְמָה",
     transliteration: "Almon Diblataimah",
@@ -9856,7 +9857,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Almom-Diblataimá foi uma estação no deserto. Representa transição. Também simboliza etapas ocultas da jornada espiritual.",
     references: ["N\u00fameros 33:46", "N\u00fameros 33:47", "Deuteron\u00f4mio 10:7"],
   },
-  {
+{
     id: "897",
     hebrew: "יָטְבָתָה",
     transliteration: "Yotvatah",
@@ -9867,7 +9868,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Jotbatá era conhecida por suas águas. Representa provisão em meio ao deserto. Também simboliza refrigério espiritual.",
     references: ["Deuteron\u00f4mio 10:7", "N\u00fameros 33:33", "N\u00fameros 33:34"],
   },
-  {
+{
     id: "898",
     hebrew: "חֹר הַגִּדְגָּד",
     transliteration: "Hor Hagidgad",
@@ -9878,7 +9879,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Hor-Hagidgade foi uma estação na jornada de Israel. Representa processos difíceis. Também simboliza momentos de refinamento espiritual.",
     references: ["N\u00fameros 33:32", "Deuteron\u00f4mio 10:7", "N\u00fameros 33:31"],
   },
-  {
+{
     id: "899",
     hebrew: "מֹסֵרָה",
     transliteration: "Moserah",
@@ -9889,7 +9890,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Moserá está associada à morte de Arão. Representa transição de liderança. Também simboliza disciplina divina.",
     references: ["Deuteron\u00f4mio 10:6", "N\u00fameros 33:30", "N\u00fameros 33:31"],
   },
-  {
+{
     id: "900",
     hebrew: "מִתְקָה",
     transliteration: "Mitqah",
@@ -9900,7 +9901,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Mitca foi uma estação de Israel. Representa momentos de alívio. Também simboliza pequenas bênçãos durante a jornada.",
     references: ["N\u00fameros 33:28", "N\u00fameros 33:29", "N\u00fameros 33:27"],
   },
-  {
+{
     id: "901",
     hebrew: "תַּחַת",
     transliteration: "Tachat",
@@ -9911,7 +9912,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Taate aparece como estação no deserto. Representa lugares baixos. Também simboliza humildade no processo espiritual.",
     references: ["N\u00fameros 33:26", "N\u00fameros 33:27", "N\u00fameros 33:25"],
   },
-  {
+{
     id: "902",
     hebrew: "חֲשְׁמֹנָה",
     transliteration: "Hashmonah",
@@ -9922,7 +9923,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Hashmoná foi uma das estações de Israel. Representa esperança. Também simboliza provisão mesmo em ambientes difíceis.",
     references: ["N\u00fameros 33:29", "N\u00fameros 33:30", "N\u00fameros 33:28"],
   },
-  {
+{
     id: "903",
     hebrew: "מְצוּקָה",
     transliteration: "metsuqah",
@@ -9933,7 +9934,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Metsuqah descreve um estado de extrema aflição e pressão emocional. É usada em contextos de sofrimento profundo, onde a pessoa se sente cercada e sem saída. Frequentemente aparece ligada ao clamor por socorro divino. Também revela momentos em que a dependência de Deus se torna essencial.",
     references: ["Salmos 119:143", "Sofonias 1:15"],
   },
-  {
+{
     id: "904",
     hebrew: "מְרֹרָה",
     transliteration: "merorah",
@@ -9944,7 +9945,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Merorah expressa um sentimento de dor interior intensa e prolongada. Está associada a experiências difíceis que marcam profundamente a alma. Pode surgir de perdas, frustrações ou sofrimento contínuo. A Bíblia mostra que, quando não tratada, pode afetar a vida espiritual.",
     references: ["Rute 1:20", "\u00caxodo 1:14"],
   },
-  {
+{
     id: "905",
     hebrew: "שְׁמָמָה",
     transliteration: "shemamah",
@@ -9955,7 +9956,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Shemamah descreve devastação, abandono e vazio profundo. É usada tanto para cidades destruídas quanto para estados emocionais. Representa momentos de solidão intensa e ruptura. Também aponta para consequências de juízo ou afastamento.",
     references: ["Isa\u00edas 54:1", "Jeremias 4:27"],
   },
-  {
+{
     id: "906",
     hebrew: "תְּחִנָּה",
     transliteration: "techinnah",
@@ -9966,7 +9967,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Techinnah refere-se a um pedido intenso e humilde dirigido a Deus. Envolve dependência e reconhecimento da necessidade divina. É uma forma de oração marcada pela urgência e sinceridade. Frequentemente aparece em contextos de clamor.",
     references: ["1 Reis 8:28", "Salmos 6:9"],
   },
-  {
+{
     id: "907",
     hebrew: "חָבַר",
     transliteration: "chavar",
@@ -9977,7 +9978,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chavar significa juntar-se ou associar-se. Pode indicar união entre pessoas ou ligação espiritual. Representa relacionamento e conexão. Também pode envolver alianças ou vínculos fortes.",
     references: ["Salmos 119:63", "Prov\u00e9rbios 28:24"],
   },
-  {
+{
     id: "908",
     hebrew: "יָגָה",
     transliteration: "yagah",
@@ -9988,7 +9989,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Yagah descreve um estado de sofrimento intenso e aflição emocional. Está ligado a momentos de dor profunda e desgaste interior. Frequentemente aparece em contextos de lamentação e angústia. Também reflete a fragilidade humana diante das adversidades.",
     references: ["Lamenta\u00e7\u00f5es 1:12", "Lamenta\u00e7\u00f5es 3:33"],
   },
-  {
+{
     id: "909",
     hebrew: "אָמַץ",
     transliteration: "amats",
@@ -9999,7 +10000,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Amats significa ser forte e corajoso. Está associado à determinação diante de dificuldades. Representa firmeza de espírito. Também aparece em encorajamentos divinos.",
     references: ["Josu\u00e9 1:6", "Salmos 27:14"],
   },
-  {
+{
     id: "910",
     hebrew: "נָטַע",
     transliteration: "nata",
@@ -10010,7 +10011,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Nata significa plantar ou estabelecer. Representa início de crescimento e desenvolvimento. Está ligado a processos contínuos. Também indica cuidado e propósito.",
     references: ["Salmos 1:3", "Jeremias 1:10"],
   },
-  {
+{
     id: "911",
     hebrew: "מָשַׁל",
     transliteration: "mashal",
@@ -10021,7 +10022,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Mashal significa governar ou exercer domínio. Refere-se à autoridade e liderança. Quando aplicado a Deus, indica soberania absoluta. Também pode descrever domínio humano delegado.",
     references: ["G\u00eanesis 1:18", "Salmos 103:19"],
   },
-  {
+{
     id: "912",
     hebrew: "חֶרְפָּה",
     transliteration: "cherpah",
@@ -10032,7 +10033,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Cherpah descreve um estado de vergonha pública ou desonra profunda. Está ligada à humilhação e exposição diante dos outros. Frequentemente aparece em contextos de rejeição e sofrimento emocional. Também pode ser removida por ação restauradora de Deus.",
     references: ["Isa\u00edas 54:4", "Salmos 69:19"],
   },
-  {
+{
     id: "913",
     hebrew: "דְּרוֹר",
     transliteration: "deror",
@@ -10043,7 +10044,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Deror representa liberdade ou libertação. Está associado ao livramento de opressão e restauração de direitos. Aparece em contextos de libertação divina. Também carrega a ideia de recomeço e restauração.",
     references: ["Lev\u00edtico 25:10", "Isa\u00edas 61:1"],
   },
-  {
+{
     id: "914",
     hebrew: "מַכְאוֹב",
     transliteration: "mak'ov",
@@ -10054,7 +10055,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Mak'ov descreve dor física ou emocional profunda. Está ligado a sofrimento contínuo e aflição. Frequentemente aparece em contextos de enfermidade ou tristeza intensa. Também pode refletir sofrimento interior.",
     references: ["Isa\u00edas 53:3", "Jeremias 45:3"],
   },
-  {
+{
     id: "915",
     hebrew: "תִּקְוָה",
     transliteration: "tiqvah",
@@ -10065,7 +10066,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tiqvah significa esperança e expectativa positiva. Está ligada à confiança no futuro. Representa algo firme em meio à incerteza. Também é associada à fidelidade de Deus.",
     references: ["Jeremias 29:11", "Prov\u00e9rbios 23:18"],
   },
-  {
+{
     id: "916",
     hebrew: "שַׁלְוָה",
     transliteration: "shalvah",
@@ -10076,7 +10077,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Shalvah indica paz e prosperidade tranquila. Está ligada à ausência de conflito. Pode representar segurança duradoura. Também aparece em contextos de conforto.",
     references: ["Salmos 122:7", "J\u00f3 16:12"],
   },
-  {
+{
     id: "917",
     hebrew: "קֶצֶף",
     transliteration: "qetsef",
@@ -10087,7 +10088,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Qetsef representa indignação ou ira forte. Está ligado a reações emocionais intensas. Pode ser associado ao juízo divino. Também reflete resposta a injustiças.",
     references: ["2 Cr\u00f4nicas 28:13", "Isa\u00edas 34:2"],
   },
-  {
+{
     id: "918",
     hebrew: "תַּרְדֵּמָה",
     transliteration: "tardemah",
@@ -10098,7 +10099,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tardemah descreve sono profundo ou estado de inconsciência. Está ligado a intervenção divina em alguns contextos. Pode representar pausa total da atividade. Também aparece em momentos de revelação.",
     references: ["G\u00eanesis 2:21", "1 Samuel 26:12"],
   },
-  {
+{
     id: "919",
     hebrew: "תּוֹכֵחָה",
     transliteration: "tokhechah",
@@ -10109,7 +10110,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tokhechah significa repreensão ou correção. Está ligada ao ensino e disciplina. Representa ajuste necessário para crescimento. Também indica cuidado através da correção.",
     references: ["Prov\u00e9rbios 3:11", "Prov\u00e9rbios 15:31"],
   },
-  {
+{
     id: "920",
     hebrew: "שִׁבְרָה",
     transliteration: "shivrah",
@@ -10120,7 +10121,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Shivrah significa quebra ou destruição. Está ligada a momentos de perda ou colapso. Pode ser física ou emocional. Também reflete situações de ruptura profunda.",
     references: ["Jeremias 6:14", "Salmos 60:2"],
   },
-  {
+{
     id: "921",
     hebrew: "תִּפְאֶרֶת",
     transliteration: "tiferet",
@@ -10131,7 +10132,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Tiferet representa beleza, honra e glória. Está ligada à majestade e valor. Pode indicar algo digno de admiração. Também reflete a grandeza de Deus.",
     references: ["Isa\u00edas 28:5", "Prov\u00e9rbios 20:29"],
   },
-  {
+{
     id: "922",
     hebrew: "תַּעֲנוּג",
     transliteration: "taanug",
@@ -10142,7 +10143,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Taanug descreve prazer ou deleite intenso. Está ligado a experiências que trazem alegria. Pode indicar satisfação emocional profunda. Também aparece em contextos de bênção.",
     references: ["Salmos 36:8", "Prov\u00e9rbios 19:10"],
   },
-  {
+{
     id: "923",
     hebrew: "מַחְסוֹר",
     transliteration: "machsor",
@@ -10153,7 +10154,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Machsor representa carência ou necessidade. Está ligado à falta de recursos ou provisão. Pode indicar vulnerabilidade e dependência. Também aparece em contextos de pobreza.",
     references: ["Prov\u00e9rbios 11:24", "Deuteron\u00f4mio 15:8"],
   },
-  {
+{
     id: "924",
     hebrew: "מְשׁוּבָה",
     transliteration: "meshubah",
@@ -10164,7 +10165,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Meshubah representa apostasia ou desvio espiritual. Está ligada ao afastamento de Deus. Pode indicar retrocesso na fé. Também aparece em contextos de correção.",
     references: ["Jeremias 3:22", "Os\u00e9ias 14:4"],
   },
-  {
+{
     id: "925",
     hebrew: "לֵב",
     transliteration: "lev",
@@ -10175,7 +10176,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Lev significa coração. No hebraico, representa o centro das emoções, pensamentos e decisões. Está ligado à intenção e caráter. Também é o lugar da relação com Deus.",
     references: ["Prov\u00e9rbios 4:23", "Deuteron\u00f4mio 6:5"],
   },
-  {
+{
     id: "926",
     hebrew: "קָרָא",
     transliteration: "qara",
@@ -10186,7 +10187,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Qara significa chamar, proclamar ou invocar. Está ligado à comunicação e resposta. Pode indicar chamar pelo nome ou clamar a Deus. Também representa declaração pública.",
     references: ["G\u00eanesis 1:5", "Joel 2:32"],
   },
-  {
+{
     id: "927",
     hebrew: "בִּינָה",
     transliteration: "binah",
@@ -10197,7 +10198,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Binah significa entendimento ou discernimento. Está ligado à capacidade de analisar e compreender. Trabalha junto com a sabedoria. Também é visto como um dom espiritual.",
     references: ["Prov\u00e9rbios 2:3", "1 Reis 3:9"],
   },
-  {
+{
     id: "928",
     hebrew: "דַּעַת",
     transliteration: "daat",
@@ -10208,7 +10209,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Daat representa conhecimento. Pode ser intelectual ou relacional. No contexto bíblico, envolve conhecer a Deus. Também está ligado à verdade e discernimento.",
     references: ["Prov\u00e9rbios 1:7", "Os\u00e9ias 4:6"],
   },
-  {
+{
     id: "929",
     hebrew: "גָּמַל",
     transliteration: "gamal",
@@ -10219,7 +10220,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Gamal significa recompensar ou tratar alguém de certa forma. Pode ser positivo ou negativo. Está ligado à ideia de retorno de ações. Também aparece em contextos de justiça divina.",
     references: ["Salmos 13:6", "Salmos 103:10"],
   },
-  {
+{
     id: "930",
     hebrew: "בָּקַשׁ",
     transliteration: "baqash",
@@ -10230,7 +10231,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Baqash significa buscar ou procurar. Está ligado à iniciativa ativa. Pode indicar busca espiritual ou necessidade pessoal. Também envolve persistência.",
     references: ["Jeremias 29:13", "Salmos 27:8"],
   },
-  {
+{
     id: "931",
     hebrew: "עָבַד",
     transliteration: "avad",
@@ -10241,7 +10242,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Avad significa servir ou trabalhar. Está ligado à dedicação e esforço. Pode indicar serviço a Deus ou trabalho comum. Também envolve compromisso.",
     references: ["Êxodo 3:12", "Josué 24:15"],
   },
-  {
+{
     id: "932",
     hebrew: "רָחַב",
     transliteration: "rachab",
@@ -10252,7 +10253,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Rachab significa ampliar ou alargar. Está ligado a crescimento e liberdade. Pode indicar livramento de pressão. Também aparece em contextos de prosperidade.",
     references: ["Salmos 18:19", "Isaías 54:2"],
   },
-  {
+{
     id: "933",
     hebrew: "חָלַם",
     transliteration: "chalam",
@@ -10263,7 +10264,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Chalam significa sonhar. Está ligado a experiências noturnas. Pode indicar revelação divina. Também aparece em contextos de visões.",
     references: ["Gênesis 37:5", "Joel 2:28"],
   },
-  {
+{
     id: "934",
     hebrew: "מָלֵא",
     transliteration: "male",
@@ -10274,7 +10275,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Male significa encher ou preencher. Está ligado à completude. Pode indicar satisfação ou abundância. Também aparece em contextos divinos.",
     references: ["Gênesis 1:22", "Efésios 1:23"],
   },
-  {
+{
     id: "935",
     hebrew: "נָסָה",
     transliteration: "nasah",
@@ -10285,7 +10286,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Nasah significa testar ou provar. Está ligado à avaliação. Pode indicar provas divinas. Também envolve crescimento através de desafios.",
     references: ["Gênesis 22:1", "Êxodo 16:4"],
   },
-  {
+{
     id: "936",
     hebrew: "קָצַר",
     transliteration: "qatsar",
@@ -10296,7 +10297,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Qatsar significa encurtar ou limitar. Está ligado à redução. Pode indicar impaciência ou restrição. Também aparece em contextos emocionais.",
     references: ["Números 21:4", "Isaías 50:2"],
   },
-  {
+{
     id: "937",
     hebrew: "אִיּוּן",
     transliteration: "iyyun",
@@ -10307,7 +10308,7 @@ export const HEBREW_WORDS: HebrewWord[] = [{
     fullContent: "Iyyun refere-se à reflexão profunda e análise detalhada. Está ligado ao pensamento concentrado. Pode indicar estudo ou meditação. Também envolve compreensão mais elevada.",
     references: ["Salmos 119:15", "Provérbios 2:2"],
   },
-  {
+{
     id: "938",
     hebrew: "נָתַק",
     transliteration: "nataq",
@@ -10320,430 +10321,24 @@ export const HEBREW_WORDS: HebrewWord[] = [{
   }
 ];
 
-export const CATEGORIES = [
-  "Adoração",
-  "Aliança",
-  "Amor",
-  "Arrependimento",
-  "Criação",
-  "Diversos",
-  "Fé",
-  "Justiça",
+export const CATEGORIES: string[] = [
   "Nomes de Deus",
-  "Objetos",
-  "Oração",
-  "Pecado",
-  "Personagens Bíblicos",
-  "Profecia",
-  "Sabedoria",
+  "Adoração",
   "Salvação",
+  "Aliança",
+  "Profecia",
+  "Criação",
+  "Sabedoria",
+  "Justiça",
+  "Amor",
+  "Fé",
   "Santidade",
+  "Oração",
+  "Personagens Bíblicos",
   "Lugares",
-  {
-    id: "939",
-    hebrew: "גָּמָל",
-    transliteration: "Gamal",
-    translation: "Camelo",
-    strongNumber: "H1581",
-    category: "Animais",
-    shortDescription: "Animal usado para transporte no deserto.",
-    fullContent: "O camelo era essencial para viagens no deserto, devido à sua resistência e capacidade de armazenar água. Era amplamente utilizado por comerciantes e patriarcas. Também simboliza riqueza e mobilidade no contexto bíblico. Sua presença indica rotas comerciais e vida nômade.",
-    references: ["G\u00eanesis 24:10", "G\u00eanesis 30:43", "Ju\u00edzes 7:12"],
-  },
-  {
-    id: "940",
-    hebrew: "פַּר",
-    transliteration: "Par",
-    translation: "Touro",
-    strongNumber: "H6499",
-    category: "Animais",
-    shortDescription: "Animal forte usado em sacrifícios.",
-    fullContent: "O touro era um dos principais animais usados nos sacrifícios no sistema levítico. Representava força, valor e substituição no contexto da expiação. Também era símbolo de prosperidade agrícola. Seu uso sacrificial apontava para a necessidade de purificação diante de Deus.",
-    references: ["Lev\u00edtico 1:5", "\u00caxodo 29:1", "Salmos 50:13"],
-  },
-  {
-    id: "941",
-    hebrew: "אַיָּל",
-    transliteration: "Ayal",
-    translation: "Cervo",
-    strongNumber: "H354",
-    category: "Animais",
-    shortDescription: "Animal ágil e símbolo de desejo espiritual.",
-    fullContent: "O cervo é conhecido por sua agilidade e sede por água, sendo usado como símbolo espiritual. Em Salmos, representa a alma que anseia por Deus. Também aparece como animal limpo na alimentação. Sua imagem transmite sensibilidade e busca espiritual intensa.",
-    references: ["Salmos 42:1", "Deuteron\u00f4mio 14:5", "Prov\u00e9rbios 5:19"],
-  },
-  {
-    id: "942",
-    hebrew: "שׁוּעָל",
-    transliteration: "Shual",
-    translation: "Raposa",
-    strongNumber: "H7776",
-    category: "Animais",
-    shortDescription: "Animal astuto e destrutivo.",
-    fullContent: "A raposa é retratada como um animal astuto e destrutivo, especialmente em plantações. Em Cantares, simboliza pequenos problemas que causam grandes danos. Também aparece em contextos de desolação. Representa esperteza e perigo oculto.",
-    references: ["Cantares 2:15", "Ju\u00edzes 15:4", "Lamenta\u00e7\u00f5es 5:18"],
-  },
-  {
-    id: "943",
-    hebrew: "נֶשֶׁר",
-    transliteration: "Nesher",
-    translation: "Águia",
-    strongNumber: "H5404",
-    category: "Animais",
-    shortDescription: "Ave forte símbolo de poder e renovação.",
-    fullContent: "A águia simboliza força, proteção e renovação. Deus é comparado à águia ao cuidar de Israel. Também representa velocidade e julgamento. Sua imagem transmite autoridade e cuidado divino ao mesmo tempo.",
-    references: ["\u00caxodo 19:4", "Isa\u00edas 40:31", "Deuteron\u00f4mio 32:11"],
-  },
-  {
-    id: "944",
-    hebrew: "כֶּלֶב",
-    transliteration: "Kelev",
-    translation: "Cão",
-    strongNumber: "H3611",
-    category: "Animais",
-    shortDescription: "Animal associado à impureza em muitos contextos.",
-    fullContent: "Na cultura bíblica, o cão era frequentemente visto como impuro e desprezado. Diferente do conceito moderno, era associado a abandono e sujeira. Em alguns textos, simboliza pessoas indignas ou inimigos. Ainda assim, aparece em situações cotidianas.",
-    references: ["1 Samuel 17:43", "2 Reis 9:36", "Filipenses 3:2"],
-  },
-  {
-    id: "945",
-    hebrew: "דּוֹב",
-    transliteration: "Dov",
-    translation: "Urso",
-    strongNumber: "H1677",
-    category: "Animais",
-    shortDescription: "Animal feroz e perigoso.",
-    fullContent: "O urso representa força bruta e perigo. É usado como símbolo de julgamento e ameaça. Em algumas narrativas, demonstra a severidade do juízo divino. Sua imagem transmite medo e poder destrutivo.",
-    references: ["1 Samuel 17:34", "2 Reis 2:24", "Prov\u00e9rbios 28:15"],
-  },
-  {
-    id: "946",
-    hebrew: "צְבִי",
-    transliteration: "Tsevi",
-    translation: "Gazela",
-    strongNumber: "H6643",
-    category: "Animais",
-    shortDescription: "Animal veloz e gracioso.",
-    fullContent: "A gazela é símbolo de beleza, velocidade e graça. Frequentemente usada em poesia bíblica para descrever amor e delicadeza. Também era considerada animal limpo. Representa leveza e agilidade.",
-    references: ["Cantares 2:9", "Deuteron\u00f4mio 12:15", "2 Samuel 2:18"],
-  },
-  {
-    id: "947",
-    hebrew: "אַרְיֵה",
-    transliteration: "Aryeh",
-    translation: "Leão",
-    strongNumber: "H738",
-    category: "Animais",
-    shortDescription: "Animal forte símbolo de poder.",
-    fullContent: "O leão é frequentemente símbolo de força, autoridade e realeza. Também pode representar perigo e julgamento. Na Bíblia, é usado tanto para descrever inimigos quanto a tribo de Judá. Sua imagem transmite domínio e majestade.",
-    references: ["G\u00eanesis 49:9", "1 Pedro 5:8", "Prov\u00e9rbios 28:1"],
-  },
-  {
-    id: "948",
-    hebrew: "זְאֵב",
-    transliteration: "Zeev",
-    translation: "Lobo",
-    strongNumber: "H2061",
-    category: "Animais",
-    shortDescription: "Predador símbolo de destruição.",
-    fullContent: "O lobo é retratado como um animal feroz e destrutivo. Frequentemente simboliza líderes corruptos ou inimigos. Também aparece em contrastes proféticos de paz futura. Representa ameaça e violência.",
-    references: ["G\u00eanesis 49:27", "Ezequiel 22:27", "Isa\u00edas 11:6"],
-  },
-  {
-    id: "949",
-    hebrew: "חֲזִיר",
-    transliteration: "Chazir",
-    translation: "Porco",
-    strongNumber: "H2386",
-    category: "Animais",
-    shortDescription: "Animal considerado impuro.",
-    fullContent: "O porco era considerado impuro na lei mosaica. Era proibido para consumo e simbolizava impureza. Em textos proféticos, representa práticas abomináveis. Sua imagem está ligada à corrupção espiritual.",
-    references: ["Lev\u00edtico 11:7", "Isa\u00edas 65:4", "Isa\u00edas 66:17"],
-  },
-  {
-    id: "950",
-    hebrew: "שֶׂה",
-    transliteration: "Seh",
-    translation: "Cordeiro",
-    strongNumber: "H7716",
-    category: "Animais",
-    shortDescription: "Animal usado em sacrifícios.",
-    fullContent: "O cordeiro é central no sistema sacrificial. Representa inocência e substituição. Foi usado na Páscoa e aponta simbolicamente para redenção. Sua imagem é profundamente teológica.",
-    references: ["\u00caxodo 12:5", "Isa\u00edas 53:7", "1 Pedro 1:19"],
-  },
-  {
-    id: "951",
-    hebrew: "עֵז",
-    transliteration: "Ez",
-    translation: "Cabra",
-    strongNumber: "H5795",
-    category: "Animais",
-    shortDescription: "Animal comum em sacrifícios.",
-    fullContent: "A cabra era usada em sacrifícios e no ritual do bode emissário. Representa substituição e expiação. Também era importante na economia pastoral. Sua presença é frequente nas leis levíticas.",
-    references: ["Lev\u00edtico 16:10", "G\u00eanesis 27:9", "Prov\u00e9rbios 27:26"],
-  },
-  {
-    id: "952",
-    hebrew: "פַּרְדָּה",
-    transliteration: "Pardah",
-    translation: "Mula",
-    strongNumber: "H6505",
-    category: "Animais",
-    shortDescription: "Animal de carga híbrido.",
-    fullContent: "A mula era usada para transporte e montaria por pessoas importantes. Simboliza estabilidade e serviço. Foi utilizada por reis e líderes. Representa praticidade e resistência.",
-    references: ["2 Samuel 18:9", "1 Reis 1:33", "Zacarias 14:15"],
-  },
-  {
-    id: "953",
-    hebrew: "קִפּוֹד",
-    transliteration: "Qippod",
-    translation: "Porco-espinho / ouriço",
-    strongNumber: "H7090",
-    category: "Animais",
-    shortDescription: "Animal pequeno associado à ruína.",
-    fullContent: "Este animal aparece em profecias de desolação. Habita lugares abandonados. Simboliza destruição e abandono. Sua presença indica juízo sobre cidades.",
-    references: ["Isa\u00edas 14:23", "Sofonias 2:14"],
-  },
-  {
-    id: "954",
-    hebrew: "תַּנִּין",
-    transliteration: "Tannin",
-    translation: "Monstro marinho",
-    strongNumber: "H8577",
-    category: "Animais",
-    shortDescription: "Criatura grande das águas.",
-    fullContent: "Refere-se a grandes criaturas marinhas, possivelmente crocodilos ou seres simbólicos. Representa poder caótico. Também aparece em contextos de criação e juízo. Pode simbolizar forças contrárias a Deus.",
-    references: ["G\u00eanesis 1:21", "Ezequiel 29:3", "Salmos 74:13"],
-  },
-  {
-    id: "955",
-    hebrew: "יַעֲנָה",
-    transliteration: "Ya'anah",
-    translation: "Avestruz",
-    strongNumber: "H3284",
-    category: "Animais",
-    shortDescription: "Ave do deserto.",
-    fullContent: "A avestruz é associada a ambientes desolados. É usada simbolicamente para abandono e tristeza. Também aparece em descrições poéticas. Representa solidão e abandono.",
-    references: ["J\u00f3 39:13", "Isa\u00edas 13:21", "Miqu\u00e9ias 1:8"],
-  },
-  {
-    id: "956",
-    hebrew: "רְאֵם",
-    transliteration: "Reem",
-    translation: "Boi selvagem",
-    strongNumber: "H7214",
-    category: "Animais",
-    shortDescription: "Animal forte e indomável.",
-    fullContent: "O reem é descrito como um animal selvagem e poderoso. Provavelmente um tipo de boi extinto. Representa força indomável. É usado poeticamente para demonstrar poder.",
-    references: ["N\u00fameros 23:22", "J\u00f3 39:9", "Salmos 92:10"],
-  },
-  {
-    id: "957",
-    hebrew: "עֹרֵב",
-    transliteration: "Orev",
-    translation: "Corvo",
-    strongNumber: "H6158",
-    category: "Animais",
-    shortDescription: "Ave associada à provisão e isolamento.",
-    fullContent: "O corvo aparece como instrumento da provisão divina, como quando alimentou Elias. Também é visto como ave impura. Sua imagem pode representar solidão ou dependência de Deus. Demonstra que Deus pode usar qualquer meio para sustentar.",
-    references: ["1 Reis 17:4", "Lev\u00edtico 11:15", "J\u00f3 38:41"],
-  },
-  {
-    id: "958",
-    hebrew: "יוֹנָה",
-    transliteration: "Yonah",
-    translation: "Pomba",
-    strongNumber: "H3123",
-    category: "Animais",
-    shortDescription: "Ave símbolo de paz e pureza.",
-    fullContent: "A pomba simboliza paz, pureza e o Espírito de Deus. Foi usada por Noé para indicar o fim do dilúvio. Também aparece em linguagem poética representando beleza e amor. É um dos animais permitidos para sacrifício.",
-    references: ["G\u00eanesis 8:11", "Lev\u00edtico 1:14", "Cantares 2:14"],
-  },
-  {
-    id: "959",
-    hebrew: "עֲטַלֵּף",
-    transliteration: "Atallef",
-    translation: "Morcego",
-    strongNumber: "H5847",
-    category: "Animais",
-    shortDescription: "Animal considerado impuro.",
-    fullContent: "O morcego é listado entre os animais impuros na lei. Vive em lugares escuros e isolados. Simboliza impureza e abandono. Também aparece em contextos de destruição e juízo.",
-    references: ["Lev\u00edtico 11:19", "Isa\u00edas 2:20"],
-  },
-  {
-    id: "960",
-    hebrew: "חֹלֶד",
-    transliteration: "Choled",
-    translation: "Doninha / rato",
-    strongNumber: "H2467",
-    category: "Animais",
-    shortDescription: "Pequeno animal impuro.",
-    fullContent: "Este pequeno animal é classificado como impuro na lei mosaica. Era associado à sujeira e contaminação. Sua presença indicava impureza ritual. Também simboliza decadência em contextos simbólicos.",
-    references: ["Lev\u00edtico 11:29"],
-  },
-  {
-    id: "961",
-    hebrew: "שָׁפָן",
-    transliteration: "Shafan",
-    translation: "Hirax",
-    strongNumber: "H8227",
-    category: "Animais",
-    shortDescription: "Animal pequeno que vive nas rochas.",
-    fullContent: "O shafan é um pequeno mamífero que habita regiões rochosas. Apesar de parecer ruminante, era considerado impuro. É usado em Provérbios como exemplo de sabedoria por buscar refúgio seguro. Representa prudência.",
-    references: ["Lev\u00edtico 11:5", "Prov\u00e9rbios 30:26"],
-  },
-  {
-    id: "962",
-    hebrew: "חָסִידָה",
-    transliteration: "Chasidah",
-    translation: "Cegonha",
-    strongNumber: "H2624",
-    category: "Animais",
-    shortDescription: "Ave conhecida por cuidado com filhotes.",
-    fullContent: "A cegonha é conhecida por seu cuidado com os filhotes. Na Bíblia, aparece como exemplo de comportamento instintivo. Apesar disso, era considerada impura. Simboliza ordem natural estabelecida por Deus.",
-    references: ["Lev\u00edtico 11:19", "Jeremias 8:7"],
-  },
-  {
-    id: "963",
-    hebrew: "אַנְפָּה",
-    transliteration: "Anaphah",
-    translation: "Garça",
-    strongNumber: "H601",
-    category: "Animais",
-    shortDescription: "Ave aquática impura.",
-    fullContent: "A garça é listada entre as aves impuras. Vive em ambientes aquáticos. Representa distinção entre puro e impuro na lei. Sua inclusão reforça a separação alimentar de Israel.",
-    references: ["Lev\u00edtico 11:19"],
-  },
-  {
-    id: "964",
-    hebrew: "דָּאָה",
-    transliteration: "Daah",
-    translation: "Milhafre",
-    strongNumber: "H1676",
-    category: "Animais",
-    shortDescription: "Ave de rapina impura.",
-    fullContent: "Ave de rapina listada como impura. Alimenta-se de carniça. Representa destruição e impureza. É parte das leis que distinguem Israel das outras nações.",
-    references: ["Lev\u00edtico 11:14", "Deuteron\u00f4mio 14:13"],
-  },
-  {
-    id: "965",
-    hebrew: "רָחֵל",
-    transliteration: "Rachel",
-    translation: "Ovelha",
-    strongNumber: "H7353",
-    category: "Animais",
-    shortDescription: "Fêmea do rebanho.",
-    fullContent: "A ovelha era essencial na economia pastoral. Representa mansidão e dependência. Frequentemente usada em metáforas espirituais sobre o povo de Deus. Também era usada em sacrifícios.",
-    references: ["G\u00eanesis 31:38", "Isa\u00edas 53:6", "Salmos 23:1"],
-  },
-  {
-    id: "966",
-    hebrew: "עַכְבָּר",
-    transliteration: "Akhbar",
-    translation: "Rato",
-    strongNumber: "H5909",
-    category: "Animais",
-    shortDescription: "Pequeno animal impuro.",
-    fullContent: "O rato era considerado impuro na lei. Associado à destruição e contaminação. Em textos proféticos, aparece ligado a práticas abomináveis. Representa decadência moral e espiritual.",
-    references: ["Lev\u00edtico 11:29", "Isa\u00edas 66:17"],
-  },
-  {
-    id: "967",
-    hebrew: "יַעֵל",
-    transliteration: "Yael",
-    translation: "Cabra montesa",
-    strongNumber: "H3277",
-    category: "Animais",
-    shortDescription: "Animal ágil que vive em regiões montanhosas.",
-    fullContent: "A cabra montesa é conhecida por sua habilidade de viver em terrenos rochosos e elevados. Representa agilidade, resistência e adaptação. É usada poeticamente para descrever liberdade e segurança em lugares altos.",
-    references: ["1 Samuel 24:2", "J\u00f3 39:1", "Salmos 104:18"],
-  },
-  {
-    id: "968",
-    hebrew: "רֶמֶשׂ",
-    transliteration: "Remes",
-    translation: "Réptil, animal rastejante",
-    strongNumber: "H7431",
-    category: "Animais",
-    shortDescription: "Criaturas que se movem rente ao chão.",
-    fullContent: "Refere-se a pequenos animais rastejantes. Inclui insetos e répteis. Aparece na criação como parte da diversidade da vida. Também é usado para distinção entre puro e impuro.",
-    references: ["G\u00eanesis 1:24", "Lev\u00edtico 11:44", "Salmos 104:25"],
-  },
-  {
-    id: "969",
-    hebrew: "שָׂעִיר",
-    transliteration: "Sair",
-    translation: "Bode",
-    strongNumber: "H8163",
-    category: "Animais",
-    shortDescription: "Animal usado em rituais e sacrifícios.",
-    fullContent: "O bode tinha papel central em rituais, especialmente no Dia da Expiação. Também aparece associado simbolicamente a espíritos no deserto. Representa tanto sacrifício quanto purificação.",
-    references: ["Lev\u00edtico 16:7", "2 Cr\u00f4nicas 11:15", "Isa\u00edas 13:21"],
-  },
-  {
-    id: "970",
-    hebrew: "צִפּוֹר",
-    transliteration: "Tsipor",
-    translation: "Pássaro",
-    strongNumber: "H6833",
-    category: "Animais",
-    shortDescription: "Ave pequena comum nas Escrituras.",
-    fullContent: "Termo geral para aves pequenas. Frequentemente usado em linguagem poética. Representa fragilidade, liberdade e cuidado divino sobre as criaturas.",
-    references: ["Salmos 84:3", "Prov\u00e9rbios 26:2", "Eclesiastes 10:20"],
-  },
-  {
-    id: "971",
-    hebrew: "יַנְשׁוּף",
-    transliteration: "Yanshuf",
-    translation: "Coruja",
-    strongNumber: "H3244",
-    category: "Animais",
-    shortDescription: "Ave noturna associada à desolação.",
-    fullContent: "A coruja é listada entre aves impuras. Vive em lugares abandonados. Simboliza solidão e ruína em textos proféticos.",
-    references: ["Lev\u00edtico 11:17", "Isa\u00edas 34:11"],
-  },
-  {
-    id: "972",
-    hebrew: "תּוֹר",
-    transliteration: "Tor",
-    translation: "Rola (tipo de pomba)",
-    strongNumber: "H8449",
-    category: "Animais",
-    shortDescription: "Ave usada em sacrifícios.",
-    fullContent: "A rola era frequentemente usada em ofertas, especialmente por pessoas pobres. Representa humildade e devoção. Era aceita nos rituais do templo.",
-    references: ["Lev\u00edtico 1:14", "Lucas 2:24", "Cantares 2:12"],
-  },
-  {
-    id: "973",
-    hebrew: "עַיִט",
-    transliteration: "Ayit",
-    translation: "Ave de rapina",
-    strongNumber: "H5861",
-    category: "Animais",
-    shortDescription: "Predador que se alimenta de carne.",
-    fullContent: "Refere-se a aves predadoras que consomem carne. Frequentemente simbolizam destruição e julgamento. Também aparecem em visões proféticas.",
-    references: ["G\u00eanesis 15:11", "Isa\u00edas 18:6", "Jeremias 12:9"],
-  },
-  {
-    id: "974",
-    hebrew: "לִוְיָתָן",
-    transliteration: "Livyatan",
-    translation: "Leviatã",
-    strongNumber: "H3882",
-    category: "Animais",
-    shortDescription: "Criatura marinha poderosa e simbólica.",
-    fullContent: "O Leviatã é descrito como uma criatura gigantesca e indomável. Representa forças caóticas e poderosas da natureza. Em textos poéticos, simboliza inimigos de Deus ou o mal dominado por Ele.",
-    references: ["J\u00f3 41:1", "Salmos 104:26", "Isa\u00edas 27:1"],
-  },
-  {
-    id: "975",
-    hebrew: "נָמֵר",
-    transliteration: "Namer",
-    translation: "Leopardo",
-    strongNumber: "H5246",
-    category: "Animais",
-    shortDescription: "Predador rápido e feroz.",
-    fullContent: "O leopardo simboliza agilidade e ferocidade. Usado em linguagem profética para descrever ataques rápidos. Representa julgamento súbito.",
-    references: ["Jeremias 5:6", "Os\u00e9ias 13:7", "Habacuque 1:8"],
-  },
+  "Objetos",
+  "Pecado",
+  "Arrependimento",
+  "Animais",
+  "Diversos",
 ];
